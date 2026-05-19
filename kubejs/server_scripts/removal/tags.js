@@ -106,7 +106,9 @@ ServerEvents.tags('item', event => {
 
         'forge:grass': 
             ['minecraft:grass', 'farmersdelight:sandy_shrub', 'minecraft:tall_grass', 
-            'astrogreg:scorch_grass', 'astrogreg:cryo_grass'],
+            'astrogreg:scorch_grass', 'astrogreg:cryo_grass', 'betternether:nether_grass',
+            'betternether:swamp_grass', 'betternether:soul_grass', 'betternether:bone_grass',
+            'betternether:sepia_bone_grass'],
 
         'forge:fruit_slice': 
             ['minecraft:melon_slice', 'farmersdelight:melon_slice', 'farmersdelight:apple_slice'],
