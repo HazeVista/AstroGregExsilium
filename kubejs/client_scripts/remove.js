@@ -9,5 +9,7 @@ JEIEvents.hideItems(event => {
     event.hide(/create:.*_toolbox/)
     event.hide(/powah:reactor_.*/)
     event.hide(/betternether:.*_composter/)
+    event.hide(/betternether:.*cincinnasite.*/)
+    event.hide(/betternether:.*ruby.*/)
     
 })

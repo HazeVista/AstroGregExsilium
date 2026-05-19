@@ -50,12 +50,16 @@ WorldgenEvents.remove(event => {
         'powah:uraninite_ore',
         'powah:deepslate_uraninite_ore_dense',
         'powah:deepslate_uraninite_ore_poor',
-        'powah:deepslate_uraninite_ore'
-    ];
+        'powah:deepslate_uraninite_ore',
+        'betternether:nether_redstone_ore',
+        'betternether:nether_lapis_ore',
+        'betternether:nether_ruby_ore',
+        'betternether:cincinnasite_ore'
+    ]
 
     event.removeOres(props => {
         props.blocks = removeOres
-    });
+    })
 
     event.removeFeatureById('raw_generation', removeOres)
     event.removeFeatureById('underground_ores', removeOres)

@@ -6,7 +6,9 @@ ServerEvents.recipes(event => {
         'create:blaze_cake_base', 'createaddition:cake_base_baked', 'create:blaze_cake', 'create:dough', 'astrogreg:small_sky_stone_dust', 'astrogreg:tiny_sky_stone_dust', 
         'expandedae:dual_cell_housing', 'expandedae:mega_dual_cell_housing', '#create:pulpifiable','astrogreg:flawless_fluix_pearl_gem', 'astrogreg:exquisite_fluix_pearl_gem',
         'delightful:animal_oil_bottle', 'minecraft:pitcher_pod', 'minecraft:pitcher_plant', 'minecraft:torchflower', 'minecraft:torchflower_seeds', 'astrogreg:flux_block', 
-        'astrogreg:double_flux_plate', 'astrogreg:small_flux_dust', 'astrogreg:tiny_flux_dust', 'astrogreg:double_andesite_alloy_plate'
+        'astrogreg:double_flux_plate', 'astrogreg:small_flux_dust', 'astrogreg:tiny_flux_dust', 'astrogreg:double_andesite_alloy_plate', 'betternether:cincinnasite_ingot',
+        'betternether:cincinnasite_forged', 'betternether:cincinnasite_block', 'betternether:cincinnasite', 'betternether:nether_redstone_ore', 'betternether:nether_lapis_ore', 
+        'betternether:cincinnasite_ore', 'betternether:nether_ruby_ore', 'betternether:nether_ruby', 'betternether:nether_ruby_block'
     ])
     //#endregion
 
@@ -64,8 +66,10 @@ ServerEvents.recipes(event => {
         'minecraft:powderbarrel', 'ad_astra:coal_generator', 'minecraft:crossbow', 'create:propeller', 'create:encased_fan', 'ae2:speed_card', 'minecraft:stonecutter', 'gtceuterminal:energy_analyzer',
         'gtceu:mv_buffer', 'gtceu:hv_buffer', 'gtceu:lv_buffer', 'exposure:interplanar_projector', 'minecraft:tinted_glass', 'minecraft:flint_and_steel', 'create:chute', 'ae2:nether_quartz_wrench',
         'ae2:certus_quartz_wrench', 'minecraft:composter', 'botania:open_crate', 'create_connected:kinetic_battery', 'create_connected:kinetic_bridge', 'create:encased_chain_drive',
-        'expandedae:giga_pattern_provider_part', 'expandedae:giga_pattern_provider', 'expandedae:p2g_pattern_provider_upgrade', 'expandedae:exp2g_pattern_provider_upgrade', 
-        'expandedae:m2g_pattern_provider_upgrade', 'expandedae:ext2g_pattern_provider_upgrade', 'expandedae:greater_accel_card', 'gtceu:ender_fluid_link_cover', 'gtceu:ender_item_link_cover'
+        'expandedae:giga_pattern_provider_part', 'expandedae:giga_pattern_provider', 'expandedae:p2g_pattern_provider_upgrade', 'expandedae:exp2g_pattern_provider_upgrade',
+        'expandedae:m2g_pattern_provider_upgrade', 'expandedae:ext2g_pattern_provider_upgrade', 'expandedae:greater_accel_card', 'gtceu:ender_fluid_link_cover', 'gtceu:ender_item_link_cover',
+        'betternether:quartz_glass', 'betternether:quartz_glass_pane', 'betternether:nether_ruby_stairs', 'betternether:nether_ruby_slab', 'betternether:obsidian_glass', 
+        'betternether:quartz_glass_framed_pane', 'betternether:blue_obsidian_glass', 'betternether:obsidian_glass_pane', 'betternether:blue_obsidian_glass_pane'
     ])
     //#endregion
 
@@ -156,7 +160,7 @@ ServerEvents.recipes(event => {
         'create_connected:crafting/kinetics/empty_fan_catalyst', 'create_connected:crafting/kinetics/empty_fan_catalyst_from_ending_dragons_breath','create_connected:crafting/kinetics/empty_fan_catalyst_from_enriched',
         'create_connected:crafting/kinetics/sequenced_pulse_generator', 'gtceu:electrolyzer/apatite_electrolysis', 'gtceu:electrolyzer/decomposition_electrolyzing_clay', 'gtceu:assembler/basic_circuit_board',
         'gtceu:shaped/cleanroom', 'ae2:network/cables/covered_fluix', 'ae2:tools/network_tool', 'ae2:blasting/sky_stone_block', 'createaddition:compacting/seed_oil', 'betternether:copy_cincinnasite_diamond_upgrade',
-        'betternether:nether_brewing_stand'
+        'betternether:nether_brewing_stand', 'betternether:glass_bottle'
     ])
     //#endregion
 
