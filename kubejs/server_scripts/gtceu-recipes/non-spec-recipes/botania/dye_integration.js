@@ -94,10 +94,60 @@ ServerEvents.recipes(event => {
         B: '#forge:tools/mortars'
     })
 
+    gt.shaped('minecraft:black_dye', [
+        'A',
+        'B'
+    ], {
+        A: 'betternether:ink_bush_seed',
+        B: '#forge:tools/mortars'
+    })
+
     gt.extractor('ink_bush_seed_black_dye')
         .itemInputs('betternether:ink_bush_seed')
         .itemOutputs('minecraft:black_dye')
         .duration(200)
         .EUt(2)
+
+    gt.shaped('2x minecraft:yellow_dye', [
+        'A',
+        'B'
+    ], {
+        A: 'betternether:',
+        B: '#forge:tools/mortars'
+    })
+
+    gt.extractor('blooming_vine_yellow_dye')
+        .itemInputs('betternether:blooming_vine')
+        .itemOutputs('2x minecraft:yellow_dye')
+        .duration(200)
+        .EUt(2)    
+
+    gt.shaped('2x minecraft:red_dye', [
+        'A',
+        'B'
+    ], {
+        A: 'betternether:red_mold',
+        B: '#forge:tools/mortars'
+    })
+
+    gt.extractor('red_mold_red_dye')
+        .itemInputs('betternether:red_mold')
+        .itemOutputs('2x minecraft:red_dye')
+        .duration(200)
+        .EUt(2)    
+
+    gt.shaped('minecraft:gray_dye', [
+        'A',
+        'B'
+    ], {
+        A: 'betternether:gray_mold',
+        B: '#forge:tools/mortars'
+    })
+
+    gt.extractor('gray_mold_gray_dye')
+        .itemInputs('betternether:gray_mold')
+        .itemOutputs('minecraft:gray_dye')
+        .duration(200)
+        .EUt(2)    
 
 })
