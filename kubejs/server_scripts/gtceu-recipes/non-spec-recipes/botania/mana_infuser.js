@@ -50,7 +50,10 @@ const infuser = event.recipes.gtceu.mana_infusion
         ['astrogreg:kuiper_slime_ball', 'betternether:barrel_cactus', 12, 300],
         ['betternether:barrel_cactus', 'astrogreg:kuiper_slime_ball', 12, 300],
         ['betternether:nether_reed_stem', 'minecraft:sugar_cane', 5, 300],
-        ['minecraft:sugar_cane', 'betternether:nether_reed_stem', 5, 300]
+        ['minecraft:sugar_cane', 'betternether:nether_reed_stem', 5, 300],
+        ['betternether:blue_obsidian', 'minecraft:obsidian', 10, 300],
+        ['betternether:blue_crying_obsidian', 'minecraft:crying_obsidian', 10, 300],
+        ['betternether:blue_weeping_obsidian', 'betternether:weeping_obsidian', 10, 300]
     ]
 
     alchemy_recipes.forEach(([output, input, mana, duration, eu]) => {
@@ -226,7 +229,8 @@ const infuser = event.recipes.gtceu.mana_infusion
         ['8x minecraft:soul_soil', '8x minecraft:dirt', 1200, 2],
         ['8x minecraft:netherrack', '8x #minecraft:stone_crafting_materials', 1200, 2],
         ['8x minecraft:bone_block', '8x minecraft:calcite', 1200, 2],
-        ['8x minecraft:nether_bricks', '8x minecraft:bricks', 1200, 2]
+        ['8x minecraft:nether_bricks', '8x minecraft:bricks', 1200, 2],
+        ['8x betternether:weeping_obsidian', '8x minecraft:crying_obsidian', 1200, 2]
     ]
 
     corruption.forEach(([ output, input, duration, eu ]) => {
