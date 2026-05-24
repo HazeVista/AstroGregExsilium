@@ -1,5 +1,6 @@
 {
     "values": [
-        "astrogreg:asteroid_waystone"
+        "astrogreg:asteroid_waystone",
+        "travelanchors:travel_anchor"
     ]
 }
