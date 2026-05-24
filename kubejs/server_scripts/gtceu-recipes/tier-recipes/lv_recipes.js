@@ -132,6 +132,29 @@ ServerEvents.recipes(event => {
         A: 'gtceu:zinc_foil',
         B: 'gtceu:sapphire_plate'
     })
+
+    gt.shaped('8x betternether:quartz_glass_framed', [
+        'AAA',
+        'ABA',
+        'AAA'
+    ], {
+        A: 'ae2:quartz_glass',
+        B: 'gtceu:gold_frame'
+    })
+    .addMaterialInfo()
+
+    gt.shaped('betternether:quartz_glass_framed_pane', [
+        'AB'
+    ], {
+        A: '#forge:tools/saws',
+        B: 'betternether:quartz_glass_framed'
+    })
+
+    gt.cutter('quartz_glass_framed_pane')
+        .itemInputs('3x betternether:quartz_glass_framed')
+        .itemOutputs('8x betternether:quartz_glass_framed_pane')
+        .duration(100)
+        .EUt(7)
     //#endregion
 
 

@@ -42,6 +42,32 @@ ServerEvents.recipes(event => {
         E: '#gtceu:circuits/mv'
     })
     .addMaterialInfo()
+
+    gt.arc_furnace('obsidian_glass')
+        .itemInputs('minecraft:obsidian')
+        .inputFluids('gtceu:oxygen 250')
+        .itemOutputs('betternether:obsidian_glass')
+        .duration(200)
+        .EUt(60)
+
+    gt.arc_furnace('blue_obsidian_glass')
+        .itemInputs('betternether:blue_obsidian')
+        .inputFluids('gtceu:oxygen 250')
+        .itemOutputs('betternether:blue_obsidian_glass')
+        .duration(200)
+        .EUt(60)
+
+    gt.cutter('obsidian_glass_pane')
+        .itemInputs('3x betternether:obsidian_glass')
+        .itemOutputs('8x betternether:obsidian_glass_pane')
+        .duration(100)
+        .EUt(15)
+
+    gt.cutter('blue_obsidian_glass_pane')
+        .itemInputs('3x betternether:blue_obsidian_glass')
+        .itemOutputs('8x betternether:blue_obsidian_glass_pane')
+        .duration(100)
+        .EUt(15)
     //#endregion
 
 
