@@ -210,7 +210,12 @@ ServerEvents.tags('item', event => {
             ['astrogreg:asteroid_stone_bricks'],
 
         'forge:mushrooms':
-            ['ad_extendra:aeronos_mushroom', 'ad_extendra:strophar_mushroom', 'minecraft:warped_fungus', 'minecraft:crimson_fungus'],
+            ['ad_extendra:aeronos_mushroom', 'ad_extendra:strophar_mushroom', 'minecraft:warped_fungus', 
+            'minecraft:crimson_fungus', 'betternether:orange_mushroom', 'betternether:hook_mushroom',
+            'betternether:jellyfish_mushroom_sapling', 'betternether:mushroom_fir_sapling'],
+
+        'forge:cacti':
+            ['minecraft:cactus', 'betternether:barrel_cactus', 'betternether:nether_cactus'],
 
         'forge:seeds': 
             ['astrogreg:plutonian_shrub_seeds', 'astrogreg:resinwort_seeds']

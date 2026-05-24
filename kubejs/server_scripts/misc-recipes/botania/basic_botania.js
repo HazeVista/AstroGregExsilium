@@ -251,7 +251,7 @@ ServerEvents.recipes(event => {
     ], {
         A: 'gtbotania:flawless_mana_diamond_gem',
         B: 'botania:livingrock',
-        C: 'gtceu:gold_double_plate'
+        C: 'gtceu:double_gold_plate'
     })
     //#endregion
 

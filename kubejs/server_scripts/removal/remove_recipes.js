@@ -160,7 +160,9 @@ ServerEvents.recipes(event => {
         'create_connected:crafting/kinetics/empty_fan_catalyst', 'create_connected:crafting/kinetics/empty_fan_catalyst_from_ending_dragons_breath','create_connected:crafting/kinetics/empty_fan_catalyst_from_enriched',
         'create_connected:crafting/kinetics/sequenced_pulse_generator', 'gtceu:electrolyzer/apatite_electrolysis', 'gtceu:electrolyzer/decomposition_electrolyzing_clay', 'gtceu:assembler/basic_circuit_board',
         'gtceu:shaped/cleanroom', 'ae2:network/cables/covered_fluix', 'ae2:tools/network_tool', 'ae2:blasting/sky_stone_block', 'createaddition:compacting/seed_oil', 'betternether:copy_cincinnasite_diamond_upgrade',
-        'betternether:nether_brewing_stand', 'betternether:glass_bottle', 'betternether:black_dye_smelting', 'betternether:bn_yellow_dye', 'betternether:red_dye', 'betternether:gray_dye', 
+        'betternether:nether_brewing_stand', 'betternether:glass_bottle', 'betternether:black_dye_smelting', 'betternether:bn_yellow_dye', 'betternether:red_dye', 'betternether:gray_dye', 'betternether:black_apple_seed',
+        'gtceu:compressor/plant_ball_from_cactus', 'gtceu:compressor/plant_ball_from_carrot', 'gtceu:compressor/plant_ball_from_potato', 'gtceu:compressor/plant_ball_from_wheat',  
+        'gtceu:compressor/plant_ball_from_beetroot', 'gtceu:compressor/plant_ball_from_brown_mushroom', 'gtceu:compressor/plant_ball_from_red_mushroom',
     ])
     //#endregion
 

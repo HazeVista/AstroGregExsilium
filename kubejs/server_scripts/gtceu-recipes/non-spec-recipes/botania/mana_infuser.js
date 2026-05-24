@@ -46,7 +46,11 @@ const infuser = event.recipes.gtceu.mana_infusion
         ['minecraft:glow_berries', 'minecraft:sweet_berries', 2, 300],
         ['minecraft:apple', 'minecraft:glow_berries', 2, 300],
         ['minecraft:cactus', 'minecraft:slime_ball', 12, 300],
-        ['minecraft:slime_ball', 'minecraft:cactus', 12, 300]
+        ['minecraft:slime_ball', 'minecraft:cactus', 12, 300],
+        ['astrogreg:kuiper_slime_ball', 'betternether:barrel_cactus', 12, 300],
+        ['betternether:barrel_cactus', 'astrogreg:kuiper_slime_ball', 12, 300],
+        ['betternether:nether_reed_stem', 'minecraft:sugar_cane', 5, 300],
+        ['minecraft:sugar_cane', 'betternether:nether_reed_stem', 5, 300]
     ]
 
     alchemy_recipes.forEach(([output, input, mana, duration, eu]) => {

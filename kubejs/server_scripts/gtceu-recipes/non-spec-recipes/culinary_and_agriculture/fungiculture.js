@@ -9,7 +9,13 @@ ServerEvents.recipes(event => {
         'minecraft:crimson_fungus',
         'minecraft:warped_fungus',
         'ad_extendra:aeronos_mushroom',
-        'ad_extendra:strophar_mushroom'
+        'ad_extendra:strophar_mushroom',
+        'betternether:orange_mushroom',
+        'betternether:gray_mold',
+        'betternether:red_mold',
+        'betternether:hook_mushroom',
+        'betternether:jellyfish_mushroom_sapling',
+        'betternether:giant_mold_sapling'
     ]
 
     const oxygenTrue = ['minecraft:red_mushroom', 'minecraft:brown_mushroom']
@@ -37,7 +43,8 @@ ServerEvents.recipes(event => {
         ['minecraft:red_mushroom', 'minecraft:mushroom_stem', 'minecraft:red_mushroom_block', true],
         ['minecraft:brown_mushroom', 'minecraft:mushroom_stem', 'minecraft:brown_mushroom_block', true],
         ['ad_extendra:aeronos_mushroom', 'ad_astra:aeronos_stem', 'ad_astra:aeronos_cap', false],
-        ['ad_extendra:strophar_mushroom', 'ad_astra:strophar_stem', 'ad_astra:strophar_cap', false]
+        ['ad_extendra:strophar_mushroom', 'ad_astra:strophar_stem', 'ad_astra:strophar_cap', false],
+        ['betternether:mushroom_fir_sapling', 'betternether:mushroom_fir_log', 'betternether:mushroom_fir_stem', false]
     ]
 
     fungiCirc2.forEach(function(entry) {

@@ -19,7 +19,12 @@ const trees = [
         ["minecraft:jungle_sapling", "minecraft:jungle_log", "minecraft:jungle_leaves"],
         ["gtceu:rubber_sapling", "gtceu:rubber_log", "gtceu:rubber_leaves"],
         ["minecraft:cherry_sapling", "minecraft:cherry_log", "minecraft:cherry_leaves"],
-        ["minecraft:mangrove_propagule", "minecraft:mangrove_log", "minecraft:mangrove_leaves"]]
+        ["minecraft:mangrove_propagule", "minecraft:mangrove_log", "minecraft:mangrove_leaves"],
+        ["betternether:rubeus_sapling", "betternether:rubeus_log", "betternether:rubeus_leaves"],
+        ["betternether:willow_sapling", "betternether:willow_log", "betternether:willow_leaves"],
+        ["betternether:anchor_tree_sapling", "betternether:anchor_tree_log", "betternether:anchor_tree_leaves"],
+        ["betternether:nether_sakura_sapling", "betternether:nether_sakura_log", "betternether:nether_sakura_leaves"],
+    ]
 
 trees.forEach((tree) => {
     const sapling = tree[0]
@@ -77,7 +82,7 @@ trees.forEach((tree) => {
         'botania:gray_mystical_flower', 'botania:green_mystical_flower', 'botania:white_mystical_flower', 'botania:yellow_mystical_flower', 
         'botania:light_gray_mystical_flower', 'botania:orange_mystical_flower', 'botania:red_mystical_flower', 'botania:purple_mystical_flower', 
         'botania:magenta_mystical_flower','botania:lime_mystical_flower', 'minecraft:sunflower', 'minecraft:rose_bush', 'minecraft:lilac',
-        'minecraft:peony'
+        'minecraft:peony', 'betternether:soul_lily_sapling'
     ]
 
     flowers.forEach((flower) => {
@@ -119,7 +124,6 @@ trees.forEach((tree) => {
         ['minecraft:wheat_seeds', 'minecraft:wheat'],
         ['farmersdelight:cabbage_seeds', 'farmersdelight:cabbage'],
         ['botania:grass_seeds', 'minecraft:grass'],
-        // ['botania:mycelium_seeds', 'minecraft:brown_mushroom'],
         ['botania:podzol_seeds', 'minecraft:red_mushroom'],
         ['minecraft:sugar_cane', 'minecraft:sugar_cane'],
         ['minecraft:cactus', 'minecraft:cactus'],
@@ -134,6 +138,7 @@ trees.forEach((tree) => {
         ['delightful:salmonberry_pips', 'delightful:salmonberries'],
         ['delightful:cantaloupe_seeds', 'delightful:cantaloupe'],
         ['minecraft:cocoa_beans', 'minecraft:cocoa_beans']
+        // ['botania:mycelium_seeds', 'minecraft:brown_mushroom'],
     ]
 
     crops.forEach((crop) => {
@@ -174,7 +179,14 @@ trees.forEach((tree) => {
     //#region space crops
     const spaceCrops = [
         ['astrogreg:resinwort_seeds', 'astrogreg:resinwort_pod'],
-        ['astrogreg:plutonian_shrub_seeds', 'astrogreg:plutonian_shrub']
+        ['astrogreg:plutonian_shrub_seeds', 'astrogreg:plutonian_shrub'],
+        ['betternether:black_apple_seed', 'betternether:black_apple'],
+        ['betternether:agave', 'betternether:agave_leaf'],
+        ['betternether:nether_reed_stem', 'betternether:nether_reed_stem'],
+        ['betternether:barrel_cactus', 'betternether:barrel_cactus'],
+        ['betternether:nether_cactus', 'betternether:nether_cactus'],
+        ['betternether:black_bush', 'betternether:black_bush'],
+        ['betternether:stalagnate_seed', 'betternether:stalagnate_stem']
     ]
 
     spaceCrops.forEach((crop) => {

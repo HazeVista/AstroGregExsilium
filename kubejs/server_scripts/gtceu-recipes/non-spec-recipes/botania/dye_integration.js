@@ -112,7 +112,7 @@ ServerEvents.recipes(event => {
         'A',
         'B'
     ], {
-        A: 'betternether:',
+        A: 'betternether:blooming_vine',
         B: '#forge:tools/mortars'
     })
 

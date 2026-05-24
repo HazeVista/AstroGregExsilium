@@ -129,8 +129,20 @@ ServerEvents.recipes(event => {
       .duration(102)
       .EUt(2)    
       
-    gt.compressor('compress_plant_ball')
+    gt.compressor('compress_plant_ball_from_crops')
       .itemInputs('8x #forge:crops')
+      .itemOutputs('gtceu:plant_ball')
+      .duration(300)
+      .EUt(2)
+      
+    gt.compressor('compress_plant_ball_from_mushrooms')
+      .itemInputs('8x #forge:mushrooms')
+      .itemOutputs('gtceu:plant_ball')
+      .duration(300)
+      .EUt(2)
+      
+    gt.compressor('compress_plant_ball_from_cacti')
+      .itemInputs('8x #forge:cacti')
       .itemOutputs('gtceu:plant_ball')
       .duration(300)
       .EUt(2)
