@@ -528,11 +528,13 @@ ServerEvents.recipes(event => {
     })
 
     gt.shaped('create:encased_fan', [
+        'C',
         'A',
         'B'
     ], {
         A: 'create:andesite_casing',
-        B: 'gtceu:wrought_iron_rotor'
+        B: 'gtceu:wrought_iron_rotor',
+        C: 'create:shaft'
     })
     .addMaterialInfo()
 
