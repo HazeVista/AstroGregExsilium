@@ -140,6 +140,15 @@ ServerEvents.recipes(event => {
         .circuit(11)
         .duration(100)
         .EUt(2)
+
+    event.shaped('minecraft:painting', [
+        'AAA',
+        'BBB',
+        'AAA'
+    ], {
+        A: '#forge:rods/wooden',
+        B: 'farmersdelight:canvas'
+    })
     //#endregion
 
 
@@ -176,11 +185,13 @@ ServerEvents.recipes(event => {
 
 
     //#region armor
-    const armorTypes = [['minecraft:golden', 'gtceu:gold_plate'], 
-                        ['minecraft:diamond',  'gtceu:diamond_plate'],
-                        ['minecraft:iron',  'gtceu:iron_plate'],
-                        ['botania:manasteel',  'gtbotania:manasteel_plate'],
-                        ['botania:elementium',  'gtbotania:elementium_plate']]
+    const armorTypes = [
+        ['minecraft:golden', 'gtceu:gold_plate'], 
+        ['minecraft:diamond',  'gtceu:diamond_plate'],
+        ['minecraft:iron',  'gtceu:iron_plate'],
+        ['botania:manasteel',  'gtbotania:manasteel_plate'],
+        ['botania:elementium',  'gtbotania:elementium_plate']
+    ]
 
     armorTypes.forEach(armorRecipe)
 

@@ -800,7 +800,7 @@ ServerEvents.recipes(event => {
         .EUt(64)
 
     gt.chemical_reactor('sodium_silicate_from_quartzite')
-        .itemOutputs('gtceu:quartzite_dust', '2x gtceu:sodium_hydroxide_dust')
+        .itemInputs('gtceu:quartzite_dust', '2x gtceu:sodium_hydroxide_dust')
         .outputFluids('astrogreg:sodium_silicate')
         .outputFluids('minecraft:water')
         .duration(300)

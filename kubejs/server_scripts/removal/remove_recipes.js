@@ -69,7 +69,7 @@ ServerEvents.recipes(event => {
         'expandedae:giga_pattern_provider_part', 'expandedae:giga_pattern_provider', 'expandedae:p2g_pattern_provider_upgrade', 'expandedae:exp2g_pattern_provider_upgrade',
         'expandedae:m2g_pattern_provider_upgrade', 'expandedae:ext2g_pattern_provider_upgrade', 'expandedae:greater_accel_card', 'gtceu:ender_fluid_link_cover', 'gtceu:ender_item_link_cover',
         'betternether:quartz_glass', 'betternether:quartz_glass_pane', 'betternether:nether_ruby_stairs', 'betternether:nether_ruby_slab', 'betternether:obsidian_glass', 
-        'betternether:quartz_glass_framed_pane', 'betternether:blue_obsidian_glass', 'betternether:obsidian_glass_pane', 'betternether:blue_obsidian_glass_pane'
+        'betternether:quartz_glass_framed_pane', 'betternether:blue_obsidian_glass', 'betternether:obsidian_glass_pane', 'betternether:blue_obsidian_glass_pane', 'minecraft:painting'
     ])
     //#endregion
 
