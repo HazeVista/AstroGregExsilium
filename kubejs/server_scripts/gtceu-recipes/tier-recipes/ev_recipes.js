@@ -43,6 +43,18 @@ ServerEvents.recipes(event => {
         E: 'gtceu:aluminium_single_cable',
         F: 'ad_astra:oxygen_distributor'
     })
+
+    gt.shaped('astrogreg:large_industrial_composter', [
+        'ABA',
+        'CDC',
+        'AEA'
+    ] ,{
+        A: '#gtceu:circuits/ev',
+        B: 'gtceu:titanium_rotor',
+        C: 'gtceu:polytetrafluoroethylene_large_fluid_pipe',
+        D: 'gtceu:ev_electric_motor',
+        E: 'gtceu:ev_machine_hull'
+    })
     //#endregion
 
 })

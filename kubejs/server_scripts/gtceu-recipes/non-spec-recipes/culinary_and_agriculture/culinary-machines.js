@@ -4,9 +4,9 @@ ServerEvents.tags('item', event => {
     event.add('forge:marshmallow_base', ['#forge:eggs', '#forge:slime_ball', 'delightful:animal_fat'])
     event.add('forge:dog_food_base', ['delightful:animal_fat', 'minecraft:rotten_flesh'])
     event.add('forge:wolf_prey', ['#forge:raw_meat'])
-    event.add('forge:cabbage_roll_ingredients', ['forge:vegetables', 'forge:mushrooms', 'forge:raw_fishes', 'forge:raw_meat'])
+    event.add('forge:cabbage_roll_ingredients', ['#forge:vegetables', '#forge:mushrooms', '#forge:raw_fishes', '#forge:raw_meat'])
 })
-
+    
 const ApplyIngredient = global.applyItemInput;
 const ApplyLiquid = global.applyFluidInput;
 ServerEvents.recipes(event => {

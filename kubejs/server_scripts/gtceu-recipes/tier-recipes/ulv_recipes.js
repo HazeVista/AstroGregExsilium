@@ -472,6 +472,21 @@ ServerEvents.recipes(event => {
       C: '#forge:tools/wrenches'
     })
     .addMaterialInfo()
+
+    gt.shaped('astrogreg:charcoal_kiln', [
+      ' A ',
+      'BCB',
+      'BCB'
+    ], {
+      A: '#forge:tools/hammers',
+      B: 'gtceu:iron_plate',
+      C: 'gtceu:firebricks'
+    })
+
+    gt.charcoal_kiln('charcoal_block_charcoal_kiln')
+      .itemInputs('8x #minecraft:logs_that_burn')
+      .itemOutputs('gtceu:charcoal_block')
+      .duration(240)
     //#endregion
 
       
@@ -982,6 +997,100 @@ ServerEvents.recipes(event => {
       C: 'gtceu:obsidian_plate'
     })
     //#endregion
+
+
+
+    //#region fermentation vat
+    gt.shaped('astrogreg:primitive_fermentation_vat', [
+      'ECE',
+      'DAD',
+      'EBE'
+    ], {
+      A: 'gtceu:pump_deck',
+      B: 'gtceu:wood_normal_fluid_pipe',
+      C: 'gtceu:copper_rotor',
+      D: 'gtceu:tempered_glass',
+      E: 'gtceu:copper_screw'
+    })
+
+    gt.primitive_fermentation_vat('ferment_salt_water')
+      .notConsumable('gtceu:salt_dust')
+      .inputFluids('minecraft:water 1000')
+      .outputFluids('gtceu:salt_water 1000')
+      .duration(120)
+
+    gt.primitive_fermentation_vat('ferment_biomass_from_bio_chaff')
+      .itemInputs('4x gtceu:bio_chaff')
+      .inputFluids('minecraft:water 4000')
+      .outputFluids('gtceu:fermented_biomass 5000')
+      .duration(1800)
+
+    gt.primitive_fermentation_vat('ferment_biomass_from_aeronos_mushroom')
+      .itemInputs('ad_extendra:aeronos_mushroom')
+      .inputFluids('minecraft:water 20')
+      .outputFluids('gtceu:fermented_biomass 20')
+      .duration(200)
+
+    gt.primitive_fermentation_vat('ferment_biomass_from_strophar_mushroom')
+      .itemInputs('ad_extendra:strophar_mushroom')
+      .inputFluids('minecraft:water 20')
+      .outputFluids('gtceu:fermented_biomass 20')
+      .duration(200)
+
+    const biomassFermentables = ['crimson_fungus', 'warped_fungus', 'glow_berries', 'potato', 'carrot', 'apple', 
+      'sweet_berries', 'brown_mushroom', 'red_mushroom', 'kelp', 'sea_pickle', 'cactus']
+
+    biomassFermentables.forEach((crop) => {
+
+      gt.primitive_fermentation_vat(`ferment_biomass_from_${crop}`)
+      .itemInputs(`minecraft:${crop}`)
+      .inputFluids('minecraft:water 20')
+      .outputFluids('gtceu:fermented_biomass 20')
+      .duration(200)
+
+    })
+    //#endregion
+
+
+
+    //#region fruit mash
+    const mashFruits = [
+      ['glow_berries', 'minecraft:', 'small_f'],
+      ['sweet_berries', 'minecraft:', 'small_f'],
+      ['melon_slice', 'minecraft:', 'small_f'],
+      ['chorus_fruit', 'minecraft:', 'f'],
+      ['melon', 'minecraft:', 'f'],
+      ['apple', 'minecraft:', 'f'],
+      ['cantaloupe_slice', 'delightful:', 'small_f'],
+      ['cantaloupe', 'delightful:', 'f'],
+      ['salmonberries', 'delightful:', 'small_f'],
+      ['apple_slice', 'farmersdelight:', 'small_f'],
+    ]
+    
+    mashFruits.forEach(([fruit, id, output]) => {
+
+      gt.macerator('macerate_' + fruit + '_to_fruit_mash')
+        .itemInputs( id + fruit )
+        .itemOutputs(`astrogreg:${output}ruit_dust`)
+        .duration(60)
+        .EUt(2)
+
+      event.recipes.create.milling( id + fruit , `astrogreg:${output}ruit_dust`)
+
+    })
+
+    // idk if i wanna make it this ez, still brainstorming
+    // event.campfireCooking('minecraft:sugar', 'astrogreg:fruit_dust', 240, 0) 
+
+    gt.centrifuge('centrifuge_fruit_mash')
+      .itemInputs('astrogreg:fruit_dust')
+      .chancedOutput('minecraft:sugar', 6000, 0)
+      .chancedOutput('gtceu:bio_chaff', 2000, 0)
+      .chancedOutput('gtceu:carbon_dust', 1000, 0)
+      .outputFluids('minecraft:water 100')
+      .duration(400)
+      .EUt(7)
+    //#endregion 
 })
 
 

@@ -90,7 +90,13 @@ ServerEvents.recipes(event => {
         ['2x gtceu:coke_oven_brick', ['#minecraft:smelts_to_glass', 'minecraft:clay_ball'], 'lowheated'],
       
         ['minecraft:clay', ['#minecraft:smelts_to_glass', Fluid.of('minecraft:water', 125)], null],
-        ['create:pulp', ['gtceu:paper_dust', Fluid.of('minecraft:water', 125)], null]
+
+        ['create:pulp', ['gtceu:paper_dust', Fluid.of('minecraft:water', 125)], 'lowheated'],
+
+        [Fluid.of('createaddition:bioethanol', 1000), [Fluid.of('gtceu:fermented_biomass', 900), Fluid.of('gtceu:seed_oil', 100)], 'lowheated'],
+
+        [['minecraft:sugar', 'gtceu:bio_chaff'], ['4x astrogreg:fruit_dust', Fluid.of('minecraft:water', 100)], 'lowheated'] 
+        
     ]
 
         mixingRecipes.forEach(([output, inputs, heat]) => {

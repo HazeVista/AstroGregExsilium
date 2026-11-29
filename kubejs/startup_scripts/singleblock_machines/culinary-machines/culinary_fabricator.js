@@ -7,12 +7,3 @@ GTCEuStartupEvents.registry('gtceu:machine', event => {
                     .workableTieredHullModel('astrogreg:block/machines/culinary_fabricator')
     })
 })
-
-GTCEuStartupEvents.registry('gtceu:recipe_type', event => {
-	event.create('culinary_fabricator')
-		.category('simple')
-		.setEUIO('in')
-		.setMaxIOSize(6, 1, 0, 0)
-		.setProgressBar(GuiTextures.PROGRESS_BAR_ARROW, FillDirection.LEFT_TO_RIGHT)
-		.setSound(AstroSoundEntries.CULINARY_FABRICATOR)
-})

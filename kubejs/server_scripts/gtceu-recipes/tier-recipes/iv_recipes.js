@@ -16,6 +16,19 @@ ServerEvents.recipes(event => {
     })
     .addMaterialInfo()
 
+    gt.shaped('astrogreg:large_provisioning_complex', [
+        'DED',
+        'ABC', 
+        'FEF'
+    ], {
+        A: 'gtceu:iv_culinary_fabricator',
+        B: 'gtceu:iv_conveyor_module',
+        C: 'gtceu:iv_beverage_processor',
+        D: 'gtceu:iv_electric_pump',
+        E: 'gtceu:tungsten_steel_normal_fluid_pipe',
+        F: 'gtceu:iv_robot_arm'
+    })
+
     gt.shaped('astrogreg:large_rock_crusher', [
         'ABA',
         'CDC',

@@ -363,6 +363,17 @@ ServerEvents.recipes(event => {
             .duration(32)
             .EUt(2)
     })
+
+    gt.mixer('biofuel_mixing')
+        .inputFluids('gtceu:fermented_biomass 900')
+        .inputFluids('gtceu:seed_oil 100')
+        .outputFluids('createaddition:bioethanol')
+        .duration(200)
+        .EUt(16)
+
+    gt.combustion_generator('combusting_biofuel')
+        .inputFluids('createaddition:bioethanol 1')
+        .duration(20)
     //#endregion
 
 })

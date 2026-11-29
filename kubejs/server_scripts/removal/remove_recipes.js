@@ -8,7 +8,7 @@ ServerEvents.recipes(event => {
         'delightful:animal_oil_bottle', 'minecraft:pitcher_pod', 'minecraft:pitcher_plant', 'minecraft:torchflower', 'minecraft:torchflower_seeds', 'astrogreg:flux_block', 
         'astrogreg:double_flux_plate', 'astrogreg:small_flux_dust', 'astrogreg:tiny_flux_dust', 'astrogreg:double_andesite_alloy_plate', 'betternether:cincinnasite_ingot',
         'betternether:cincinnasite_forged', 'betternether:cincinnasite_block', 'betternether:cincinnasite', 'betternether:nether_redstone_ore', 'betternether:nether_lapis_ore', 
-        'betternether:cincinnasite_ore', 'betternether:nether_ruby_ore', 'betternether:nether_ruby', 'betternether:nether_ruby_block'
+        'betternether:cincinnasite_ore', 'betternether:nether_ruby_ore', 'betternether:nether_ruby', 'betternether:nether_ruby_block', 'betternether:glowstone_pile'
     ])
     //#endregion
 
@@ -69,7 +69,8 @@ ServerEvents.recipes(event => {
         'expandedae:giga_pattern_provider_part', 'expandedae:giga_pattern_provider', 'expandedae:p2g_pattern_provider_upgrade', 'expandedae:exp2g_pattern_provider_upgrade',
         'expandedae:m2g_pattern_provider_upgrade', 'expandedae:ext2g_pattern_provider_upgrade', 'expandedae:greater_accel_card', 'gtceu:ender_fluid_link_cover', 'gtceu:ender_item_link_cover',
         'betternether:quartz_glass', 'betternether:quartz_glass_pane', 'betternether:nether_ruby_stairs', 'betternether:nether_ruby_slab', 'betternether:obsidian_glass', 
-        'betternether:quartz_glass_framed_pane', 'betternether:blue_obsidian_glass', 'betternether:obsidian_glass_pane', 'betternether:blue_obsidian_glass_pane', 'minecraft:painting'
+        'betternether:quartz_glass_framed_pane', 'betternether:blue_obsidian_glass', 'betternether:obsidian_glass_pane', 'betternether:blue_obsidian_glass_pane', 'minecraft:painting', 
+        'betternether:glowstone_pile'
     ])
     //#endregion
 

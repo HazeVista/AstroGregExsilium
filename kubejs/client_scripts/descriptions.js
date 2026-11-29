@@ -106,6 +106,10 @@ ItemEvents.tooltip(event => {
     multiTooltip(event, 'gregtechvaults:large_titanium_vault', [
         { text: 'astrogreg.multiblock_controller.tooltip' }
     ])
+
+    multiTooltip(event, 'astrogreg:charcoal_kiln', [
+        { text: 'astrogreg.charcoal_kiln.tooltip' }
+    ])
     //#endregion
 
 
@@ -344,7 +348,7 @@ ItemEvents.tooltip(event => {
         ['coke_oven'], ['steam_blast_furnace'], ['solar_boiler_array'],
         ['large_steam_centrifuge'], ['large_steam_compressor'], 
         ['large_steam_ore_washer'], ['large_steam_macerator'],
-        ['fluid_drilling_rig_iv'], ['large_miner_zpm'], 
+        ['fluid_drilling_rig_iv'], ['large_miner_zpm'], ['charcoal_kiln'],
         ['overdrive_combustion_engine'], ['overdrive_steam_turbine'], 
         ['overdrive_gas_turbine'], ['industrial_centrifuge'],
         ['industrial_autoclave'], ['industrial_chemical_bath'],
@@ -360,6 +364,8 @@ ItemEvents.tooltip(event => {
         ['large_bronze_kinetic_alternator'], ['large_kinetic_miner'], 
         ['large_primitive_composter'], ['large_steam_rock_crusher'],
         ['large_rock_crusher'], ['large_steel_kinetic_alternator'],
+        ['large_provisioning_complex'], ['primitive_fermentation_vat'],
+        ['large_industrial_composter'],
     ]
 
     ageControllers.forEach(([name, tooltip]) => { 
