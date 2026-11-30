@@ -7,14 +7,14 @@
 	enabled = true
 	#Enable/Disable debugging mode. WARNING: MAY CAUSE LOG SPAM!
 	debugging = false
-	#Display the Icon and Pack Name in place of LargeImage from compatible launchers. DOES NOT WORK WITH CUSTOM APPS! ONLY THE DEFAULT ONE!
+	#Enable the detection of certain compatible launchers, allowing you to use their name and icon in your config
 	launcherIntegration = false
 	#Allow using local image files, as RPC icons
 	rpcImageServer = true
 	#The URL of the RPC image server that will be used for local images. Restart required when changed
 	rpcImageServerUrl = "https://rpcavatar.firstdark.dev"
 	#Internal Version Number. NO TOUCHY!
-	version = 26
+	version = 27
 
 #The Game Loading event
 [init]

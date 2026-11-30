@@ -306,6 +306,7 @@
     "questbook.astrogreg.ulv.progression.steel_steel": "An Even Stronger Steel",
     "questbook.astrogreg.ulv.progression.firebrick": "Firebricks",
     "questbook.astrogreg.ulv.progression.cokebrick": "Coke Oven Bricks",
+    "questbook.astrogreg.ulv.progression.creosote": "Have a Treat... -ed Wood Plank",
     "questbook.astrogreg.ulv.progression.boilers": "Choose your boiler!",
     "questbook.astrogreg.ulv.progression.red_alloy_cables": "3x Red Alloy cables",
     "questbook.astrogreg.ulv.progression.andesite_alloy": "The Backbone of the Kinetic Age",
@@ -330,6 +331,16 @@
     "questbook.astrogreg.ulv.progression.wrought_iron_man.description_0": "With a campfire and a little you'll be able to convert your iron ingots into wrought iron, serving as a stronger alternative to iron for making tools.",
     "questbook.astrogreg.ulv.progression.bronze_materials.description_0": "Optionally, you can jump right in to the Steam Age if you would like, it just means that you would need to collect the materials for bronze first.",
     "questbook.astrogreg.ulv.progression.bronze_materials.description_1": "This will require you to collect copper ore for copper and cassiterite ore for tin.",
+    "questbook.astrogreg.ulv.progression.crushing_rocks.description": "By using a hammer, you can crush asteroid stone down into gravel and sand in a crafting interface or on a cutting board. Don't worry, we'll give you better ways to handle this later.",
+    "questbook.astrogreg.ulv.progression.obtaining_clay.description": "This might be a bit overwhelming to figure out in the recipe viewer, so here's some pointers. Early on there's five decent ways to get clay: bulk washing sand, chopping it on a cutting board, combining it with water in a crafting interface, purifying it with a pure daisy, or milling gravel.",
+    "questbook.astrogreg.ulv.progression.obtaining_steel.description": "You'll need to make this multiblock in order to produce steel, the backbone material for the Industrial Era you're about begin. You should probably make a couple of these with shared walls and let them work for a while.",
+
+    "questbook.astrogreg.lv.progression.stocking_circuits": "Stock Up on Circuits!",
+    "questbook.astrogreg.lv.progression.important_machines": "Important Machines",
+
+    
+    "questbook.astrogreg.lv.progression.stocking_circuits.description": "It's a good idea to start batch crafting these circuits. 8 will be enough to craft a few machines and get started on LV, but you're going to need a lot more in the future.",
+    "questbook.astrogreg.lv.progression.important_machines.description": "The Wiremill, Bender, and Lathe are crucial machines for processing your ingots more efficiently, so it is advisable to set them up as early as possible.",
 
     "questbook.astrogreg.botania.flower_power": "Flower Power",
     "questbook.astrogreg.botania.easy_dyes": "Easy Dyes",

@@ -144,6 +144,7 @@
 		}
 		{
 			dependencies: ["4FB031B0CAF640D8"]
+			description: ["{questbook.astrogreg.ulv.progression.crushing_rocks.description}"]
 			icon: {
 				Count: 1
 				id: "gtceu:wrought_iron_hammer"
@@ -190,6 +191,7 @@
 		}
 		{
 			dependencies: ["5A045AE730CA21A0"]
+			description: ["{questbook.astrogreg.ulv.progression.obtaining_clay.description}"]
 			hide_dependency_lines: false
 			hide_details_until_startable: false
 			hide_text_until_complete: false
@@ -280,6 +282,7 @@
 		}
 		{
 			dependencies: ["69A0A70D8FFC8411"]
+			description: ["{questbook.astrogreg.ulv.progression.obtaining_steel.description}"]
 			id: "5A0B6CE9C45F274E"
 			rewards: [{
 				id: "07D23CB10547482F"
@@ -937,7 +940,7 @@
 				id: "11754123EAAD5B44"
 				type: "checkmark"
 			}]
-			title: "{questbook.astrogreg.creosote.title}"
+			title: "{questbook.astrogreg.ulv.progression.creosote}"
 			x: 0.0d
 			y: -4.5d
 		}

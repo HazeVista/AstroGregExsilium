@@ -485,7 +485,7 @@ ServerEvents.recipes(event => {
 
     gt.charcoal_kiln('charcoal_block_charcoal_kiln')
       .itemInputs('8x #minecraft:logs_that_burn')
-      .itemOutputs('gtceu:charcoal_block')
+      .itemOutputs('gtceu:charcoal_block', 'gtceu:dark_ash_dust')
       .duration(240)
     //#endregion
 

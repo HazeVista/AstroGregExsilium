@@ -1,0 +1,101 @@
+
+[general]
+# Web server port (1-65535).
+port = 2324
+# Allow administrators and trusted localhost users to view and edit server settings through the web panel.
+allow_server_settings_editing = true
+# Password for the Admin web account. Keep this secret.
+password = 'K7HgNNX18FlLGw5U'
+# Allow loopback clients to access the panel as admin without a password.
+allow_no_password_on_localhost = true
+# Comma-separated trusted proxy IPs or CIDRs. Loopback proxies are trusted automatically.
+# Only trust proxies you control; their forwarded client address affects admin access.
+trusted_proxies = ''
+# Allow individual player accounts. When false, only the Admin account can log in.
+public_mode = true
+# Unauthenticated requests per client per minute (1-1000).
+max_requests_before_logged_in_per_minute = 20
+# Check for mod updates.
+check_for_updates = true
+# Default web theme: builtin:default or server:<theme id>.
+# Server theme ZIPs are read from the themes directory at server startup.
+default_theme = 'builtin:default'
+
+[telemetry]
+# Send a hashed mod version, Minecraft version, public mode, singleplayer status and a per-start session ID over HTTPS.
+# Disable here or with /ae2webintegration telemetry off. No player, world or network contents are sent.
+enabled = true
+
+[notifications]
+# Minimum crafting duration in seconds for a notification. Zero disables this filter.
+minimum_crafting_duration_seconds = 0
+# Minimum crafted amount for a notification. Both notification minimums must be met.
+minimum_crafting_amount = 0
+# Web UI address opened when an ntfy notification is clicked. Empty disables the link.
+full_domain = ''
+
+[discord]
+# Discord webhook URL. Empty disables notifications; public mode must also be disabled.
+webhook = ''
+# Crafting notification style: SIMPLE (text), SMALL_ICON (item thumbnail), IMAGE_CARD (dark card). Images use the installed icon pack when available.
+crafting_style = 'IMAGE_CARD'
+# Role to mention in notifications. Empty disables mentions.
+role_id = ''
+
+[ntfy]
+# ntfy host. Empty disables this destination. https is assumed when no protocol is set.
+host = ''
+# ntfy topic. Empty disables this destination.
+topic = ''
+# ntfy username. Leave empty when the topic does not require authentication.
+user = ''
+# ntfy password. Leave empty when the topic does not require authentication.
+password = ''
+
+# Per-network history bounds and defaults. Reload applies bounds immediately; database cleanup follows in the background.
+[resource_history]
+# Maximum history records per network; the cap can shorten the selected retention.
+# Approximate rows: days * 86400 * (active flow resources / flow seconds + changed stock resources / stock seconds), plus coverage and initial samples.
+# Example: 100 active flow resources each minute for 7 days produce 1008000 FLOW rows before stock and coverage.
+history_max_rows_per_grid = 250000
+
+# Seconds between saved quantity samples; each network selects a value within these bounds.
+[resource_history.stock_sample_interval_seconds]
+min = 60
+max = 900
+default = 300
+
+# Seconds covered by each saved input/output total; recent activity remains independent.
+[resource_history.flow_flush_interval_seconds]
+min = 60
+max = 900
+default = 60
+
+# Days of detailed history selected per network, subject to the record cap below.
+[resource_history.history_retention_days]
+min = 1
+max = 15
+default = 7
+
+# Completed crafting history bounds and defaults. Reload applies bounds immediately; database cleanup follows in the background.
+[crafting_history]
+# Maximum completed or cancelled crafting jobs per network; oldest jobs are removed in full.
+history_max_jobs_per_grid = 1000
+
+# Days of completed crafting history selected per network, subject to the job cap below.
+[crafting_history.history_retention_days]
+min = 1
+max = 15
+default = 7
+
+# Live observation and background capacity controls. Changes apply on the next server tick.
+[resource_tracking]
+# Minimum observation interval of a storage or crafting CPU view while it is in use, in milliseconds.
+active_interval_millis = 250
+# Maximum interval between full storage reconciliations, in seconds.
+reconciliation_interval_seconds = 300
+# Maximum distinct resource identities retained by one network's active tracker.
+max_resources_per_grid = 262144
+# Shared background queue capacity in resource/flow rows. Overflow reports a gap.
+max_queued_rows = 1048576
+

@@ -44,6 +44,30 @@
 			x: -0.5d
 			y: -3.0d
 		}
+		{
+			dependencies: ["5A5785FB2FC7431B"]
+			id: "3E9E3F1150E87D03"
+			shape: "square"
+			tasks: [{
+				id: "6DB7718868B183A9"
+				item: "astrogreg:primitive_fermentation_vat"
+				type: "item"
+			}]
+			x: -0.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["69A0A70D8FFC8411"]
+			id: "26B6EDD2E38D6DB9"
+			shape: "square"
+			tasks: [{
+				id: "78C2923A9FE9FB42"
+				item: "astrogreg:charcoal_kiln"
+				type: "item"
+			}]
+			x: -2.0d
+			y: -4.5d
+		}
 	]
 	title: "{questbook.astrogreg.multiblocks.title}"
 }

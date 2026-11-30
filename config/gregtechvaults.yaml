@@ -52,7 +52,7 @@ vaultValues:
     titaniumWireless: true
 
 wirelessTerminal:
-  # Base distance in blocks that the wireless terminal can connect to a vault
+  # Connection distance in blocks for the base LV wireless terminal
   # Default: 64
   connectionDistance: 64
 
@@ -61,32 +61,28 @@ wirelessTerminal:
   # Default: false
   infiniteRange: false
 
-  # The range multiplier applied by the LV emitter
-  # Default: 1.5
-  lvEmitterBonus: 1.5
-
   # The range multiplier applied by the MV emitter
   # Default: 2.0
   mvEmitterBonus: 2.0
 
   # The range multiplier applied by the HV emitter
-  # Default: 2.5
+  # Default: 3.0
   hvEmitterBonus: 2.5
 
   # The range multiplier applied by the EV emitter
-  # Default: 3.0
+  # Default: 4.0
   evEmitterBonus: 3.0
 
   # The range multiplier applied by the IV emitter
-  # Default: 4.0
+  # Default: 5.0
   ivEmitterBonus: 4.0
 
   # The range multiplier applied by the LuV emitter
-  # Default: 5.0
+  # Default: 6.0
   luvEmitterBonus: 5.0
 
   # The range multiplier applied by the ZPM emitter
-  # Default: 6.0
+  # Default: 7.0
   zpmEmitterBonus: 6.0
 
   # The range multiplier applied by the UV emitter

@@ -26,7 +26,7 @@
 				item: "astrogreg:astrocredit"
 				type: "item"
 			}]
-			x: -1.5d
+			x: -0.5d
 			y: 0.0d
 		}
 		{
@@ -45,37 +45,7 @@
 				item: "astrogreg:astrocredit"
 				type: "item"
 			}]
-			x: 0.0d
-			y: 0.0d
-		}
-		{
-			icon: {
-				Count: 1
-				id: "botania:flight_tiara"
-				tag: {
-					variant: 0
-				}
-			}
-			id: "26C0EDE2CF1B98F3"
-			rewards: [{
-				id: "12A69F4FCC21B1C8"
-				item: {
-					Count: 1
-					id: "botania:flight_tiara"
-					tag: {
-						variant: 0
-					}
-				}
-				type: "item"
-			}]
-			tasks: [{
-				consume_items: true
-				count: 64L
-				id: "089EF1F1C0C6D456"
-				item: "astrogreg:astrocredit"
-				type: "item"
-			}]
-			x: 1.5d
+			x: 1.0d
 			y: 0.0d
 		}
 	]

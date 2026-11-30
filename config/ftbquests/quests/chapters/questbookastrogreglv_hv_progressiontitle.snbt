@@ -18,19 +18,56 @@
 	id: "039CCE60FD6C403F"
 	order_index: 1
 	quest_links: [ ]
-	quests: [{
-		dependencies: ["09081A1D55D298CD"]
-		id: "581ED1B628C0B1A2"
-		shape: "hexagon"
-		size: 1.5d
-		tasks: [{
-			count: 8L
-			id: "7BBA9B80C8608ADB"
-			item: { Count: 8, id: "gtceu:basic_electronic_circuit" }
-			type: "item"
-		}]
-		x: 0.0d
-		y: 0.0d
-	}]
+	quests: [
+		{
+			dependencies: ["09081A1D55D298CD"]
+			description: ["{questbook.astrogreg.lv.progression.stocking_circuits.description}"]
+			id: "581ED1B628C0B1A2"
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [{
+				count: 8L
+				id: "7BBA9B80C8608ADB"
+				item: { Count: 8, id: "gtceu:basic_electronic_circuit" }
+				type: "item"
+			}]
+			title: "{questbook.astrogreg.lv.progression.stocking_circuits}"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["581ED1B628C0B1A2"]
+			description: ["{questbook.astrogreg.lv.progression.important_machines.description}"]
+			icon: "gtceu:lv_machine_hull"
+			id: "6A5D46AFAA56E0DB"
+			shape: "rsquare"
+			tasks: [
+				{
+					icon: "gtceu:lv_machine_hull"
+					id: "748CFC137237E7DD"
+					item: "gtceu:lv_machine_hull"
+					type: "item"
+				}
+				{
+					id: "2C10C81CBED94B52"
+					item: "gtceu:lv_wiremill"
+					type: "item"
+				}
+				{
+					id: "42C4362782BF399E"
+					item: "gtceu:lv_bender"
+					type: "item"
+				}
+				{
+					id: "21EFEA0783F8CFD7"
+					item: "gtceu:lv_lathe"
+					type: "item"
+				}
+			]
+			title: "{questbook.astrogreg.lv.progression.important_machines}"
+			x: 1.5d
+			y: 0.0d
+		}
+	]
 	title: "{questbook.astrogreg.lv_hv_progression.title}"
 }
