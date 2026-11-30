@@ -106,10 +106,6 @@ ItemEvents.tooltip(event => {
     multiTooltip(event, 'gregtechvaults:large_titanium_vault', [
         { text: 'astrogreg.multiblock_controller.tooltip' }
     ])
-
-    multiTooltip(event, 'astrogreg:charcoal_kiln', [
-        { text: 'astrogreg.charcoal_kiln.tooltip' }
-    ])
     //#endregion
 
 
