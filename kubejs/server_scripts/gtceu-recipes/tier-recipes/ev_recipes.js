@@ -43,6 +43,7 @@ ServerEvents.recipes(event => {
         E: 'gtceu:aluminium_single_cable',
         F: 'ad_astra:oxygen_distributor'
     })
+    .addMaterialInfo()
 
     gt.shaped('astrogreg:large_industrial_composter', [
         'ABA',
@@ -55,6 +56,7 @@ ServerEvents.recipes(event => {
         D: 'gtceu:ev_electric_motor',
         E: 'gtceu:ev_machine_hull'
     })
+    .addMaterialInfo()
     //#endregion
 
 })

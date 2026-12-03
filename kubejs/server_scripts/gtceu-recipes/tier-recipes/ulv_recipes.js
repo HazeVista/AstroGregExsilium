@@ -482,6 +482,7 @@ ServerEvents.recipes(event => {
       B: 'gtceu:iron_plate',
       C: 'gtceu:firebricks'
     })
+    .addMaterialInfo()
 
     gt.charcoal_kiln('charcoal_block_charcoal_kiln')
       .itemInputs('8x #minecraft:logs_that_burn')
@@ -1012,6 +1013,7 @@ ServerEvents.recipes(event => {
       D: 'gtceu:tempered_glass',
       E: 'gtceu:copper_screw'
     })
+    .addMaterialInfo()
 
     gt.primitive_fermentation_vat('ferment_salt_water')
       .notConsumable('gtceu:salt_dust')

@@ -361,7 +361,8 @@ ItemEvents.tooltip(event => {
         ['large_primitive_composter'], ['large_steam_rock_crusher'],
         ['large_rock_crusher'], ['large_steel_kinetic_alternator'],
         ['large_provisioning_complex'], ['primitive_fermentation_vat'],
-        ['large_industrial_composter'],
+        ['large_industrial_composter'], ['aggregate_processing_mill'],
+        ['aggregate_processing_plant'], 
     ]
 
     ageControllers.forEach(([name, tooltip]) => { 
