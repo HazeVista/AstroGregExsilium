@@ -29,7 +29,7 @@ ServerEvents.recipes(event => {
       { id: 'cabbage_leaf', input: 'farmersdelight:cabbage', outputs: ['2x farmersdelight:cabbage_leaf'], duration: 80, EUt: 2 },
       { id: 'cod_slice', input: 'minecraft:cod', outputs: ['2x farmersdelight:cod_slice', 'minecraft:bone_meal'], duration: 70, EUt: 3 },
       { id: 'cooked_chicken_cuts', input: 'minecraft:cooked_chicken', outputs: ['2x farmersdelight:cooked_chicken_cuts', 'minecraft:bone_meal'], duration: 70, EUt: 3 },
-      { id: 'pumpkin_pie_slice', input: 'minecraft:pumpkin_pie', outputs: ['6x delightful:pumpkin_pie_slice'], duration: 100, EUt: 2 },
+      { id: 'pumpkin_pie_slice', input: 'minecraft:pumpkin_pie', outputs: ['6x farmersdelight:pumpkin_pie_slice'], duration: 100, EUt: 2 },
       { id: 'baklava_slice', input: 'delightful:baklava', outputs: ['6x delightful:baklava_slice'], duration: 100, EUt: 2 },
       { id: 'salmonberry_pie_slice', input: 'delightful:salmonberry_pie', outputs: ['6x delightful:salmonberry_pie_slice'], duration: 100, EUt: 2 },
       { id: 'melon_slice_alt', input: 'minecraft:melon', outputs: ['8x minecraft:melon_slice'], duration: 100, EUt: 2 },
