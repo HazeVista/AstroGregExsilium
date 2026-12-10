@@ -247,7 +247,7 @@ ServerEvents.recipes(event => {
       'gtceu:brick_wooden_form'
     )
 
-    event.recipes.farmersdelight.cutting('#forge:glass/colorless', '#forge:tools/wire_cutters', [Item.of('gtceu:glass_tube').withChance(0.2)])
+    event.recipes.farmersdelight.cutting('#forge:glass/colorless', '#forge:tools/wire_cutters', [Item.of('gtceu:glass_tube').withChance(0.5)])
 
 
     event.shapeless('gtceu:rubber_ingot', 'gtceu:formed_rubber_ingot').replaceIngredient('gtceu:formed_rubber_ingot', 'gtceu:brick_wooden_form')
@@ -317,8 +317,8 @@ ServerEvents.recipes(event => {
 
     //#region stone crushing 
     event.recipes.farmersdelight.cutting('minecraft:cobblestone', '#forge:tools/hammers', 'minecraft:gravel')
-    event.recipes.farmersdelight.cutting('astrogreg:cobbled_asteroid_stone', '#forge:tools/pickaxes', 'astrogreg:asteroid_gravel')
-    event.recipes.farmersdelight.cutting('astrogreg:asteroid_stone', '#forge:tools/pickaxes', 'astrogreg:cobbled_asteroid_stone')
+    event.recipes.farmersdelight.cutting('astrogreg:cobbled_asteroid_stone', '#forge:tools/hammers', 'astrogreg:asteroid_gravel')
+    event.recipes.farmersdelight.cutting('astrogreg:asteroid_stone', '#forge:tools/hammers', 'astrogreg:cobbled_asteroid_stone')
     event.recipes.farmersdelight.cutting('astrogreg:asteroid_gravel', '#forge:tools/hammers', ['astrogreg:asteroid_sand', Item.of('minecraft:flint').withChance(0.2)])
     event.recipes.farmersdelight.cutting('minecraft:gravel', '#forge:tools/hammers', ['minecraft:sand', Item.of('minecraft:flint').withChance(0.2)])
 
@@ -402,37 +402,33 @@ ServerEvents.recipes(event => {
         .duration(98)
         .EUt(2)
 
-    event.shaped('minecraft:gravel', [
-      'A',
-      'B'
-    ], {
-      A: '#forge:tools/hammers',
-      B: 'minecraft:cobblestone'
-    })    
+    event.shapeless('minecraft:gravel', [
+      '#forge:tools/hammers',
+      'minecraft:cobblestone'
+    ])
 
-    event.shaped('minecraft:sand', [
-      'A',
-      'B'
-    ], {
-      A: '#forge:tools/hammers',
-      B: 'minecraft:gravel'
-    })  
-    
-    event.shaped('astrogreg:asteroid_gravel', [
-      'A',
-      'B'
-    ], {
-      A: '#forge:tools/hammers',
-      B: 'astrogreg:cobbled_asteroid_stone'
-    })    
+    event.shapeless('minecraft:sand', [
+      '#forge:tools/hammers',
+      'minecraft:gravel'
+    ])
 
-    event.shaped('astrogreg:asteroid_sand', [
+    event.shapeless('astrogreg:asteroid_gravel', [
+      '#forge:tools/hammers',
+      'astrogreg:cobbled_asteroid_stone'
+    ])
+
+    event.shapeless('astrogreg:asteroid_sand', [
+      '#forge:tools/hammers',
+      'astrogreg:asteroid_gravel'
+    ])
+
+    event.shaped('astrogreg:asteroid_stone_dust', [
       'A',
       'B'
     ], {
-      A: '#forge:tools/hammers',
-      B: 'astrogreg:asteroid_gravel'
-    }) 
+      A: 'astrogreg:cobbled_asteroid_stone',
+      B: '#forge:tools/mortars'
+    })
 
     event.shaped('4x astrogreg:hard_asteroid_stone', [
       'AA ',
@@ -488,6 +484,11 @@ ServerEvents.recipes(event => {
       .itemInputs('8x #minecraft:logs_that_burn')
       .itemOutputs('gtceu:charcoal_block', 'gtceu:dark_ash_dust')
       .duration(240)
+
+    gt.charcoal_kiln('charcoal_stick_charcoal_kiln')
+      .itemInputs('16x minecraft:stick')
+      .itemOutputs('minecraft:charcoal')
+      .duration(160)
     //#endregion
 
       
