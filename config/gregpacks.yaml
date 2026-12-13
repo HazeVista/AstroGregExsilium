@@ -78,6 +78,41 @@ OmniPackBaseValues:
     # Default: 4
     elitePackChargingSlots: 4
 
+  # Primitive OmniPack Base Values
+  # The Primitive OmniPack has no fluid or EU storage
+  primitivePack:
+    # Show the Primitive OmniPack in the creative tab, EMI and JEI
+    # Packs that already exist keep working when this is false
+    # Default: false
+    primitivePackEnabled: false
+
+    # Base number of slots for the Primitive OmniPack (1 or more)
+    # Default: 27
+    primitivePackItemSlots: 27
+
+    # Number of upgrade slots on the Primitive OmniPack (1 or more)
+    # Default: 4
+    primitivePackUpgradeSlots: 4
+
+    # Comma-separated list of module IDs the Primitive OmniPack can't take, e.g. "charging_module_1, jetpack_module_1"
+    # Use the registry names (the part after gregpacks:). Unknown IDs will be logged as warnings.
+    # Default: fluid_module_1, fluid_module_2, fluid_module_3, energy_module_1, energy_module_2, energy_module_3, charging_module_1, charging_module_2, charging_module_3, jetpack_module_1, jetpack_module_2
+    primitivePackBlockedModules: fluid_module_1, fluid_module_2, fluid_module_3, energy_module_1, energy_module_2, energy_module_3, charging_module_1, charging_module_2, charging_module_3, jetpack_module_1, jetpack_module_2
+
+  # Maximum NBT size in bytes of one OmniPack: items, modules, charging, toolbelt, stonecutter and crafting grid together
+  # Inserts that would go over it are refused, items can always be taken out
+  # A pack already over the limit keeps working and accepts items again once it is under
+  # 0 or less turns the limit off
+  # Default: 524288 (512 KiB)
+  maxPackNbtBytes: 524288
+
+  # Max OmniPack NBT size in bytes that a recipe using the copy_nbt condition can copy from input to output
+  # The copied data is stored in the machine's running recipe and synced to nearby players, so keep it small
+  # Packs with NBT size greater than the limit will fail the recipe condition with a message. Nothing is lost
+  # 0 or less turns the limit off
+  # Default: 65536 (64 KiB)
+  maxCopyNbtBytes: 65536
+
 # Config options for Upgrade Modules
 ModuleValues:
   # Number of slots added by the Item Capacity Module I
@@ -125,6 +160,16 @@ ModuleValues:
   # Default: 18
   jetpackModule2EUCost: 90
 
+  # Horizontal speed of the Jetpack Module I (0.0-1.0)
+  # Not blocks per tick: actual speed grows much faster than this number
+  # Default: 0.15
+  jetpackModule1Speed: 0.15
+
+  # Horizontal speed of the Jetpack Module II at speed setting 3 (0.0-1.0)
+  # Not blocks per tick: actual speed grows much faster than this number
+  # Default: 0.35
+  jetpackModule2Speed: 0.35
+
   # Pickup radius in blocks of the Magnet Module I
   # Default: 5
   magnetModule1Radius: 5
@@ -149,6 +194,10 @@ ModuleValues:
   # Default: 16.00
   chargingModule3Multiplier: 16.0
 
+  # Lowest Charging Module tier that can charge electric tools in the toolbelt (1-3)
+  # Default: 2
+  toolbeltChargingMinTier: 2
+
   # Number of filter slots of the Void Module I (1-81)
   # Default: 16
   voidModule1Slots: 16
@@ -161,9 +210,57 @@ ModuleValues:
   # Default: 8
   voidModule2Rules: 8
 
+  # The Feeding Module eats when the food level is below this value (1-20)
+  # 20 means it eats whenever any hunger is missing
+  # Default: 20
+  feedingModuleHungerThreshold: 20
+
+  # Ticks between Feeding Module checks (1-200)
+  # Default: 100
+  feedingModuleInterval: 100
+
+  # Allow the Toolbelt Module's Auto-swap, which puts the best belt tool in your hand when you start mining
+  # False hides the toggle and turns the feature off. Auto-replace is not affected.
+  # Default: true
+  toolbeltAutoSwapEnabled: true
+
   # Comma-separated list of module IDs to disable, e.g. "crafting_module, jetpack_module_1, jetpack_module_2"
   # Disabled modules can't be installed, installed copies stop working, and they are hidden from EMI/JEI.
   # Use the registry names (the part after gregpacks:). Unknown IDs will be logged as warnings.
-  # Default: empty (nothing disabled)
-  disabledModules: [Ljava.lang.String;@17b48f60
+  # Default: processing_module
+  disabledModules: "processing_module"
+
+# Optional TerraFirmaCraft compatibility
+# Does nothing when TerraFirmaCraft is not installed
+TFCCompatibility:
+  # Master switch for all TerraFirmaCraft integration. Does nothing if TFC isn't part of your pack.
+  # False will turn off all integration.
+  # Default: true
+  enabled: true
+
+  # Packs refuse items that TerraFirmaCraft sizes as Huge
+  # The Oversize Module lets a pack hold them and is disabled if false.
+  # Default: true
+  blockHugeItems: true
+
+  # The Feeding Module also eats from TFC Lunch Boxes
+  # Default: true
+  lunchBoxFeeding: true
+
+  # Also eat from TFC Lunch Boxes in the player's inventory, not only those inside the pack
+  # Default: true
+  lunchBoxesInInventory: true
+
+  # Eat food from lunch boxes before loose food in the pack
+  # Loose food is eaten first by default so the preserved food in lunch boxes lasts longer
+  # Default: false
+  lunchBoxFoodFirst: false
+
+  # Allow the Feeding Module to eat rotten food, with TFC's usual bad effects
+  # Default: false
+  eatRottenFood: false
+
+  # Only eat TFC food when the player is missing at least as much hunger as the food restores
+  # Default: true
+  avoidWastingFood: true
 

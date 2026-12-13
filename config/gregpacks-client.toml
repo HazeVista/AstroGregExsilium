@@ -1,0 +1,16 @@
+
+[jetpack_effects]
+	#Jetpack flame and smoke particles: 0 = off, 1 = low, 2 = normal
+	#Range: 0 ~ 2
+	particles = 2
+	#Jetpack engine sound volume for you and nearby players: 0.0 = off, 1.0 = full
+	#Range: 0.0 ~ 1.0
+	soundVolume = 1.0
+
+[gui]
+	#Number of rows shown in the OmniPack until the scroll bar appears
+	#Selecting 0 will automatically adjust the UI to fit the window
+	#Default: 6
+	#Range: 0 ~ 50
+	packRows = 6
+

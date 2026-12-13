@@ -1,6 +1,8 @@
 # Chloride client settings, organized by feature
-# Hides non-performance pages and options from the Sodium settings screen (for modpack makers)
-modpackMode = false
+# Option ids locked on the settings screen (for modpack makers), like 'chloride:fast_chests'; 'modid:all' locks a whole mod. SETTINGS.md of the repository lists every id
+# Allows empty arrays
+# Array size must be greater 2147483647
+lockedOptions = []
 
 [fullscreen]
   # Fullscreen and borderless window behavior
@@ -15,46 +17,154 @@ modpackMode = false
   # Accepted values are: [ATTACH, REPLACE, OFF]
   attachModeF11 = "ATTACH"
 
-[fpsDisplay]
-  # FPS and system details overlay
-  # Accepted values are: [OFF, SIMPLE, ADVANCED]
-  mode = "ADVANCED"
+  # With V-Sync on, allows the driver to tear instead of stalling when a frame arrives late
+  adaptiveSync = false
 
-  # Accepted values are: [LEFT, CENTER, RIGHT]
-  align = "LEFT"
+[overlay]
+  # Chloride HUD overlays
+  # Accepted values are: [NONE, SHADOW, BACKGROUND]
+  contrast = "SHADOW"
 
-  # Accepted values are: [TOP, CENTER, BOTTOM]
-  verticalAlign = "TOP"
+  # Value must be less than '200' and greater than '50'
+  scale = 100
 
-  # Accepted values are: [OFF, ALL, GPU_ONLY, RAM_ONLY]
-  systemDetails = "OFF"
+[overlay.fps]
+    # FPS and system stats overlay
+    # Accepted values are: [OFF, SIMPLE, ADVANCED]
+    mode = "ADVANCED"
 
-  # Value must be greater than 0
-  margin = 12
+    # Accepted values are: [OFF, ALL, GPU_ONLY, RAM_ONLY]
+    systemDetails = "OFF"
 
-  # Value must be greater than 0
-  verticalMargin = 12
-  shadow = false
+    # Shows the active graphics engine next to the GPU usage
+    engine = false
 
-[fog]
-  # Fog rendering and the sky blue band
-  enabled = true
-  onOverworld = true
-  onNether = true
-  onEnd = true
-  blueBand = true
+    # Shows the JVM allocated memory (-Xmx) in GB next to the MEM usage
+    totalMemory = false
 
-  # Overrides vanilla fog with the start/end/shape values below
-  custom = false
+    # Accepted values are: [LEFT, CENTER, RIGHT]
+    align = "LEFT"
 
-  # Value must be less than '1000' and greater than '-1000'
-  start = 0
+    # Accepted values are: [TOP, CENTER, BOTTOM]
+    verticalAlign = "TOP"
 
-  # Value must be less than '10000' and greater than '100'
-  end = 192
+    # Value must be greater than 0
+    margin = 12
 
-  # Accepted values are: [SPHERE, CYLINDER]
-  shape = "CYLINDER"
+    # Value must be greater than 0
+    verticalMargin = 12
+
+    # Value must be less than '90' and greater than '0'
+    transparency = 0
+
+[overlay.coords]
+    # Coordinates, rotation and facing overlay
+    # Accepted values are: [OFF, SIMPLE, ROTATION, FACING, ALL]
+    mode = "OFF"
+    colors = true
+
+    # Renders rotation/facing on their own line under the coordinates
+    rotationNewLine = false
+
+    # Value must be less than '90' and greater than '0'
+    rotationTransparency = 75
+
+    # Accepted values are: [LEFT, CENTER, RIGHT]
+    align = "CENTER"
+
+    # Accepted values are: [TOP, CENTER, BOTTOM]
+    verticalAlign = "BOTTOM"
+
+    # Value must be greater than 0
+    margin = 0
+
+    # Value must be greater than 0
+    verticalMargin = 170
+
+    # Value must be less than '90' and greater than '0'
+    transparency = 75
+
+[overlay.biome]
+    # Current biome overlay
+    enabled = false
+
+    # Tints the biome name by its category (cold, jungle, ocean, nether...)
+    colorByBiome = true
+
+    # Accepted values are: [LEFT, CENTER, RIGHT]
+    align = "RIGHT"
+
+    # Accepted values are: [TOP, CENTER, BOTTOM]
+    verticalAlign = "TOP"
+
+    # Value must be greater than 0
+    margin = 12
+
+    # Value must be greater than 0
+    verticalMargin = 12
+
+    # Value must be less than '90' and greater than '0'
+    transparency = 75
+
+    # Drops transparency to 0 for 3 seconds when the value changes
+    lightOnChange = true
+
+[overlay.running]
+    # Sprint state overlay
+    enabled = false
+
+    # Accepted values are: [LEFT, CENTER, RIGHT]
+    align = "RIGHT"
+
+    # Accepted values are: [TOP, CENTER, BOTTOM]
+    verticalAlign = "BOTTOM"
+
+    # Value must be greater than 0
+    margin = 12
+
+    # Value must be greater than 0
+    verticalMargin = 12
+
+    # Value must be less than '90' and greater than '0'
+    transparency = 75
+
+    # Drops transparency to 0 for 3 seconds when the value changes
+    lightOnChange = true
+
+[interface]
+  # Interface and HUD tweaks
+  # Hides the JEI/REI/EMI ingredient overlay until the search field is focused
+  hideJREMI = false
+  hideJREMIHint = false
+  fontShadows = true
+  fastLanguageReload = true
+
+  # Settings screen style
+  # Accepted values are: [SODIUM, CHLORIDE, VANILLA, TEXTRUE, POPULI]
+  settingsScreen = "CHLORIDE"
+
+  # Shows item id and durability on tooltips without F3+H
+  advancedTooltips = false
+
+  # Keeps the shift+F3 profiler pie chart always visible
+  profilerPie = false
+
+[interface.toasts]
+    # Toast popup toggles
+    enabled = true
+    advancements = true
+    recipes = true
+    system = true
+    tutorial = true
+
+[interface.debug]
+    # Debug screen (F3) tweaks
+    # Rebuilds the F3 text on an interval instead of every frame
+    steady = false
+
+    # Ticks between two rebuilds of the steady F3 text
+    # Value must be less than '40' and greater than '1'
+    interval = 10
 
 [world]
   # World rendering tweaks
@@ -64,7 +174,7 @@ modpackMode = false
   # Accepted values are: [OFF, FAST, SLOW]
   chunkFadeSpeed = "SLOW"
 
-  # Accepted values are: [ALL, OFF]
+  # Accepted values are: [OFF, LESS, HALF, LOT, ALL]
   leavesCulling = "OFF"
 
   # Y level where the dark below-horizon void plane starts rendering; 63 keeps vanilla behavior, lower it to remove the dark sky band at low heights
@@ -74,11 +184,93 @@ modpackMode = false
   # Keeps the skybox from clipping on very low render distances by enforcing a minimum sky far-plane
   farSkybox = true
 
-[nametags]
-  # Nametag rendering toggles
-  entities = true
-  players = true
-  items = true
+  # Renders the piston push animation; disabled makes pistons snap to their final state
+  pistonPush = true
+
+  # Brightness in percent beyond the vanilla slider. 100 keeps the vanilla setting and 1500 lights everything fully
+  # Value must be less than '1500' and greater than '100'
+  brightness = 100
+
+  # Client light updates; disabled freezes the lighting, meant for benchmarks and screenshots
+  lightUpdates = true
+
+  # Shows a reminder on the debug screen while light updates are disabled
+  lightUpdatesWarning = true
+
+[world.fog]
+    # Fog rendering and the sky blue band
+    enabled = true
+    onOverworld = true
+    onNether = true
+    onEnd = true
+    blueBand = true
+
+    # Overrides vanilla fog with the start/end/shape values below
+    custom = false
+
+    # Value must be less than '1000' and greater than '-1000'
+    start = 0
+
+    # Value must be less than '10000' and greater than '100'
+    end = 192
+
+    # Accepted values are: [SPHERE, CYLINDER]
+    shape = "CYLINDER"
+
+[world.animations]
+    # Texture animations of the block atlas, grouped by texture name
+    enabled = true
+    water = true
+    lava = true
+
+    # Every texture with 'fire' in its name, campfires included
+    fire = true
+    portal = true
+    sculk = true
+
+    # Every animated texture outside the groups above
+    other = true
+
+[world.sky]
+    # Sky rendering toggles
+    # Sky dome, sunrise glow and the dark plane under the horizon
+    dome = true
+    sun = true
+    moon = true
+    stars = true
+
+    # Disabled gives the sky the same color in every biome
+    biomeColors = true
+
+[world.weather]
+    # Weather visuals and sound; rain rendering and splashes keep their own toggles under particles
+    # Disabled hides rain, snow, splashes, the rain sound, the darkening and the lightning flashes
+    enabled = true
+    sound = true
+
+    # Rain and thunder darkening of the sky, the clouds, the fog and the light
+    darkening = true
+    flash = true
+
+[world.shading]
+    # Vanilla shadows for the faces Sodium's smooth lighting brightens, the ones that sit inside their block
+    # Percent of the vanilla shadow given back. 0 keeps Sodium's lighting and 100 matches vanilla
+    # Value must be less than '100' and greater than '0'
+    shadowyness = 0
+
+    # Limits the shadowyness to path blocks
+    onlyPaths = false
+
+    # Lights path blocks with the vanilla algorithm instead of Sodium's, whatever the shadowyness is
+    vanillaPaths = false
+
+[player]
+  # Player camera and effect toggles
+  # Removes the camera height smoothing when sneaking
+  fastSneak = false
+
+  # Blocks vanilla post-process shaders (creeper/enderman spectator effects)
+  clearSpectator = false
 
 [darkness]
   # True darkness feature
@@ -110,19 +302,6 @@ modpackMode = false
   # Value must be less than '1.0' and greater than '0.0'
   fullMoonBright = 0.25
 
-[interface]
-  # Interface and HUD tweaks
-  # Hides the JEI/REI/EMI ingredient overlay until the search field is focused
-  hideJREMI = false
-  hideJREMIHint = false
-  fontShadows = true
-  fastLanguageReload = true
-
-[fastBlocks]
-  # Renders chests and beds as simple static block models
-  chests = false
-  beds = false
-
 [particles]
   # Particle toggles
   rain = true
@@ -135,60 +314,88 @@ modpackMode = false
   # Array size must be greater 2147483647
   disabled = []
 
-[culling]
-  # Entity and tile-entity distance culling
-  tileEntities = true
+[entities.nametags]
+    # Entity rendering tweaks
+    # Nametag rendering toggles
+    entities = true
+    players = true
+    items = true
 
-  # Squared horizontal distance in blocks
-  # Value must be less than '16384' and greater than '0'
-  tileEntityDistanceX = 4096
+[entities.details]
+    # Render toggles for decorative entities and block entities
+    # Armor stands showing a custom name keep rendering, servers use them as floating text
+    armorStands = true
+    paintings = true
 
-  # Value must be less than '256' and greater than '0'
-  tileEntityDistanceY = 32
-  entities = true
+    # Item frames holding a map keep rendering
+    itemFrames = true
+    enchantingBook = true
+    beaconBeam = true
 
-  # Maximum rendered entities; 512 disables the limit
-  # Value must be less than '512' and greater than '0'
-  entityLimit = 512
+    # Ends the beacon beam at the top of the world instead of 1024 blocks above it
+    beaconBeamLimit = false
 
-  # Squared horizontal distance in blocks
-  # Value must be less than '16384' and greater than '0'
-  entityDistanceX = 4096
+[entities.culling]
+    # Entity and tile-entity distance culling
+    tileEntities = true
 
-  # Value must be less than '256' and greater than '0'
-  entityDistanceY = 32
-  monsters = false
+    # Squared horizontal distance in blocks
+    # Value must be less than '16384' and greater than '0'
+    tileEntityDistanceX = 4096
 
-  # Squared horizontal distance in blocks
-  # Value must be less than '16384' and greater than '0'
-  monsterDistanceX = 16384
+    # Value must be less than '256' and greater than '0'
+    tileEntityDistanceY = 32
+    entities = true
 
-  # Value must be less than '256' and greater than '0'
-  monsterDistanceY = 64
+    # Maximum rendered entities; 512 disables the limit
+    # Value must be less than '512' and greater than '0'
+    entityLimit = 512
 
-  # Entities never culled; 'modid:all' matches a whole namespace
-  # Allows empty arrays
-  # Array size must be greater 2147483647
-  entityWhitelist = [
-    "minecraft:ghast",
-    "minecraft:ender_dragon",
-    "iceandfire:all",
-    "create:all"
-  ]
+    # Squared horizontal distance in blocks
+    # Value must be less than '16384' and greater than '0'
+    entityDistanceX = 4096
 
-  # Allows empty arrays
-  # Array size must be greater 2147483647
-  monsterWhitelist = []
+    # Value must be less than '256' and greater than '0'
+    entityDistanceY = 32
+    monsters = false
 
-  # Allows empty arrays
-  # Array size must be greater 2147483647
-  tileEntityWhitelist = [
-    "waterframes:all"
-  ]
+    # Squared horizontal distance in blocks
+    # Value must be less than '16384' and greater than '0'
+    monsterDistanceX = 16384
+
+    # Value must be less than '256' and greater than '0'
+    monsterDistanceY = 64
+
+    # Entities never culled; 'modid:all' matches a whole namespace
+    # Allows empty arrays
+    # Array size must be greater 2147483647
+    entityWhitelist = [
+      "iceandfire:all",
+      "create:all"
+    ]
+
+    # Allows empty arrays
+    # Array size must be greater 2147483647
+    monsterWhitelist = [
+      "minecraft:ghast",
+      "minecraft:ender_dragon"
+    ]
+
+    # Allows empty arrays
+    # Array size must be greater 2147483647
+    tileEntityWhitelist = [
+      "waterframes:all"
+    ]
+
+[fastBlocks]
+  # Renders chests and beds as simple static block models
+  chests = false
+  beds = false
 
 [zoom]
   # Zoom keybind
   enabled = true
+  smooth = true
 
   # Value must be less than '100.0' and greater than '1.0'
   max = 50.0
