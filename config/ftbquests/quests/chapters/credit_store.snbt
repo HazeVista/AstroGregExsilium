@@ -11,10 +11,14 @@
 	quest_links: [ ]
 	quests: [
 		{
+			description: [
+				"This will modify the boots on your feet to increase your step height to a full block while wearing them!"
+				"&4&lWARNING:&r &4This will &onot&r &4work if you are not wearing boots.&r"
+			]
 			icon: "gtceu:hazmat_boots"
 			id: "01BAA5F46047D2AD"
 			rewards: [{
-				command: "/attribute @s forge:step_height_addition base set 0.5"
+				command: "/item modify entity @s armor.feet minecraft:step_height "
 				elevate_perms: true
 				id: "171F0554EB9F8B26"
 				type: "command"

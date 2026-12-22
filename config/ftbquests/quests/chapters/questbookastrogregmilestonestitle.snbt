@@ -926,6 +926,7 @@
 			y: -6.5d
 		}
 		{
+			dependencies: ["2A41430F9F043DF3"]
 			id: "3D956AF61264B491"
 			tasks: [{
 				id: "06E8E87361A48F0E"
@@ -947,7 +948,10 @@
 			y: -2.0d
 		}
 		{
-			dependencies: ["3D956AF61264B491"]
+			dependencies: [
+				"3D956AF61264B491"
+				"2A41430F9F043DF3"
+			]
 			id: "42F88AE5C1973F9E"
 			tasks: [{
 				id: "34DA03EDB7A1425A"
@@ -969,7 +973,10 @@
 			y: -1.0d
 		}
 		{
-			dependencies: ["42F88AE5C1973F9E"]
+			dependencies: [
+				"42F88AE5C1973F9E"
+				"2A41430F9F043DF3"
+			]
 			id: "5DA9AC7EB573E53D"
 			tasks: [{
 				id: "704D11F180EC75BD"
@@ -1099,6 +1106,16 @@
 			}]
 			x: 7.0d
 			y: 5.0d
+		}
+		{
+			id: "2A41430F9F043DF3"
+			tasks: [{
+				id: "309CE354DFC92501"
+				item: "astrogreg:industrial_astroport"
+				type: "item"
+			}]
+			x: 8.5d
+			y: -2.0d
 		}
 	]
 	title: "{questbook.astrogreg.milestones.title}"
