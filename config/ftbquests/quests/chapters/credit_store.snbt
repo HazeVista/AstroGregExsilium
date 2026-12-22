@@ -7,6 +7,14 @@
 	group: "77B4AB6C745B139B"
 	icon: "astrogreg:astrocredit"
 	id: "1FAF3C703F07BCA8"
+	images: [{
+		height: 1.0d
+		image: "kubejs:item/gtceu/astrocredit"
+		rotation: 0.0d
+		width: 1.0d
+		x: 0.0d
+		y: 0.0d
+	}]
 	order_index: 2
 	quest_links: [ ]
 	quests: [
@@ -30,7 +38,8 @@
 				item: "astrogreg:astrocredit"
 				type: "item"
 			}]
-			x: -0.5d
+			title: "Step Height"
+			x: -1.0d
 			y: 0.0d
 		}
 		{
@@ -42,6 +51,7 @@
 				table_id: 4971404230501340866L
 				type: "random"
 			}]
+			subtitle: "Aw dang it!"
 			tasks: [{
 				consume_items: true
 				count: 32L
@@ -49,8 +59,52 @@
 				item: "astrogreg:astrocredit"
 				type: "item"
 			}]
+			title: "Lets go gambling!"
 			x: 1.0d
 			y: 0.0d
+		}
+		{
+			icon: {
+				Count: 1
+				id: "travelanchors:travel_staff"
+				tag: {
+					Enchantments: [{
+						id: "travelanchors: range"
+						lvl: 3s
+					}]
+				}
+			}
+			id: "5385A1753FD0771C"
+			rewards: [{
+				id: "5D3BB966BE465B52"
+				item: {
+					Count: 1
+					id: "travelanchors:travel_staff"
+					tag: {
+						Enchantments: [{
+							id: "travelanchors:range"
+							lvl: 3s
+						}]
+					}
+				}
+				type: "item"
+			}]
+			subtitle: "Enchant it with Range III"
+			tasks: [
+				{
+					id: "4E6B96FB73ED8028"
+					item: "travelanchors:travel_staff"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "07775D1A37EA4C55"
+					item: "astrogreg:astrocredit"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 1.0d
 		}
 	]
 	title: "Credit Store"
