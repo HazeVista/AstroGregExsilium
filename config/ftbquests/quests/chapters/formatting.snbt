@@ -1,0 +1,36 @@
+{
+	always_invisible: true
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "formatting"
+	group: "5FF48795CF240136"
+	id: "7C34EEDE5FE1720A"
+	order_index: 5
+	quest_links: [ ]
+	quests: [{
+		description: [
+			"this is how drift (me) has styled them"
+			""
+			"&lBold&r relevent information within a quest's description"
+			"Tiers:"
+			"&eCreate"
+			"&6Steam Age"
+			"&8ULV &7LV &bMV &6HV"
+			"&5EV &1IV &dLuV &cZPM"
+			"&3UV &4UHV"
+			""
+			"Shapes:"
+			"Circle for unimportant quests"
+			"Squared circle for important quests"
+			"Square for multiblocks"
+			"Octagon for quest line start"
+			"Hexagon for quest line end"
+		]
+		id: "62CC6C4680EF3D9F"
+		size: 8.0d
+		title: "formatting"
+		x: 0.0d
+		y: 0.0d
+	}]
+	title: "formatting"
+}

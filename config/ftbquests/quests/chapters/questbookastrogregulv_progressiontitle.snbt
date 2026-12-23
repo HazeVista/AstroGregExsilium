@@ -77,74 +77,8 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["375620C5E4626304"]
-			description: [
-				"{questbook.astrogreg.ulv.progression.iron_man.description_0}"
-				""
-				"{questbook.astrogreg.ulv.progression.iron_man.description_1}"
-			]
-			icon: "minecraft:iron_ingot"
-			id: "489BFFC1809B3121"
-			rewards: [{
-				id: "0DEA1A9CEF29863B"
-				item: "astrogreg:astrocredit"
-				type: "item"
-			}]
-			shape: "rsquare"
-			tasks: [
-				{
-					count: 8L
-					id: "413C0E4C485244E6"
-					item: "minecraft:raw_iron"
-					type: "item"
-				}
-				{
-					count: 8L
-					id: "03DB61ADE516FC0B"
-					item: { Count: 4, id: "minecraft:iron_ingot" }
-					type: "item"
-				}
-				{
-					id: "0C8C47DF1FB2784F"
-					item: "minecraft:furnace"
-					type: "item"
-				}
-			]
-			title: "{questbook.astrogreg.ulv.progression.iron_man}"
-			x: -4.5d
-			y: 0.0d
-		}
-		{
-			dependencies: ["489BFFC1809B3121"]
-			description: ["{questbook.astrogreg.ulv.progression.wrought_iron_man.description_0}"]
-			icon: "gtceu:wrought_iron_ingot"
-			id: "4FB031B0CAF640D8"
-			rewards: [{
-				id: "743F9CCE3408E546"
-				item: "astrogreg:astrocredit"
-				type: "item"
-			}]
-			shape: "rsquare"
-			tasks: [
-				{
-					id: "6729B59D2EFE7B67"
-					item: "minecraft:campfire"
-					type: "item"
-				}
-				{
-					count: 8L
-					id: "21F9807A4E48518C"
-					item: "gtceu:wrought_iron_ingot"
-					type: "item"
-				}
-			]
-			title: "{questbook.astrogreg.ulv.progression.wrought_iron_man}"
-			x: -3.0d
-			y: 0.0d
-		}
-		{
-			dependencies: ["4FB031B0CAF640D8"]
-			description: ["{questbook.astrogreg.ulv.progression.crushing_rocks.description}"]
+			dependencies: ["18245763D6969D1B"]
+			description: ["By using a &lHammer&r, &lAsteroid Cobblestone&r can be crushed into &lAsteroid Gravel&r, and crushed again into &lAsteroid Sand&r."]
 			icon: {
 				Count: 1
 				id: "gtceu:wrought_iron_hammer"
@@ -167,1044 +101,2475 @@
 				item: "astrogreg:astrocredit"
 				type: "item"
 			}]
-			shape: "rsquare"
 			tasks: [
 				{
+					count: 16L
 					id: "49D999B86DF19227"
 					item: "astrogreg:cobbled_asteroid_stone"
+					optional_task: true
 					type: "item"
 				}
 				{
+					count: 16L
 					id: "2F91D6B19AB158F1"
 					item: "astrogreg:asteroid_gravel"
+					optional_task: true
 					type: "item"
 				}
 				{
+					count: 16L
 					id: "47D9885F837FA56F"
 					item: "astrogreg:asteroid_sand"
 					type: "item"
 				}
 			]
 			title: "{questbook.astrogreg.ulv.progression.crushing_rocks}"
-			x: -1.5d
-			y: 0.0d
-		}
-		{
-			dependencies: ["5A045AE730CA21A0"]
-			description: ["{questbook.astrogreg.ulv.progression.obtaining_clay.description}"]
-			hide_dependency_lines: false
-			hide_details_until_startable: false
-			hide_text_until_complete: false
-			id: "3E94EF74A4BFAFD4"
-			rewards: [{
-				id: "5660181987B6D5BB"
-				item: "astrogreg:astrocredit"
-				type: "item"
-			}]
-			shape: "rsquare"
-			tasks: [{
-				id: "7B4CF14F1DAE3449"
-				item: "minecraft:clay_ball"
-				type: "item"
-			}]
-			title: "{questbook.astrogreg.ulv.progression.obtaining_clay}"
-			x: 0.0d
-			y: 0.0d
-		}
-		{
-			dependencies: ["3E94EF74A4BFAFD4"]
-			icon: "gtceu:coke_oven_brick"
-			id: "6E11515858759D93"
-			rewards: [{
-				id: "2A79ACEAB08251EB"
-				item: "astrogreg:astrocredit"
-				type: "item"
-			}]
-			shape: "rsquare"
-			tasks: [
-				{
-					id: "2F085C96B230E479"
-					item: "gtceu:compressed_coke_clay"
-					type: "item"
-				}
-				{
-					id: "6355CEAF5CF13659"
-					item: "gtceu:coke_oven_brick"
-					type: "item"
-				}
-			]
-			title: "{questbook.astrogreg.ulv.progression.cokebrick}"
-			x: 0.0d
-			y: -1.5d
-		}
-		{
-			dependencies: ["6E11515858759D93"]
-			id: "52CF61D1CC25605F"
-			rewards: [{
-				id: "156D84D6DDD456ED"
-				item: "astrogreg:astrocredit"
-				type: "item"
-			}]
-			shape: "square"
-			tasks: [{
-				id: "641FD69BFB8A0962"
-				item: "astrogreg:coke_oven"
-				type: "item"
-			}]
-			x: 0.0d
-			y: -3.0d
-		}
-		{
-			dependencies: ["3E94EF74A4BFAFD4"]
-			icon: "gtceu:firebrick"
-			id: "69A0A70D8FFC8411"
-			rewards: [{
-				id: "7B2792E0A42F1825"
-				item: "astrogreg:astrocredit"
-				type: "item"
-			}]
-			shape: "rsquare"
-			tasks: [
-				{
-					id: "59FF3C03D61A6A5D"
-					item: "gtceu:compressed_fireclay"
-					type: "item"
-				}
-				{
-					id: "6C3BC02946989936"
-					item: "gtceu:firebrick"
-					type: "item"
-				}
-			]
-			title: "{questbook.astrogreg.ulv.progression.firebrick}"
-			x: 1.5d
-			y: 0.0d
-		}
-		{
-			dependencies: ["69A0A70D8FFC8411"]
-			description: ["{questbook.astrogreg.ulv.progression.obtaining_steel.description}"]
-			id: "5A0B6CE9C45F274E"
-			rewards: [{
-				id: "07D23CB10547482F"
-				item: "astrogreg:astrocredit"
-				type: "item"
-			}]
-			shape: "square"
-			tasks: [{
-				id: "623B686E36CF683D"
-				item: "gtceu:primitive_blast_furnace"
-				type: "item"
-			}]
-			title: "{questbook.astrogreg.ulv.progression.obtaining_steel}"
-			x: 3.0d
-			y: 0.0d
-		}
-		{
-			dependencies: ["5A0B6CE9C45F274E"]
-			id: "575B725657B44C4A"
-			rewards: [{
-				id: "3D6949418FE6F903"
-				item: "astrogreg:astrocredit"
-				type: "item"
-			}]
-			shape: "rsquare"
-			tasks: [{
-				id: "699C1E07D9D8AD08"
-				item: "gtceu:steel_ingot"
-				type: "item"
-			}]
-			title: "{questbook.astrogreg.ulv.progression.obtained_steel}"
-			x: 4.5d
-			y: 0.0d
-		}
-		{
-			dependencies: ["3A19171D4CAED23C"]
-			hide_dependency_lines: false
-			hide_text_until_complete: false
-			icon: "gtceu:bronze_brick_casing"
-			id: "4C27D7D7D1C08452"
-			rewards: [{
-				count: 3
-				id: "2365BC30BA420D68"
-				item: "astrogreg:astrocredit"
-				type: "item"
-			}]
-			shape: "rsquare"
-			size: 1.5d
-			tasks: [
-				{
-					id: "2D4DCB5B49932DBE"
-					item: "gtceu:bronze_brick_casing"
-					type: "item"
-				}
-				{
-					id: "15C8F15939A68F40"
-					item: "gtceu:bronze_machine_casing"
-					type: "item"
-				}
-			]
 			x: -4.5d
-			y: -3.0d
-		}
-		{
-			dependencies: ["4C27D7D7D1C08452"]
-			dependency_requirement: "one_completed"
-			icon: "gtceu:lp_steam_solid_boiler"
-			id: "7BDB61D201C76D19"
-			rewards: [{
-				id: "5A089CAB5C43A39E"
-				item: "astrogreg:astrocredit"
-				type: "item"
-			}]
-			shape: "rsquare"
-			tasks: [
-				{
-					id: "5C5CEE9336B47FD2"
-					item: "gtceu:lp_steam_solid_boiler"
-					optional_task: true
-					type: "item"
-				}
-				{
-					id: "091B791130B07D99"
-					item: "gtceu:lp_steam_liquid_boiler"
-					optional_task: true
-					type: "item"
-				}
-				{
-					id: "6CB06F74CED4D6E0"
-					item: "gtceu:lp_steam_solar_boiler"
-					optional_task: true
-					type: "item"
-				}
-				{
-					id: "5DD67CA1452847CE"
-					item: "gtceu:hp_steam_solid_boiler"
-					optional_task: true
-					type: "item"
-				}
-				{
-					id: "32F710909A65ACC2"
-					item: "gtceu:hp_steam_liquid_boiler"
-					optional_task: true
-					type: "item"
-				}
-				{
-					id: "5D116FF84825A2E7"
-					item: "gtceu:hp_steam_solar_boiler"
-					optional_task: true
-					type: "item"
-				}
-			]
-			title: "{questbook.astrogreg.ulv.progression.boilers}"
-			x: -6.0d
-			y: -3.0d
+			y: 1.5d
 		}
 		{
 			dependencies: ["375620C5E4626304"]
-			description: [
-				"{questbook.astrogreg.ulv.progression.bronze_materials.description_0}"
-				""
-				"{questbook.astrogreg.ulv.progression.bronze_materials.description_1}"
-			]
-			icon: "minecraft:copper_ingot"
-			id: "07E3B014F1C18C4B"
+			description: ["You'll need to mine many mountains of multiple materials. Get accustomed to the gravity, you'll be spending a lot of time in it."]
+			id: "0B2BB22DADD21508"
 			rewards: [{
-				id: "42420737F04B4A0C"
+				id: "242F7F704FDB1E83"
 				item: "astrogreg:astrocredit"
 				type: "item"
 			}]
-			shape: "rsquare"
 			tasks: [
 				{
 					count: 8L
-					id: "123F18A67A2BA93C"
-					item: { Count: 8, id: "gtceu:raw_cassiterite" }
+					id: "21319FF573D62871"
+					item: "minecraft:raw_iron"
 					type: "item"
 				}
 				{
 					count: 8L
-					id: "648166340A0BC48E"
-					item: { Count: 8, id: "gtceu:tin_ingot" }
-					type: "item"
-				}
-				{
-					count: 8L
-					id: "5BFFE78C4D55C86E"
+					id: "5897B19966B35494"
 					item: { Count: 8, id: "minecraft:raw_copper" }
 					type: "item"
 				}
 				{
 					count: 8L
-					id: "01E2A2CE92C970DD"
-					item: { Count: 8, id: "minecraft:copper_ingot" }
+					id: "342446CEC4A57384"
+					item: { Count: 8, id: "gtceu:raw_cassiterite" }
 					type: "item"
 				}
 			]
-			title: "{questbook.astrogreg.ulv.progression.bronze_materials}"
+			title: "Many Materials"
 			x: -6.0d
 			y: -1.5d
 		}
 		{
-			dependencies: ["07E3B014F1C18C4B"]
-			icon: "gtceu:bronze_ingot"
-			id: "3A19171D4CAED23C"
+			dependencies: ["0B2BB22DADD21508"]
+			description: ["...our ores, obviously!"]
+			icon: "minecraft:furnace"
+			id: "0EE055552DF32FEA"
 			rewards: [{
-				id: "33B25877E7468F66"
-				item: "astrogreg:astrocredit"
-				type: "item"
+				id: "4749451461E57F99"
+				type: "xp"
+				xp: 5
 			}]
-			shape: "rsquare"
-			size: 1.0d
 			tasks: [
 				{
 					count: 8L
-					id: "4DB62F0CA8612E26"
-					item: "gtceu:bronze_dust"
+					id: "113840B6E987B154"
+					item: { Count: 8, id: "astrogreg:cobbled_asteroid_stone" }
+					optional_task: true
 					type: "item"
 				}
 				{
-					count: 8L
-					id: "1A06FED09C2E63C6"
-					item: { Count: 8, id: "gtceu:bronze_ingot" }
+					id: "5DF3AB012EA2941A"
+					item: "minecraft:furnace"
 					type: "item"
 				}
 			]
-			title: "{questbook.astrogreg.ulv.progression.bronze}"
+			title: "Jesse, We Need to Cook"
 			x: -4.5d
 			y: -1.5d
 		}
 		{
-			dependencies: [
-				"1188E31F59379A77"
-				"2A3DD62B1042052C"
-				"60AFB85245EDF26B"
-				"2758E3D7DDE34688"
-				"45D530D2A2264DAA"
+			dependencies: ["0EE055552DF32FEA"]
+			description: [
+				"Roast your iron by the campfire. A good char goes a long way to the perfect... wrought iron ingot."
+				""
+				"&lWrought Iron&r is used in several crafting recipes and is obtained by putting &lIron&r ingots on the &lCampfire&r."
 			]
-			id: "09081A1D55D298CD"
+			icon: "minecraft:campfire"
+			id: "3801795BDCBBC0C1"
 			rewards: [{
-				count: 3
-				id: "0C77E80A39C43C99"
-				item: "astrogreg:astrocredit"
+				count: 4
+				id: "2FBAF969EC30B40F"
+				item: "gtceu:wrought_iron_ingot"
 				type: "item"
 			}]
-			shape: "hexagon"
-			size: 1.5d
-			tasks: [{
-				id: "1E0B8E4755694C3F"
-				item: "gtceu:basic_electronic_circuit"
-				type: "item"
-			}]
-			title: "{questbook.astrogreg.ulv.progression.lv_circuit}"
-			x: 8.0d
-			y: 0.0d
-		}
-		{
-			dependencies: ["27A87FC0C0455A4A"]
-			id: "2758E3D7DDE34688"
-			rewards: [{
-				id: "1498EC1445F48152"
-				type: "xp"
-				xp: 5
-			}]
-			shape: "rsquare"
-			tasks: [{
-				count: 2L
-				id: "764E76B78EC9E76D"
-				item: "gtceu:resistor"
-				type: "item"
-			}]
-			x: 6.0d
-			y: 3.0d
-		}
-		{
-			dependencies: [
-				"3E5D728796EDE1CA"
-				"575B725657B44C4A"
-			]
-			id: "2A3DD62B1042052C"
-			rewards: [{
-				id: "131EDB89399DB7F7"
-				item: "astrogreg:astrocredit"
-				type: "item"
-			}]
-			shape: "rsquare"
-			tasks: [{
-				consume_items: false
-				count: 2L
-				id: "62EC40E07D57B937"
-				item: "gtceu:vacuum_tube"
-				type: "item"
-			}]
-			title: "{questbook.astrogreg.ulv.progression.ulv_circuit}"
-			x: 6.0d
-			y: 1.5d
-		}
-		{
-			dependencies: ["03803C3684B72477"]
-			id: "60AFB85245EDF26B"
-			rewards: [{
-				id: "252B37E026F32987"
-				type: "xp"
-				xp: 5
-			}]
-			shape: "rsquare"
-			tasks: [{
-				id: "693265230B4DECCE"
-				item: "gtceu:resin_printed_circuit_board"
-				type: "item"
-			}]
-			x: 6.0d
-			y: -3.0d
-		}
-		{
-			dependencies: ["51B7B0E6CB01252F"]
-			id: "1188E31F59379A77"
-			rewards: [{
-				id: "13E3B6AFD66EECF2"
-				type: "xp"
-				xp: 5
-			}]
-			shape: "rsquare"
-			tasks: [{
-				count: 3L
-				id: "18FC4B01D1E5CFFF"
-				item: "gtceu:red_alloy_single_cable"
-				type: "item"
-			}]
-			title: "{questbook.astrogreg.ulv.progression.red_alloy_cables}"
-			x: 6.0d
-			y: -1.5d
-		}
-		{
-			dependencies: ["4C27D7D7D1C08452"]
-			id: "7BEF8D975FB3B5BE"
-			rewards: [{
-				id: "0FBBBA2E3B0FC08B"
-				item: "astrogreg:astrocredit"
-				type: "item"
-			}]
-			shape: "rsquare"
-			tasks: [{
-				id: "546EDEA5910F80D7"
-				item: "gtceu:lp_steam_macerator"
-				type: "item"
-			}]
-			x: -6.0d
-			y: -4.5d
-		}
-		{
-			dependencies: ["4C27D7D7D1C08452"]
-			id: "18CC681FF8A2F6FC"
-			rewards: [{
-				id: "4C30801DA3D4D3A9"
-				item: "astrogreg:astrocredit"
-				type: "item"
-			}]
-			shape: "rsquare"
-			tasks: [{
-				id: "45CF3BE8D80E043D"
-				item: "gtceu:lp_steam_alloy_smelter"
-				type: "item"
-			}]
-			x: -4.5d
-			y: -4.5d
-		}
-		{
-			dependencies: ["4C27D7D7D1C08452"]
-			id: "3DEA6CA219D199D9"
-			rewards: [{
-				id: "54B147235F7A7C20"
-				item: "astrogreg:astrocredit"
-				type: "item"
-			}]
-			shape: "rsquare"
-			tasks: [{
-				id: "53A698DF289A6712"
-				item: "gtceu:lp_steam_forge_hammer"
-				type: "item"
-			}]
-			x: -3.0d
-			y: -4.5d
-		}
-		{
-			dependencies: ["4C27D7D7D1C08452"]
-			id: "5BFC3FB3DB89FBE9"
-			rewards: [{
-				id: "0620F272C6C4F658"
-				item: "astrogreg:astrocredit"
-				type: "item"
-			}]
-			shape: "rsquare"
-			tasks: [{
-				id: "50490A6F045E890F"
-				item: "gtceu:lp_steam_extractor"
-				type: "item"
-			}]
-			x: -3.0d
-			y: -3.0d
-		}
-		{
-			dependencies: ["3A19171D4CAED23C"]
-			id: "38C9CDAE2CF690C1"
-			rewards: [{
-				id: "18DE1CCCB63E91EE"
-				type: "xp"
-				xp: 5
-			}]
-			shape: "rsquare"
-			tasks: [{
-				id: "7ACCA3478FB75EA9"
-				item: "gtceu:steam_machine_casing"
-				type: "item"
-			}]
-			x: -3.0d
-			y: -1.5d
-		}
-		{
-			dependencies: ["575B725657B44C4A"]
-			id: "45D530D2A2264DAA"
-			rewards: [{
-				id: "76D105F010165A12"
-				type: "xp"
-				xp: 5
-			}]
-			shape: "rsquare"
-			tasks: [{
-				id: "43989B08FCC1CC21"
-				item: "gtceu:steel_plate"
-				type: "item"
-			}]
-			x: 6.0d
-			y: 0.0d
-		}
-		{
-			dependencies: ["38C9CDAE2CF690C1"]
-			dependency_requirement: "one_completed"
-			icon: "astrogreg:large_steam_macerator"
-			id: "66934626983C1F46"
-			rewards: [{
-				id: "7553AB36AD3C8D00"
-				type: "xp"
-				xp: 5
-			}]
-			shape: "square"
 			tasks: [
 				{
-					id: "452808608F271C9E"
-					item: "astrogreg:large_steam_macerator"
+					id: "33301204CEC1AEA5"
+					item: "minecraft:campfire"
 					type: "item"
 				}
 				{
-					id: "07F3DC73827CADF3"
-					item: "astrogreg:large_steam_compressor"
-					type: "item"
-				}
-				{
-					id: "78E63B221C487245"
-					item: "astrogreg:large_steam_centrifuge"
-					type: "item"
-				}
-				{
-					id: "090889F1224A4996"
-					item: "astrogreg:large_steam_ore_washer"
-					type: "item"
-				}
-				{
-					id: "29499AA351904106"
-					item: "astrogreg:large_steam_miner"
-					type: "item"
-				}
-				{
-					id: "620097522EF4DEDF"
-					item: "astrogreg:kinetic_steam_engine"
+					count: 8L
+					id: "347D1997B2746291"
+					item: { Count: 8, id: "gtceu:wrought_iron_ingot" }
 					type: "item"
 				}
 			]
-			title: "{questbook.astrogreg.steam_multis}"
-			x: -1.5d
-			y: -1.5d
+			x: -4.5d
+			y: 0.0d
 		}
 		{
-			dependencies: ["489BFFC1809B3121"]
-			hide_details_until_startable: false
-			hide_text_until_complete: false
+			dependencies: ["18245763D6969D1B"]
+			description: [
+				"&eCreate&r is a great path of progression to choose. For the 800th time."
+				""
+				"In order to get &lAndesite&r for &lAndesite Alloy&r, you'll need to use the &lMortar&r to crush &lQuartz&r down into dust."
+			]
 			icon: "astrogreg:andesite_alloy_dust"
-			id: "3D2945A64B1E6D6F"
+			id: "6B739B2214E0032E"
 			rewards: [{
-				id: "47B387DF57370585"
-				item: "astrogreg:astrocredit"
-				type: "item"
+				id: "3B5CF6706C362FF1"
+				type: "xp"
+				xp: 5
 			}]
-			shape: "rsquare"
 			tasks: [
 				{
 					count: 8L
-					id: "2180F1707E8B30A5"
-					item: "astrogreg:andesite_alloy_dust"
+					id: "363BD4DB08176D01"
+					item: "minecraft:quartz"
+					optional_task: true
 					type: "item"
 				}
 				{
 					count: 8L
-					id: "1C4AAEB988C395C6"
+					id: "6555C7DAA0A0B9C7"
 					item: "gtceu:nether_quartz_dust"
+					optional_task: true
 					type: "item"
 				}
 				{
 					count: 8L
-					id: "69D3002AB8804838"
-					item: "astrogreg:asteroid_stone_dust"
+					id: "43579CA02D2D4286"
+					item: { Count: 8, id: "astrogreg:asteroid_stone_dust" }
+					optional_task: true
 					type: "item"
 				}
 				{
-					count: 8L
-					id: "355B00EE5A089E33"
-					item: { Count: 8, id: "gtceu:iron_dust" }
+					count: 16L
+					id: "6638B0FAD345BE22"
+					item: "gtceu:andesite_dust"
 					type: "item"
 				}
 			]
-			title: "{questbook.astrogreg.ulv.progression.andesite_alloy_dust}"
-			x: -4.5d
-			y: 1.5d
-		}
-		{
-			dependencies: ["3D2945A64B1E6D6F"]
-			icon: "create:andesite_alloy"
-			id: "69FB21BD4A4BFD7E"
-			rewards: [{
-				id: "548DD4724FDA4019"
-				item: "astrogreg:astrocredit"
-				type: "item"
-			}]
-			shape: "rsquare"
-			size: 1.5d
-			tasks: [{
-				count: 8L
-				id: "51896B1943E5BF6B"
-				item: { Count: 8, id: "create:andesite_alloy" }
-				type: "item"
-			}]
-			title: "{questbook.astrogreg.ulv.progression.andesite_alloy}"
-			x: -4.5d
-			y: 3.0d
-		}
-		{
-			dependencies: ["69FB21BD4A4BFD7E"]
-			icon: "create:mechanical_mixer"
-			id: "5F6C907F5937487B"
-			rewards: [{
-				id: "6104F45CEC8AA4B6"
-				item: "astrogreg:astrocredit"
-				type: "item"
-			}]
-			shape: "rsquare"
-			tasks: [
-				{
-					id: "26DC0EDD75DCA85B"
-					item: "create:mechanical_mixer"
-					type: "item"
-				}
-				{
-					id: "6F6242B714E86965"
-					item: "createlowheated:basic_burner"
-					type: "item"
-				}
-				{
-					id: "26F06DC7613EFEDC"
-					item: "create:basin"
-					type: "item"
-				}
-			]
-			x: -6.0d
-			y: 3.0d
-		}
-		{
-			dependencies: ["69FB21BD4A4BFD7E"]
-			icon: "create:mechanical_press"
-			id: "5D3934F2699C8DEF"
-			rewards: [{
-				id: "0815FED7CAB5815C"
-				item: "astrogreg:astrocredit"
-				type: "item"
-			}]
-			shape: "rsquare"
-			tasks: [
-				{
-					id: "303F3CFED487DF5F"
-					item: "create:mechanical_press"
-					type: "item"
-				}
-				{
-					id: "2BA668563C5C7874"
-					item: "create:depot"
-					type: "item"
-				}
-			]
+			title: "Cogs \\& Mechanisms"
 			x: -3.0d
-			y: 4.5d
+			y: -1.5d
 		}
 		{
-			dependencies: ["69FB21BD4A4BFD7E"]
-			icon: "create:encased_fan"
-			id: "57E7F24024D912EC"
+			dependencies: ["6B739B2214E0032E"]
+			description: ["Combining &lAndesite Dust&r with &lIron Dust&r creates &lAndesite Alloy Dust&r, which can be &lsmelted&r into &lAndesite Alloy&r, the principal &eCreate&r material."]
+			icon: "create:andesite_alloy"
+			id: "291EDBF8507F9C2E"
 			rewards: [{
-				id: "7679CDF45794CACD"
-				item: "astrogreg:astrocredit"
+				count: 4
+				id: "41B0A5609950CCBF"
+				item: "create:andesite_alloy"
 				type: "item"
 			}]
-			shape: "rsquare"
-			tasks: [{
-				id: "48C93949604CB666"
-				item: "create:encased_fan"
-				type: "item"
-			}]
-			x: -4.5d
-			y: 4.5d
-		}
-		{
-			dependencies: [
-				"69FB21BD4A4BFD7E"
-				"5A5785FB2FC7431B"
+			tasks: [
+				{
+					count: 16L
+					id: "4A5AEC746F5632FC"
+					item: { Count: 16, id: "gtceu:andesite_dust" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "28DED45B6818244B"
+					item: { Count: 16, id: "gtceu:iron_dust" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "678F6FE99269898B"
+					item: { Count: 16, id: "astrogreg:andesite_alloy_dust" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "3A9B46BD9709FBC3"
+					item: { Count: 16, id: "create:andesite_alloy" }
+					type: "item"
+				}
 			]
-			icon: "create:water_wheel"
-			id: "11961B25BD869A3A"
+			title: "Andesite Alloy"
+			x: -1.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3801795BDCBBC0C1"]
+			description: ["These tools are going to be used all throughout the &8ULV&r age for crafting. You will become very familiar with them."]
+			id: "18245763D6969D1B"
 			rewards: [{
-				id: "5C5CA448FBCA5AE3"
+				count: 2
+				id: "4B4101639F697087"
 				item: "astrogreg:astrocredit"
 				type: "item"
 			}]
 			shape: "rsquare"
 			tasks: [
 				{
-					id: "7CAC28966EB798C3"
-					item: "create:water_wheel"
+					id: "180107DFA8AE1713"
+					item: {
+						Count: 1
+						id: "gtceu:wrought_iron_hammer"
+						tag: {
+							Damage: 0
+							DisallowContainerItem: 0b
+							GT.Behaviours: { }
+							GT.Tool: {
+								DefaultEnchantments: [ ]
+								HarvestLevel: 2
+								MaxDamage: 383
+								ToolSpeed: 6.0f
+							}
+							HideFlags: 2
+						}
+					}
 					type: "item"
 				}
 				{
-					id: "7AF914FF77AF693B"
-					item: "create:large_water_wheel"
+					id: "55A3E9B3054A2883"
+					item: {
+						Count: 1
+						id: "gtceu:wrought_iron_wrench"
+						tag: {
+							Damage: 0
+							DisallowContainerItem: 0b
+							GT.Behaviours: {
+								Mode: 2b
+							}
+							GT.Tool: {
+								DefaultEnchantments: [ ]
+								HarvestLevel: 2
+								MaxDamage: 383
+								ToolSpeed: 6.0f
+							}
+							HideFlags: 2
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "06C69337105466C7"
+					item: {
+						Count: 1
+						id: "gtceu:wrought_iron_file"
+						tag: {
+							Damage: 0
+							DisallowContainerItem: 0b
+							GT.Behaviours: { }
+							GT.Tool: {
+								DefaultEnchantments: [ ]
+								MaxDamage: 383
+							}
+							HideFlags: 2
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "41EA8251E4141D45"
+					item: {
+						Count: 1
+						id: "gtceu:wrought_iron_mortar"
+						tag: {
+							Damage: 0
+							DisallowContainerItem: 0b
+							GT.Behaviours: { }
+							GT.Tool: {
+								DefaultEnchantments: [ ]
+								MaxDamage: 383
+							}
+							HideFlags: 2
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5022ACCFF12AA86C"
+					item: {
+						Count: 1
+						id: "gtceu:wrought_iron_wire_cutter"
+						tag: {
+							Damage: 0
+							DisallowContainerItem: 0b
+							GT.Behaviours: { }
+							GT.Tool: {
+								DefaultEnchantments: [ ]
+								HarvestLevel: 2
+								MaxDamage: 383
+								ToolSpeed: 6.0f
+							}
+							HideFlags: 2
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "39943DFEC51EC595"
+					item: {
+						Count: 1
+						id: "gtceu:wrought_iron_saw"
+						tag: {
+							Damage: 0
+							DisallowContainerItem: 0b
+							GT.Behaviours: {
+								HarvestIce: 1b
+							}
+							GT.Tool: {
+								DefaultEnchantments: [ ]
+								MaxDamage: 383
+							}
+							HideFlags: 2
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0B09A4B0ACFC6BC5"
+					item: "minecraft:bucket"
 					type: "item"
 				}
 			]
-			x: -6.0d
-			y: 1.5d
+			title: "Tools"
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["18245763D6969D1B"]
+			description: [
+				"The &6Steam Age&r is an excellent path to travel down if you're exhausted from doing &eCreate&r for the 800th time."
+				""
+				"The main material for Gregtech's Steam Age is &lBronze&r, which is comprised of 1 part &lTin&r and 3 parts &lCopper&r. You'll have to use the &lMortar&r to crush them down to their respective dusts. Unfortunately, the crafting recipe only returns 3 dusts from crafting it like this."
+			]
+			icon: "gtceu:bronze_ingot"
+			id: "69CDC6F8C4CE918A"
+			rewards: [{
+				count: 4
+				id: "545ED170F0444569"
+				item: "gtceu:bronze_ingot"
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 12L
+					id: "08E68BE6E2F86391"
+					item: { Count: 12, id: "gtceu:copper_dust" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "7A73C10F1DFE9BD6"
+					item: { Count: 4, id: "gtceu:tin_dust" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 12L
+					id: "02AF837E5FD7322C"
+					item: { Count: 12, id: "gtceu:bronze_dust" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 12L
+					id: "0D0F879AE0BD6202"
+					item: { Count: 12, id: "gtceu:bronze_ingot" }
+					type: "item"
+				}
+			]
+			title: "The Steam Age"
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["680241A618D339E4"]
+			description: ["View the uses of the controller to see how the structure is formed. The hatch is optional, but recommended for automation. Additionally, making the &lCoke Oven&r longer will increase the number of items it can process at once."]
+			hide_dependency_lines: false
+			icon: "gtceu:coke_oven"
+			id: "668AE3FA135E2B96"
+			rewards: [
+				{
+					id: "66993748CAABC616"
+					item: "astrogreg:astrocredit"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "4E5B63721B3E222B"
+					item: "minecraft:oak_log"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "05A9720DAD0E2B46"
+					item: "astrogreg:coke_oven"
+					type: "item"
+				}
+				{
+					count: 25L
+					id: "5F6F1EE838CE6573"
+					item: { Count: 25, id: "gtceu:coke_oven_bricks" }
+					type: "item"
+				}
+				{
+					id: "0E0C7DB6B761CEE9"
+					item: "gtceu:coke_oven_hatch"
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: -4.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0E0295B44CCE5347"]
+			description: ["We need to form all that clay into bricks, of course!"]
+			id: "68D9362622B93CD3"
+			tasks: [{
+				id: "6AB2CDB7E422CA22"
+				item: "gtceu:brick_wooden_form"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["68D9362622B93CD3"]
+			description: ["You'll need 120 for your first &lCoke Oven&r."]
+			icon: "gtceu:coke_oven_brick"
+			id: "680241A618D339E4"
+			tasks: [
+				{
+					count: 16L
+					id: "6B22757FEF5FEC85"
+					item: { Count: 120, id: "gtceu:compressed_coke_clay" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "50D35F91127B1B23"
+					item: { Count: 116, id: "gtceu:coke_oven_brick" }
+					type: "item"
+				}
+			]
+			title: "Coke Oven Bricks"
+			x: -4.5d
+			y: 4.5d
 		}
 		{
 			dependencies: [
-				"65C64A55D6EC62F2"
-				"73CC38508CEF4408"
+				"5A045AE730CA21A0"
+				"6A4650985CB237BB"
 			]
 			dependency_requirement: "one_completed"
-			icon: "astrogreg:large_kinetic_mixer"
-			id: "4C58F9C0804DAE9F"
-			min_required_dependencies: 1
+			description: ["There are currently 2 ways to get clay. The first is to smack &lSand&r with a &lShovel&r on a &lCutting Board&r. Alternatively, combine 8 &lSand&r with a bucket of &lWater&r. "]
+			hide_dependency_lines: false
+			icon: "minecraft:clay_ball"
+			id: "0E0295B44CCE5347"
 			rewards: [{
-				id: "509DACE3EC7FC0E8"
-				type: "xp"
-				xp: 5
+				id: "5F25330CE6EF2C60"
+				item: "astrogreg:astrocredit"
+				type: "item"
 			}]
-			shape: "square"
 			tasks: [
 				{
-					id: "36E3D720A0B93E4C"
-					item: "astrogreg:kinetic_concrete_plant"
+					count: 16L
+					id: "208D7AB6900686B0"
+					item: { Count: 16, id: "minecraft:clay_ball" }
 					type: "item"
 				}
 				{
-					id: "1D2C8687DF758E88"
-					item: "astrogreg:large_kinetic_miner"
-					type: "item"
-				}
-				{
-					id: "59CEFA10B31DB42E"
-					item: "astrogreg:large_kinetic_mixer"
+					count: 4L
+					id: "424BE71F73EF8C49"
+					item: { Count: 4, id: "minecraft:clay" }
 					type: "item"
 				}
 			]
-			title: "{questbook.astrogreg.kinetic_multis}"
-			x: -1.5d
+			title: "Clay Time!"
+			x: -4.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["375620C5E4626304"]
+			hide_dependent_lines: true
+			id: "6A4650985CB237BB"
+			optional: true
+			rewards: [{
+				id: "53B8B83FBCE637E7"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [{
+				id: "5D70ADB52AF877D1"
+				item: "farmersdelight:cutting_board"
+				type: "item"
+			}]
+			x: -6.0d
 			y: 1.5d
 		}
 		{
-			dependencies: ["52CF61D1CC25605F"]
-			hide_dependent_lines: true
-			icon: "gtceu:creosote_bucket"
-			id: "5A5785FB2FC7431B"
+			dependencies: ["668AE3FA135E2B96"]
+			description: ["This is produced by the &lCoke Oven&r and is required for &lTreated Wood&r."]
+			hide_dependency_lines: true
+			id: "600032C36A154CC6"
 			rewards: [{
-				id: "228B9857000E51C0"
+				id: "7DDF4568D4E55E9D"
 				type: "xp"
 				xp: 5
 			}]
-			shape: "rsquare"
 			tasks: [{
-				id: "11754123EAAD5B44"
-				type: "checkmark"
-			}]
-			title: "{questbook.astrogreg.ulv.progression.creosote}"
-			x: 0.0d
-			y: -4.5d
-		}
-		{
-			dependencies: ["5A5785FB2FC7431B"]
-			hide_dependency_lines: false
-			id: "107D148D4BF30505"
-			rewards: [{
-				id: "7FF2EBCBDC3500A8"
-				type: "xp"
-				xp: 5
-			}]
-			shape: "square"
-			tasks: [{
-				id: "67B581C94AFB6792"
-				item: "astrogreg:large_primitive_composter"
+				id: "35336BA8282C2A6D"
+				item: "gtceu:creosote_bucket"
 				type: "item"
 			}]
-			x: -1.5d
-			y: -4.5d
+			x: -4.5d
+			y: -3.0d
 		}
 		{
-			dependencies: ["69FB21BD4A4BFD7E"]
-			id: "65C64A55D6EC62F2"
+			dependencies: ["68D9362622B93CD3"]
+			icon: "minecraft:brick"
+			id: "02F3CF3302D45288"
 			rewards: [{
-				id: "51A9F1B827536ABA"
-				type: "xp"
-				xp: 5
-			}]
-			shape: "rsquare"
-			tasks: [{
-				id: "5767F55DDE6C63BD"
-				item: "astrogreg:machine_casing_kinetic"
+				id: "3D236708E15BCE65"
+				item: "astrogreg:astrocredit"
 				type: "item"
 			}]
+			tasks: [
+				{
+					count: 16L
+					id: "4199197A5519348A"
+					item: "gtceu:compressed_clay"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "4548AFCCC92E4751"
+					item: { Count: 16, id: "minecraft:brick" }
+					type: "item"
+				}
+			]
+			title: "Let's Make Bricks"
 			x: -3.0d
 			y: 1.5d
 		}
 		{
-			dependencies: ["69FB21BD4A4BFD7E"]
-			id: "1A6D8D0FA9092745"
-			rewards: [{
-				id: "3AAEDB3E23C777E7"
-				item: "astrogreg:astrocredit"
-				type: "item"
-			}]
-			shape: "rsquare"
-			tasks: [{
-				id: "2F0D2FB69DC82E3C"
-				item: "createaddition:rolling_mill"
-				type: "item"
-			}]
-			x: -6.0d
-			y: 4.5d
-		}
-		{
-			dependencies: ["663272937FC4C281"]
-			icon: "gtceu:rubber_ingot"
-			id: "002FC2908CED6428"
-			rewards: [{
-				id: "0F63F5817CB31466"
-				item: "astrogreg:astrocredit"
-				type: "item"
-			}]
+			dependencies: [
+				"69CDC6F8C4CE918A"
+				"02F3CF3302D45288"
+			]
+			description: ["The basis of all &6Steam Age&r machines."]
+			icon: "gtceu:bronze_brick_casing"
+			id: "5F9EE4125DBCCEC1"
 			shape: "rsquare"
 			tasks: [
 				{
 					count: 3L
-					id: "0378D4AA59E39B2E"
-					item: { Count: 3, id: "gtceu:raw_rubber_dust" }
+					id: "09DBEAEBF972483A"
+					item: { Count: 3, id: "minecraft:bricks" }
+					optional_task: true
 					type: "item"
 				}
 				{
-					id: "2C738E6872010240"
-					item: "gtceu:sulfur_dust"
+					count: 5L
+					id: "70910332A64D4E69"
+					item: { Count: 5, id: "gtceu:bronze_plate" }
+					optional_task: true
 					type: "item"
 				}
 				{
-					id: "78D03E833D8D0125"
-					item: "gtceu:rubber_ingot"
+					id: "4251F7D39ED36E44"
+					item: "gtceu:bronze_brick_casing"
 					type: "item"
 				}
 			]
-			title: "{questbook.astrogreg.ulv.progression.rubber}"
-			x: 3.0d
-			y: -1.5d
-		}
-		{
-			dependencies: ["002FC2908CED6428"]
-			id: "51B7B0E6CB01252F"
-			rewards: [{
-				id: "6453A064EB65B2A4"
-				item: "astrogreg:astrocredit"
-				type: "item"
-			}]
-			shape: "rsquare"
-			tasks: [{
-				count: 8L
-				id: "46C6770C04E10294"
-				item: "gtceu:rubber_plate"
-				type: "item"
-			}]
-			title: "{questbook.astrogreg.ulv.progression.rubber_plate}"
-			x: 4.5d
-			y: -1.5d
-		}
-		{
-			dependencies: ["5D343542602A9A30"]
-			id: "3E5D728796EDE1CA"
-			rewards: [{
-				id: "5852185AE4DA52F8"
-				type: "xp"
-				xp: 5
-			}]
-			shape: "rsquare"
-			tasks: [{
-				id: "4C8DD14FD214B6AE"
-				item: "gtceu:glass_tube"
-				type: "item"
-			}]
-			x: 4.5d
+			title: "Bricked Bronze Casing"
+			x: -1.5d
 			y: 1.5d
 		}
 		{
-			dependencies: ["663272937FC4C281"]
-			hide_dependency_lines: true
-			icon: "gtceu:resin_circuit_board"
-			id: "03803C3684B72477"
+			dependencies: ["291EDBF8507F9C2E"]
+			description: ["Move stress around and around and around and around and around..."]
+			icon: "create:shaft"
+			id: "6F8DF0A25B08D65A"
 			rewards: [{
-				id: "52625C981064F808"
-				item: "astrogreg:astrocredit"
+				count: 4
+				id: "02AAA7A835ABE984"
+				item: "create:andesite_alloy"
 				type: "item"
 			}]
-			shape: "rsquare"
-			tasks: [{
-				id: "6837463B2BC63464"
-				item: "gtceu:resin_circuit_board"
-				type: "item"
-			}]
-			x: 4.5d
-			y: -3.0d
-		}
-		{
-			icon: "minecraft:paper"
-			id: "27A87FC0C0455A4A"
-			rewards: [{
-				id: "41B6539D36046B64"
-				item: "astrogreg:astrocredit"
-				type: "item"
-			}]
-			shape: "rsquare"
 			tasks: [
 				{
-					id: "0EA5445471B89302"
-					item: "gtceu:paper_dust"
+					count: 8L
+					id: "716E20FA5E2BBD00"
+					item: "create:shaft"
 					type: "item"
 				}
 				{
-					id: "5871B70FBB36A1DE"
-					item: "create:pulp"
+					count: 4L
+					id: "18403F1D78D92A39"
+					item: { Count: 4, id: "create:cogwheel" }
 					type: "item"
 				}
 				{
-					id: "078F09B60407981B"
-					item: "minecraft:paper"
+					count: 4L
+					id: "180E0E82C6A30D7E"
+					item: { Count: 4, id: "create:large_cogwheel" }
 					type: "item"
 				}
 			]
-			title: "{questbook.astrogreg.ulv.progression.paper}"
-			x: 4.5d
-			y: 3.0d
+			title: "Create's \\\"Cables\\\""
+			x: -3.0d
+			y: -3.0d
 		}
 		{
-			icon: "gtceu:sticky_resin"
-			id: "663272937FC4C281"
+			dependencies: ["600032C36A154CC6"]
+			id: "5E9AC8D50F0F2EE9"
 			rewards: [{
-				id: "2E22EC5BA80ACB01"
+				id: "3F5AF048B49A60E8"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [{
+				count: 8L
+				id: "68DEF9A93D879B58"
+				item: { Count: 8, id: "gtceu:treated_wood_planks" }
+				type: "item"
+			}]
+			title: "Treated Wood"
+			x: -4.5d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"5E9AC8D50F0F2EE9"
+				"6F8DF0A25B08D65A"
+			]
+			description: ["To prevent water wheel spam, each additional water wheel on a given stress network is given a multiplicitive 5% stress penalty. You'll still need a few to get started."]
+			icon: "create:water_wheel"
+			id: "1774A13ACA33C660"
+			rewards: [{
+				id: "12E782552C049EAC"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "0770D015AC4C2EF8"
+					item: "create:water_wheel"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "4C414534F76EC0EE"
+					item: "create:large_water_wheel"
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["291EDBF8507F9C2E"]
+			description: ["The basis of all &eCreate&r machines."]
+			id: "41F6EC83EAD84AFC"
+			rewards: [{
+				id: "2E4D809C02B27263"
 				item: "astrogreg:astrocredit"
 				type: "item"
 			}]
 			shape: "rsquare"
 			tasks: [{
-				id: "7DC427BDB5493D41"
-				item: "gtceu:sticky_resin"
+				id: "2625667BACFDEF10"
+				item: "create:andesite_casing"
 				type: "item"
 			}]
+			x: 0.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["41F6EC83EAD84AFC"]
+			description: ["This machine can press some materials into plates more efficiently, at a 1:1 ratio instead of 2:1."]
+			hide_dependent_lines: true
+			id: "6FC9253D370980CA"
+			rewards: [{
+				id: "07D3DCD2AC87CAC1"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			tasks: [{
+				id: "72AE39019C2DEF05"
+				item: "create:mechanical_press"
+				type: "item"
+			}]
+			title: "Better Plates!"
+			x: -1.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["41F6EC83EAD84AFC"]
+			description: ["The &lMechanical Mixer&r is &eCreate&r's method of making more alloys. The &lBasin&r goes below the mixer and the &lBasic Burner&r goes below that."]
+			icon: "create:mechanical_mixer"
+			id: "647E1FC1461E343D"
+			rewards: [{
+				id: "2344FB1F7EB994AC"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "6EC524CB0CD45B1F"
+					item: "create:mechanical_mixer"
+					type: "item"
+				}
+				{
+					id: "0B56B05948D297D7"
+					item: "create:basin"
+					type: "item"
+				}
+				{
+					id: "152149BC4F1A1845"
+					item: "createlowheated:basic_burner"
+					type: "item"
+				}
+				{
+					id: "016C3D3925394B22"
+					item: {
+						Count: 1
+						id: "minecraft:flint_and_steel"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Mixing More Materials"
+			x: 0.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["647E1FC1461E343D"]
+			description: [
+				"&lBrass&r is &eCreate&r's tier 2 material. It is used in many more advanced mechanisms."
+				""
+				"Combine 3 &lCopper Ingots&r and 1 &lZinc Ingot&r with the &lBasic Burner&r lit to mix up 4 &lBrass Ingots&r! This is more efficient than crafting it, and doesn't require crushing."
+				""
+				"&lZinc&r is obtained through smelting &lRaw Sphalerite&r."
+			]
+			icon: "gtceu:brass_ingot"
+			id: "47B914BACA163374"
+			rewards: [{
+				count: 4
+				id: "468BD11F515F9D13"
+				item: "gtceu:brass_ingot"
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 12L
+					id: "70455F0AAA775967"
+					item: { Count: 12, id: "minecraft:copper_ingot" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "2C4E32F019CCAA70"
+					item: { Count: 4, id: "gtceu:zinc_ingot" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "76053E723F9A69EA"
+					item: "gtceu:brass_ingot"
+					type: "item"
+				}
+			]
+			title: "Beautiful Brass"
+			x: 1.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["647E1FC1461E343D"]
+			description: ["Combine 3 &lCopper Ingots&r and 1 &lTin Ingot&r with the &lBasic Burner&r lit to mix up 4 &lBronze Ingots&r! This is more efficient than crafting it, and doesn't require crushing."]
+			icon: "gtceu:bronze_ingot"
+			id: "53CB955B1F285B7C"
+			rewards: [{
+				count: 4
+				id: "15570983242D0DEB"
+				item: "gtceu:bismuth_bronze_ingot"
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 12L
+					id: "433896904A01E50E"
+					item: "minecraft:copper_ingot"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "32CA5EB1B514076C"
+					item: { Count: 4, id: "gtceu:tin_ingot" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "7E7B9343E93D3A8A"
+					item: "gtceu:bronze_ingot"
+					type: "item"
+				}
+			]
+			title: "Better Bronze"
+			x: 0.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["41F6EC83EAD84AFC"]
+			description: ["By placing &lLava&r, &lWater&r, a &lCampfire&r, a &lSoul Campfire&r, or any of their respective &lCatalysts&r in front of it, you get access to &eCreate&r's bulk processing."]
+			icon: "create:encased_fan"
+			id: "3994812B066AEFA9"
+			rewards: [{
+				id: "5A2329AFB6A3C653"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "0119A101A777F254"
+					item: "gtceu:wrought_iron_rotor"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "584C7AEB0C24E8D2"
+					item: "create:encased_fan"
+					type: "item"
+				}
+			]
+			title: "Smelting With Style"
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3994812B066AEFA9"]
+			description: ["Wash your &lSand&r with the &lEncased Fan&r for more clay than previously thought possible!"]
+			icon: "create_connected:fan_splashing_catalyst"
+			id: "5A0EA04B1D4247AC"
+			rewards: [{
+				id: "7893FA475003C9B3"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [
+				{
+					count: 32L
+					id: "583909FC60FA688B"
+					item: { Count: 32, id: "astrogreg:asteroid_sand" }
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "183430A3C051A0D6"
+					item: { Count: 32, id: "minecraft:clay_ball" }
+					type: "item"
+				}
+			]
+			title: "Faster Clay"
 			x: 1.5d
 			y: -1.5d
 		}
 		{
-			dependencies: ["041F3035DA9520CE"]
-			icon: "minecraft:glass"
-			id: "5D343542602A9A30"
+			dependencies: ["41F6EC83EAD84AFC"]
+			description: ["Tired of using a file for making rods? The &lRolling Mill&r has your back! On top of not using tool durability, it makes rods twice as efficiently."]
+			id: "6718CC322B30836B"
 			rewards: [{
-				id: "3F0EF454AB46BE14"
-				type: "xp"
-				xp: 5
-			}]
-			shape: "rsquare"
-			tasks: [{
-				id: "3D64DB9E94F5C3AE"
-				item: "minecraft:glass"
-				type: "item"
-			}]
-			x: 3.0d
-			y: 1.5d
-		}
-		{
-			icon: "gtceu:glass_dust"
-			id: "041F3035DA9520CE"
-			rewards: [{
-				id: "77288D711EA35A4A"
+				id: "14212E94534BCAC2"
 				item: "astrogreg:astrocredit"
 				type: "item"
 			}]
-			shape: "rsquare"
+			tasks: [{
+				id: "56F545BA156A5D7E"
+				item: "createaddition:rolling_mill"
+				type: "item"
+			}]
+			title: "Raring for Rods"
+			x: -1.5d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"02F3CF3302D45288"
+				"46C92D634F562CB3"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"Making &lSteel&r requires the &lPrimitive Blast Furnace&r. It's gonna take a whole bunch of clay. Good luck."
+				""
+				"You'll need 132 &lFirebricks&r in total."
+			]
+			icon: "gtceu:fireclay_dust"
+			id: "2AD9D9CDE67938BC"
+			rewards: [{
+				id: "744090B75EA9BB9C"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
 			tasks: [
 				{
-					id: "369424C1142CCC79"
-					item: "gtceu:flint_dust"
+					count: 8L
+					id: "2655725BFEDB69A1"
+					item: "gtceu:clay_dust"
+					optional_task: true
 					type: "item"
 				}
 				{
-					id: "1FE34CEF7A63136D"
-					item: "gtceu:quartz_sand_dust"
+					count: 8L
+					id: "6441498D283B4C7A"
+					item: "gtceu:brick_dust"
+					optional_task: true
 					type: "item"
 				}
 				{
-					id: "20FDC72743B24AFB"
+					count: 16L
+					id: "457CFE91FAA93034"
+					item: { Count: 132, id: "gtceu:fireclay_dust" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "6F99C82ED1482755"
+					item: { Count: 132, id: "gtceu:compressed_fireclay" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "1B3717C91055870D"
+					item: { Count: 132, id: "gtceu:firebrick" }
+					type: "item"
+				}
+			]
+			title: "Searching for Steel"
+			x: -1.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["5F9EE4125DBCCEC1"]
+			description: [
+				"What if we had smellable water?"
+				""
+				"Going down the &6Steam Age&r path requires, as the name implies, &lSteam&r. At this point there are 2 ways to get some. The &lSolid Boiler&r takes burnable fuel and water to make steam. The &lSolar Boiler&r uses the power of the sun to make steam. How does the solar boiler work over 30 AU from the sun? You're just that bright! :sunglasses:"
+			]
+			icon: "gtceu:lp_steam_solid_boiler"
+			id: "2E9D558253E8F439"
+			rewards: [
+				{
+					id: "386C47840703238C"
+					item: "astrogreg:astrocredit"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "2898A84AB8501BD3"
+					item: "gtceu:bronze_normal_fluid_pipe"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "3CA99D7EFF6E202C"
+					item: "gtceu:lp_steam_solid_boiler"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "4241F115177746B9"
+					item: "gtceu:lp_steam_solar_boiler"
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "Boiling Water"
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2E9D558253E8F439"]
+			description: ["The &lSteam Macerator&r serves two purposes. The first is to &lDouble&r your ore. By running any &lRaw Ore&r through the macerator, you'll get twice as much &lCrushed Ore&r. On top of this, it can crush &lClay&r and &lBricks&r into their respective dusts at &l4 times&r the yield."]
+			hide_dependent_lines: true
+			id: "46C92D634F562CB3"
+			rewards: [{
+				id: "33DCE78275CF0676"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			tasks: [{
+				id: "4CEF0554C42D2D78"
+				item: "gtceu:lp_steam_macerator"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["2AD9D9CDE67938BC"]
+			description: ["The &lPrimitive Blast Furnace&r (&lPBF&r) is the first method of making steel. It takes 2 &lCharcoal&r and 1 (&lWrought&r) &lIron Ingot&r to make 1 &lSteel Ingot&r. Using &lWrought Iron&r will speed up the process of casting steel."]
+			icon: "gtceu:primitive_blast_furnace"
+			id: "0D396E5CE5A509F1"
+			rewards: [{
+				id: "4F46387B70BE899C"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					id: "0E2D2CD841DB646D"
+					item: "gtceu:primitive_blast_furnace"
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "4BC559E426DFD9F0"
+					item: { Count: 32, id: "gtceu:firebricks" }
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["0D396E5CE5A509F1"]
+			description: ["Have fun waiting for this. Maybe you can make a few more &lPBF&rs while you wait."]
+			hide_dependent_lines: true
+			id: "17E3E741378ACC30"
+			rewards: [{
+				count: 4
+				id: "2443050BC1B7DABC"
+				item: "gtceu:steel_ingot"
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				count: 16L
+				id: "132D10049F4075FE"
+				item: { Count: 16, id: "gtceu:steel_ingot" }
+				type: "item"
+			}]
+			title: "Steel at Last"
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["0D396E5CE5A509F1"]
+			description: ["Of course, making more machines speeds up your processing speed, but it also unlocks &lWallsharing&r. This is when 2 (or more) multiblocks share the same blocks in their structure. In this case, mash the left wall of one PBF with the right wall of another PBF and suddenly you're 12 firebricks richer. Look at all that saved clay!"]
+			id: "020BF04A88CBFF61"
+			optional: true
+			rewards: [{
+				id: "7DE5E07CFBA045A1"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			tasks: [{
+				count: 4L
+				id: "16BC616469961154"
+				item: "gtceu:primitive_blast_furnace"
+				type: "item"
+			}]
+			title: "Make More Machines"
+			x: -1.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["2E9D558253E8F439"]
+			description: [
+				"Instead of making plates at a 2:1 ratio, the &lForge Hammer&r can make them at a 3:2 ratio, 50% more plate for your materials!"
+				""
+				"While this is worse than the &eCreate&r alternative, it is uniquely capable of processing &lSteel&r, so it is still worth pursuing."
+			]
+			id: "4E87639F2DF39DBB"
+			rewards: [{
+				id: "67FE6D152C033576"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			tasks: [{
+				id: "01A93926213DCC98"
+				item: "gtceu:lp_steam_forge_hammer"
+				type: "item"
+			}]
+			title: "Better Plates?"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2E9D558253E8F439"]
+			description: ["The &lAlloy Smelter&r can be used to make &lBronze&r more efficiently. Instead of crafting 3 dusts at a time, this will make 4 ingots for the same inputs!"]
+			id: "14C32AA5688D7525"
+			rewards: [{
+				id: "2EF0C14BAA81307B"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			tasks: [{
+				id: "5684A01DE4BB4130"
+				item: "gtceu:lp_steam_alloy_smelter"
+				type: "item"
+			}]
+			title: "Aggregating Amazing Alloys"
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2E9D558253E8F439"]
+			description: ["The &lExtractor&r's most prominent purpose is to produce raw rubber pump, which will be used in large quantities soon enough."]
+			id: "7577E5CBE6CC25FE"
+			rewards: [{
+				id: "1D1415F65A021ED9"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			tasks: [{
+				id: "450C6190AFD4B95A"
+				item: "gtceu:lp_steam_extractor"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2E9D558253E8F439"]
+			description: ["The &6Steam Age&r unlocks multiple multiblocks. They are a rather large investment, but are certainly worth the expense. Each one of them can run 8 &lParallels&r."]
+			id: "025D95F4B7B338DB"
+			rewards: [{
+				id: "75B6406604E18AAE"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "4777BB9AF5B1CBDF"
+				item: "gtceu:steam_input_hatch"
+				type: "item"
+			}]
+			title: "Steam Multiblock Madness"
+			x: 1.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["2E9D558253E8F439"]
+			description: ["When &lLava&r and &lWater&r are placed on opposite sides of the &lRock Crusher&r, the machine will replicate most rocks placed inside of it."]
+			id: "24FCB49C03255189"
+			rewards: [{
+				id: "5238265119D969CF"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			tasks: [{
+				id: "203A3FC241B02C25"
+				item: "gtceu:lp_steam_rock_crusher"
+				type: "item"
+			}]
+			title: "Unlimited Cobblestone"
+			x: 1.5d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"025D95F4B7B338DB"
+				"46C92D634F562CB3"
+			]
+			description: ["Supersize me, macerator!"]
+			icon: "gtceu:steam_grinder"
+			id: "7B614650B86DF35F"
+			rewards: [{
+				id: "0FA5F2E3EF3A39CB"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					id: "1A3D2D778F292AB5"
+					item: "astrogreg:large_steam_macerator"
+					type: "item"
+				}
+				{
+					count: 53L
+					id: "06DC1982CDD9F606"
+					item: { Count: 53, id: "gtceu:steam_machine_casing" }
+					type: "item"
+				}
+				{
+					count: 9L
+					id: "71DDB68A40BCA5D6"
+					item: { Count: 9, id: "astrogreg:bronze_crushing_wheels" }
+					type: "item"
+				}
+				{
+					id: "4EBB018A63E4BA5B"
+					item: "gtceu:steam_input_hatch"
+					type: "item"
+				}
+				{
+					id: "77094A228D43DF91"
+					item: "gtceu:steam_input_bus"
+					type: "item"
+				}
+				{
+					id: "4B5B0D175B40151F"
+					item: "gtceu:steam_output_bus"
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["025D95F4B7B338DB"]
+			description: ["More ores! And it's automatic!"]
+			icon: "astrogreg:large_steam_miner"
+			id: "5D64F7CA68013819"
+			rewards: [{
+				id: "6BA94821F8A45FC8"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					id: "63F25E3921CCDC7E"
+					item: "astrogreg:large_steam_miner"
+					type: "item"
+				}
+				{
+					count: 15L
+					id: "3B3FD9333F686842"
+					item: { Count: 15, id: "gtceu:bronze_frame" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "0FF380EEBE0D3328"
+					item: { Count: 8, id: "gtceu:steam_machine_casing" }
+					type: "item"
+				}
+				{
+					id: "49E270AF5EE52301"
+					item: "astrogreg:water_input_hatch"
+					type: "item"
+				}
+				{
+					id: "00E42AD123AE8D6A"
+					item: "gtceu:steam_input_hatch"
+					type: "item"
+				}
+				{
+					id: "2C7DC8FE525BDEA4"
+					item: "gtceu:steam_output_bus"
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["025D95F4B7B338DB"]
+			description: ["With this multiblock you can compress stuff... and things..."]
+			icon: "astrogreg:large_steam_compressor"
+			id: "5469A5006AD52333"
+			rewards: [{
+				id: "62E1EAAE634127E7"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					id: "770738826AD77EF0"
+					item: "astrogreg:large_steam_compressor"
+					type: "item"
+				}
+				{
+					count: 42L
+					id: "718D9F816278BD51"
+					item: { Count: 42, id: "gtceu:steam_machine_casing" }
+					type: "item"
+				}
+				{
+					id: "4E852D7E6B88AAF4"
+					item: "gtceu:steam_input_hatch"
+					type: "item"
+				}
+				{
+					id: "186869A32A78F783"
+					item: "gtceu:steam_input_bus"
+					type: "item"
+				}
+				{
+					id: "2689A049289DBCBB"
+					item: "gtceu:steam_output_bus"
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["025D95F4B7B338DB"]
+			description: ["Big ol' centrifuge."]
+			icon: "astrogreg:large_steam_centrifuge"
+			id: "3CCC8DB7D567223E"
+			rewards: [{
+				id: "2D72DCD2CE3EADE9"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					id: "226459A18F66B300"
+					item: "astrogreg:large_steam_centrifuge"
+					type: "item"
+				}
+				{
+					count: 54L
+					id: "3967DBB69BADA083"
+					item: { Count: 54, id: "gtceu:industrial_steam_casing" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "058347DA0E6C969F"
+					item: { Count: 4, id: "gtceu:bronze_gearbox" }
+					type: "item"
+				}
+				{
+					id: "01BA92225E39F565"
+					item: "gtceu:steam_input_hatch"
+					type: "item"
+				}
+				{
+					id: "42621752095DDDDD"
+					item: "gtceu:steam_input_bus"
+					type: "item"
+				}
+				{
+					id: "6D184F4F5090E96C"
+					item: "gtceu:steam_output_bus"
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["025D95F4B7B338DB"]
+			description: ["With the &lLarge Steam Washer&r you can wash your ores to get unique &lbyproducts&r previously thought unobtainable."]
+			icon: "astrogreg:large_steam_ore_washer"
+			id: "7B685C3B64BA0FDB"
+			rewards: [{
+				id: "03671BF504FC7458"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					id: "1AA23281F790AC7A"
+					item: "astrogreg:large_steam_ore_washer"
+					type: "item"
+				}
+				{
+					count: 70L
+					id: "079A2058199B4FD5"
+					item: { Count: 70, id: "gtceu:industrial_steam_casing" }
+					type: "item"
+				}
+				{
+					count: 6L
+					id: "6B5E7899A5FC00DC"
+					item: { Count: 6, id: "gtceu:bronze_pipe_casing" }
+					type: "item"
+				}
+				{
+					id: "5727A352926389EF"
+					item: "gtceu:steam_input_hatch"
+					type: "item"
+				}
+				{
+					id: "0C5FA82DDD4D4F7D"
+					item: "astrogreg:water_input_hatch"
+					type: "item"
+				}
+				{
+					id: "2244669455B0B649"
+					item: "gtceu:steam_input_bus"
+					type: "item"
+				}
+				{
+					id: "0C6D8E7161D7315C"
+					item: "gtceu:steam_output_bus"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["2AD9D9CDE67938BC"]
+			description: ["If you have any excess &lFirebricks&r (somehow), you may want to put them towards the &lCharcoal Kiln&r, which provides a more efficient method of creating charcoal."]
+			icon: "astrogreg:charcoal_kiln"
+			id: "03C388C24AAED9D8"
+			rewards: [{
+				id: "3F05E8D808410168"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					id: "23223440A0F73CF6"
+					item: "astrogreg:charcoal_kiln"
+					type: "item"
+				}
+				{
+					count: 20L
+					id: "684645EA9B64B429"
+					item: { Count: 20, id: "gtceu:firebricks" }
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["35BDEEFB26C3C68B"]
+			description: ["&lResinwort&r, as the name implies, is a source of &lResin&r. "]
+			id: "2017EA862F2EF935"
+			rewards: [{
+				id: "77A17F23D51B471A"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				count: 8L
+				id: "6A1508BDB5F0060E"
+				item: "astrogreg:resinwort_pod"
+				type: "item"
+			}]
+			title: "Eww!"
+			x: 7.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["18245763D6969D1B"]
+			description: ["Craft &lDirt&r with &lGravel&r to make &lCoarse Dirt&r, which can then be &lTilled&r with a &lHoe&r to make more &lDirt&r."]
+			hide_dependency_lines: true
+			icon: "minecraft:dirt"
+			id: "35BDEEFB26C3C68B"
+			rewards: [{
+				count: 4
+				id: "5BE84053CAEA1A11"
+				item: "minecraft:dirt"
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 16L
+					id: "133DFC2FF56DD0B6"
+					item: "minecraft:coarse_dirt"
+					type: "item"
+				}
+				{
+					id: "292F3D42BF173702"
+					item: {
+						Count: 1
+						id: "minecraft:iron_hoe"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "Need more dirt?"
+			x: 6.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["41F6EC83EAD84AFC"]
+			id: "28DA90F2E77A8FFD"
+			rewards: [{
+				id: "02B8CF5B11AB3EEE"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "4F25E10B610D8812"
+				item: "astrogreg:kinetic_input_hatch"
+				type: "item"
+			}]
+			title: "Kinetic Multiblock Madness"
+			x: 1.5d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"5A045AE730CA21A0"
+				"46C92D634F562CB3"
+			]
+			dependency_requirement: "one_completed"
+			description: ["Creating &lGlass&r requires combining &lQuartz Sand&r"]
+			hide_dependency_lines: true
+			icon: "gtceu:glass_dust"
+			id: "0A7E6315FF30BE78"
+			rewards: [{
+				id: "792A031C36433AC0"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [
+				{
+					count: 16L
+					id: "748DF85D1603AB44"
+					item: { Count: 16, id: "gtceu:quartz_sand_dust" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "021DD9B8E20C3F30"
+					item: { Count: 2, id: "gtceu:flint_dust" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "3EA324770C6AE709"
 					item: "gtceu:glass_dust"
 					type: "item"
 				}
 			]
-			title: "{questbook.astrogreg.ulv.progression.glass_dust}"
-			x: 1.5d
+			title: "Gunnin' for Glass"
+			x: 4.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["0A7E6315FF30BE78"]
+			description: ["Cook your &lGlass Dust&r."]
+			id: "049E9A024F9622D2"
+			rewards: [{
+				count: 4
+				id: "21AE4CC5C4AACD21"
+				item: "minecraft:glass"
+				type: "item"
+			}]
+			tasks: [{
+				count: 16L
+				id: "5EF1E95205507A2D"
+				item: { Count: 16, id: "minecraft:glass" }
+				type: "item"
+			}]
+			title: "Glass"
+			x: 4.5d
 			y: 1.5d
 		}
 		{
 			dependencies: [
-				"3A19171D4CAED23C"
-				"69FB21BD4A4BFD7E"
+				"28DA90F2E77A8FFD"
+				"07E6A4DFE7CF2741"
+				"6FF7F43BA53D815F"
+				"19BE1E343EDEBCCE"
 			]
-			hide_dependency_lines: true
-			id: "73CC38508CEF4408"
-			shape: "rsquare"
-			tasks: [{
-				id: "63DFA55F8F4A8640"
-				item: "astrogreg:kinetic_input_hatch"
+			description: ["More ores! And it's automatic!"]
+			icon: "astrogreg:large_kinetic_miner"
+			id: "710E8A2BD1DC9742"
+			rewards: [{
+				id: "0B57159AF5DA21AF"
+				item: "astrogreg:astrocredit"
 				type: "item"
 			}]
-			x: -3.0d
+			shape: "square"
+			tasks: [
+				{
+					id: "0A8008606EFADC4A"
+					item: "astrogreg:large_kinetic_miner"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "4C1D88CC999E7B02"
+					item: { Count: 8, id: "astrogreg:machine_casing_kinetic" }
+					type: "item"
+				}
+				{
+					count: 15L
+					id: "4307989A09374F92"
+					item: { Count: 15, id: "gtceu:bronze_frame" }
+					type: "item"
+				}
+				{
+					id: "5E2D4D4B6EA5792C"
+					item: "astrogreg:kinetic_input_hatch"
+					type: "item"
+				}
+				{
+					id: "6D629E0E22FAFCCD"
+					item: "gtceu:lv_input_hatch"
+					type: "item"
+				}
+				{
+					id: "79C928542CC49550"
+					item: "gtceu:lv_output_bus"
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"28DA90F2E77A8FFD"
+				"07E6A4DFE7CF2741"
+				"19BE1E343EDEBCCE"
+			]
+			description: ["Tasty."]
+			icon: "astrogreg:kinetic_concrete_plant"
+			id: "2AD213446E12D23A"
+			rewards: [{
+				id: "1041AB7069668910"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					id: "3F6A9029C5C3C0D9"
+					item: "astrogreg:kinetic_concrete_plant"
+					type: "item"
+				}
+				{
+					count: 84L
+					id: "34734DFF2C9DD060"
+					item: { Count: 84, id: "astrogreg:machine_casing_kinetic" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "58632B3D655D18DE"
+					item: { Count: 16, id: "gtceu:bronze_frame" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "199CF22D1B0F01E9"
+					item: { Count: 4, id: "gtceu:bronze_gearbox" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "605CF2AB6EFA2FA7"
+					item: { Count: 4, id: "gtceu:bronze_pipe_casing" }
+					type: "item"
+				}
+				{
+					id: "2FFFEF8BAE9AE446"
+					item: "astrogreg:kinetic_input_hatch"
+					type: "item"
+				}
+				{
+					id: "56912BD64D56781D"
+					item: "gtceu:lv_input_bus"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "530B48B88EDC093A"
+					item: "gtceu:lv_input_hatch"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "0590051A10FB3E7D"
+					item: "gtceu:lv_output_bus"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "5228DD47992302DB"
+					item: "gtceu:lv_output_hatch"
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"28DA90F2E77A8FFD"
+				"18FD045008DC5522"
+			]
+			description: ["Mix up stuff... and things..."]
+			icon: "astrogreg:large_kinetic_mixer"
+			id: "498AF71016A39A26"
+			rewards: [{
+				id: "2864003B53C86B80"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					id: "210CCFF39B115CFC"
+					item: "astrogreg:large_kinetic_mixer"
+					type: "item"
+				}
+				{
+					count: 63L
+					id: "1B564B12D9F3886A"
+					item: { Count: 63, id: "astrogreg:machine_casing_kinetic" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "2DE25C5588A7A92E"
+					item: { Count: 8, id: "gtceu:bronze_frame" }
+					type: "item"
+				}
+				{
+					count: 11L
+					id: "0B4AFB836ABCFC3C"
+					item: { Count: 11, id: "gtceu:bronze_pipe_casing" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "5012BF8E88F82AA5"
+					item: { Count: 2, id: "gtceu:bronze_gearbox" }
+					type: "item"
+				}
+				{
+					id: "375DCE2137E7A439"
+					item: "astrogreg:kinetic_input_hatch"
+					type: "item"
+				}
+				{
+					id: "0BB170101A24AF83"
+					item: "gtceu:lv_input_bus"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "66A8CDAD2D2473B8"
+					item: "gtceu:lv_input_hatch"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "7425924063974D4D"
+					item: "gtceu:lv_output_bus"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "38AAAD8BF460785F"
+					item: "gtceu:lv_output_hatch"
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["2AD213446E12D23A"]
+			description: ["&lConcrete&r provides a 60\\% movement speed buff when stood on, making long treks across your factory that much more bearable!"]
+			id: "06E9DF175E185001"
+			rewards: [{
+				count: 64
+				id: "47E24EB360A4F85E"
+				item: "gtceu:light_concrete"
+				type: "item"
+			}]
+			tasks: [{
+				count: 64L
+				id: "691D6EE51A3DB84E"
+				item: { Count: 64, id: "gtceu:light_concrete" }
+				type: "item"
+			}]
+			title: "Speedy Solutions"
+			x: 4.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["47B914BACA163374"]
+			description: ["The &lPrecision Mechanism&r is used in many advanced &eCreate&r mechanisms."]
+			id: "18FD045008DC5522"
+			tasks: [{
+				id: "6AC8B79A002473D5"
+				item: "create:precision_mechanism"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"45B779972670AD4D"
+				"049E9A024F9622D2"
+				"6A4650985CB237BB"
+			]
+			dependency_requirement: "one_completed"
+			description: ["There are 2 ways to make these. The first is to use &lWire Cutters&r on &lGlass&r on a &lCutting Board&r. Alternatively, if you have progressed through the &6Steam Age&r, you can craft a &lBall Mold&r to make them in an &lAlloy Smelter&r with &lDouble&r the material efficiency."]
+			id: "0573C962F30447FA"
+			tasks: [{
+				count: 8L
+				id: "167FEF38F3A18D06"
+				item: "gtceu:glass_tube"
+				type: "item"
+			}]
+			title: "Glass Tubes"
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"14C32AA5688D7525"
+				"17E3E741378ACC30"
+			]
+			id: "45B779972670AD4D"
+			rewards: [{
+				id: "27444A43FF4031CC"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [{
+				id: "3A3DA6F8DAEAC95D"
+				item: "gtceu:ball_casting_mold"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"0573C962F30447FA"
+				"17E3E741378ACC30"
+			]
+			description: ["&lVacuum Tubes&r are &8ULV&r tier circuits. You'll want many of them."]
+			hide_dependent_lines: true
+			icon: "gtceu:vacuum_tube"
+			id: "19BE1E343EDEBCCE"
+			rewards: [{
+				id: "32956415A2D62029"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [
+				{
+					count: 24L
+					id: "43CBC545E7595019"
+					item: { Count: 24, id: "gtceu:copper_single_wire" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "682EE051176F19FF"
+					item: { Count: 16, id: "gtceu:steel_bolt" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "5D9904CFE683D433"
+					item: { Count: 8, id: "gtceu:glass_tube" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "7C125D84622A7086"
+					item: "gtceu:vacuum_tube"
+					type: "item"
+				}
+			]
+			title: "Circuits, Technically"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"47B914BACA163374"
+				"07E6A4DFE7CF2741"
+			]
+			description: ["These can be used to craft recipes that require more than 9 inputs. "]
+			id: "6FF7F43BA53D815F"
+			rewards: [{
+				id: "24F8F49B0CCD68FA"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			tasks: [{
+				id: "000964E3AE51C2A1"
+				item: "create:mechanical_crafter"
+				type: "item"
+			}]
+			x: 4.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["6FF7F43BA53D815F"]
+			description: ["The &lCrushing Wheels&r are capable of crushing up to a &lStack&r of items at a time!"]
+			id: "4A8ECF330BF2B0D6"
+			tasks: [{
+				count: 2L
+				id: "7B79C3727EE3612B"
+				item: "create:crushing_wheel"
+				type: "item"
+			}]
+			title: "Enormous Wheels"
+			x: 4.5d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"2017EA862F2EF935"
+				"4A8ECF330BF2B0D6"
+				"3CCC8DB7D567223E"
+				"6A4650985CB237BB"
+			]
+			dependency_requirement: "one_completed"
+			description: ["&lSticky Resin&r is an essential component of &lRubber&r. There are 3 ways to get it. The first is to craft a &lResinwort Pod&r with a &lKnife&r. Alternatively, you can do this on the &lCutting Board&r for a chance at additional drops. If all this manual labor has you scrunching your nose, you can use &eCreate&r's &lCrushing Wheels&r or &lMillstone&r. If you have chosen to go down the &6Steam Age&r route instead, you'll have to use the &lLarge Steam Separator&r. For this effort, though, you will be rewarded with 50\\% more sticky resin per pod."]
+			hide_dependency_lines: true
+			icon: "gtceu:sticky_resin"
+			id: "4756E6F177018A0A"
+			rewards: [{
+				id: "11C895CAE2CA70C0"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 8L
+					id: "2DEF9BD9BAFD07D0"
+					item: { Count: 8, id: "astrogreg:resinwort_pod" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "5339EB90529F62E2"
+					item: { Count: 8, id: "gtceu:sticky_resin" }
+					type: "item"
+				}
+			]
+			title: "Sticky Resin"
+			x: 9.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"4756E6F177018A0A"
+				"7577E5CBE6CC25FE"
+				"3801795BDCBBC0C1"
+				"3CCC8DB7D567223E"
+			]
+			dependency_requirement: "one_completed"
+			description: ["One step closer to &lRubber&r. There are 2 possible production paths. The first is to roast &lSticky Resin&r on a &lCampfire&r, this makes &lRaw Rubber Pulp&r at a 1:1 ratio. Alternatively, if you have progressed through the &6Steam Age&r, &lSticky Resin&r can be put into an &lExtractor&r to make 3 &lRaw Rubber Pulp&r for each &lSticky Resin&r."]
+			hide_dependency_lines: true
+			icon: "gtceu:raw_rubber_dust"
+			id: "0C480D8F6C125F7B"
+			rewards: [{
+				id: "56EE2EBAF8FEF8CD"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [
+				{
+					count: 8L
+					id: "16C50B9A5AED5242"
+					item: { Count: 8, id: "gtceu:sticky_resin" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 24L
+					id: "5FE86CEA40A7AC7C"
+					item: "gtceu:raw_rubber_dust"
+					type: "item"
+				}
+			]
+			title: "Raw Rubber Pulp"
+			x: 6.0d
 			y: 3.0d
 		}
 		{
-			dependencies: ["107D148D4BF30505"]
-			id: "768977D0EB6EBDA9"
-			shape: "rsquare"
-			tasks: [{
-				id: "45866681256DCFFD"
-				item: "minecraft:bone_meal"
+			dependencies: [
+				"698A310DFBB5FDD5"
+				"14C32AA5688D7525"
+				"647E1FC1461E343D"
+				"0C480D8F6C125F7B"
+			]
+			dependency_requirement: "one_completed"
+			description: ["Aside from &lFarmer's Delight&r, there are 2 ways to make &lRubber Ingots&r. If you've progressed through the &6Steam Age&r, the &lAlloy Smelter&r can be used. If you've progressed through &eCreate&r, the &lMechanical Mixer&r will be your machine of choice. Every method requires &lSulfur Dust&r. Get mining."]
+			hide_dependency_lines: true
+			icon: "gtceu:rubber_ingot"
+			id: "46B28A84A33A3134"
+			rewards: [{
+				id: "773CF80B3D05EA53"
+				item: "astrogreg:astrocredit"
 				type: "item"
 			}]
-			x: -1.5d
+			tasks: [
+				{
+					count: 8L
+					id: "62E3D86E906F8583"
+					item: { Count: 8, id: "gtceu:sulfur_dust" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "109C2254D45F0DCF"
+					item: "gtceu:rubber_ingot"
+					type: "item"
+				}
+			]
+			title: "Rubber Ingots"
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"3801795BDCBBC0C1"
+				"0C480D8F6C125F7B"
+			]
+			description: ["If you've somehow avoided both the &6Steam Age&r and &eCreate&r, you can use &lFarmer's Delight&r to make &lRubber&r. By combining 1 &lSulfur Dust&r and 3 &lRaw Rubber Pulp&r in a &lCooking Pot&r with a &lWooden Form&r, you'll get &lFormed Rubber&r, which can be crafted into a &lRubber Bar&r."]
+			hide_dependency_lines: true
+			icon: "gtceu:formed_rubber_ingot"
+			id: "698A310DFBB5FDD5"
+			tasks: [
+				{
+					id: "1C2A328C60E7ED1B"
+					item: "farmersdelight:cooking_pot"
+					type: "item"
+				}
+				{
+					id: "4095F9FEE485E311"
+					item: "gtceu:formed_rubber_ingot"
+					type: "item"
+				}
+			]
+			title: "Delightful Rubber"
+			x: 7.5d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"46B28A84A33A3134"
+				"6FC9253D370980CA"
+			]
+			dependency_requirement: "one_completed"
+			description: ["Press your &lRubber&r into &lSheets&r. Either with a &lHammer&r or with a &lMechanical Press&r."]
+			icon: "gtceu:rubber_plate"
+			id: "0FC6A36F44CD4CDF"
+			tasks: [
+				{
+					count: 8L
+					id: "75C013DA66BF8605"
+					item: { Count: 8, id: "gtceu:rubber_ingot" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "03DE5D33EB728DEC"
+					item: { Count: 8, id: "gtceu:rubber_plate" }
+					type: "item"
+				}
+			]
+			title: "Rubber Sheets"
+			x: 7.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"647E1FC1461E343D"
+				"14C32AA5688D7525"
+				"0B2BB22DADD21508"
+			]
+			dependency_requirement: "one_completed"
+			description: ["3 methods, let's do this. The first is to simply craft it: 1 &lCopper Dust&r and 4 &lRedstone Dust&r. If you've done &eCreate&r, you can use the &lMechanical Mixer&r. If you're through the &6Steam Age&r, you can use the &lAlloy Smelter&r. Both of these methods eliminate the need to crush the copper into dust and return ingots instead of dust."]
+			hide_dependency_lines: true
+			icon: "gtceu:red_alloy_ingot"
+			id: "1D755F00A35AE21A"
+			rewards: [{
+				id: "357F1E7FB3BCA5BC"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [
+				{
+					count: 32L
+					id: "61A521A07FE54507"
+					item: { Count: 32, id: "minecraft:redstone" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "211CD4CC9B391BB9"
+					item: { Count: 8, id: "gtceu:red_alloy_ingot" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "00E6A948729541E5"
+					item: { Count: 8, id: "gtceu:red_alloy_plate" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "1A545FE719602A0E"
+					item: { Count: 8, id: "gtceu:red_alloy_single_wire" }
+					type: "item"
+				}
+			]
+			title: "Red Alloy"
+			x: 9.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"0FC6A36F44CD4CDF"
+				"1D755F00A35AE21A"
+			]
+			description: ["A vital circuit component."]
+			id: "16F67FCD264FA2B3"
+			rewards: [{
+				id: "5F98B77A6ECF9EA4"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			tasks: [{
+				count: 8L
+				id: "273150D46459A3E7"
+				item: { Count: 8, id: "gtceu:red_alloy_single_cable" }
+				type: "item"
+			}]
+			title: "Red Alloy Cable"
+			x: 9.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["184D3EC140F6C994"]
+			description: ["Get it? Either cook your &lPulp&r on a &lCampfire&r, or press it via &eCreate&r &lMechanical Press&r."]
+			icon: "minecraft:paper"
+			id: "1768D364F6D7365D"
+			tasks: [
+				{
+					count: 8L
+					id: "3ADB7CACFFEEC211"
+					item: { Count: 8, id: "create:pulp" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "70002A6BCF3E819F"
+					item: "minecraft:paper"
+					type: "item"
+				}
+			]
+			title: "Difficult on Paper"
+			x: 10.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["18245763D6969D1B"]
+			description: ["&lCrush&r any extra &lSaplings&r in a &lMortar&r, or a &lMacerator&r, if you've progressed through the &6Steam Age&r."]
+			hide_dependency_lines: true
+			icon: "gtceu:paper_dust"
+			id: "1B04B9361494249A"
+			rewards: [{
+				id: "42029EDD9AB0F673"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [
+				{
+					count: 8L
+					id: "012F5DBCE1599C8C"
+					item: { Count: 8, id: "minecraft:oak_sapling" }
+					type: "item"
+				}
+				{
+					count: 8L
+					icon: "gtceu:paper_dust"
+					id: "1F52737A18B2B6FE"
+					item: "gtceu:paper_dust"
+					type: "item"
+				}
+			]
+			title: "AstroGreg Players"
+			x: 10.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["1B04B9361494249A"]
+			description: ["Combine with &lWater&r in a &lCooking Pot&r, or &lMechanical Mixer&r, if you've done &eCreate&r."]
+			icon: "create:pulp"
+			id: "184D3EC140F6C994"
+			rewards: [{
+				id: "6374DFA6FDAFF220"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [
+				{
+					count: 8L
+					id: "00412AC641EF2B8D"
+					item: { Count: 8, id: "gtceu:paper_dust" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "20098DEB01ECD8C3"
+					item: "create:pulp"
+					type: "item"
+				}
+			]
+			title: "Pulp Fiction"
+			x: 10.5d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"1768D364F6D7365D"
+				"4756E6F177018A0A"
+			]
+			description: ["A vital circuit component."]
+			icon: "gtceu:resistor"
+			id: "057B5A5439C75F59"
+			rewards: [{
+				id: "401D91F216D44E36"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 4L
+					id: "1A28CF2CD793CB9C"
+					item: { Count: 4, id: "gtceu:charcoal_dust" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "59FAF8F3056CBAFA"
+					item: { Count: 8, id: "gtceu:sticky_resin" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "107FFFDE2971F777"
+					item: { Count: 8, id: "gtceu:fine_copper_wire" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "6B0570DF00475234"
+					item: { Count: 8, id: "minecraft:paper" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "6EC1B12777EB81C9"
+					item: "gtceu:resistor"
+					type: "item"
+				}
+			]
+			title: "Stop Resisting!"
+			x: 10.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"2E9D558253E8F439"
+				"28DA90F2E77A8FFD"
+			]
+			description: ["This beautiful fusion of &eKinetic&r and &6Steam&r converts &lSteam&r into &lStress Units&r. It can be made up to 16 blocks long, converting 400 mB/t of &lSteam&r into 400,000 &lSU&r"]
+			icon: "astrogreg:kinetic_steam_engine"
+			id: "666D20DE2C02B197"
+			rewards: [{
+				id: "649E1E243FED81EF"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "35E5254CF9EB74F5"
+					item: "astrogreg:kinetic_steam_engine"
+					type: "item"
+				}
+				{
+					id: "7648200DC82A00CB"
+					item: "gtceu:steam_input_hatch"
+					type: "item"
+				}
+				{
+					id: "2BBEE357D9942DDF"
+					item: "astrogreg:kinetic_output_hatch"
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"18245763D6969D1B"
+				"6FC9253D370980CA"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"What kind of wood planks are these?"
+				""
+				"These can be crafted by &lSawing&r regular wooden planks, or by &lPressing Wood Pulp&r in a &eCreate&r &lMechanical Press&r."
+			]
+			hide_dependency_lines: true
+			id: "21C32D54F27DC1FB"
+			tasks: [{
+				count: 4L
+				id: "57D35F6AEC2FE0D2"
+				item: "gtceu:wood_plate"
+				type: "item"
+			}]
+			title: "\\\"Wood Planks\\\""
+			x: 6.0d
 			y: -3.0d
+		}
+		{
+			dependencies: [
+				"4756E6F177018A0A"
+				"21C32D54F27DC1FB"
+			]
+			hide_dependency_lines: true
+			icon: "gtceu:resin_printed_circuit_board"
+			id: "620E85A2F076D052"
+			rewards: [{
+				id: "7D930A6064064EEF"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 8L
+					id: "63418C015DED517C"
+					item: { Count: 8, id: "gtceu:sticky_resin" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "79876D4931AC6038"
+					item: { Count: 4, id: "gtceu:wood_plate" }
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "7D3D0FA2665F1663"
+					item: "gtceu:resin_circuit_board"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "3FC8BD9E12F2673A"
+					item: { Count: 4, id: "gtceu:resin_printed_circuit_board" }
+					type: "item"
+				}
+			]
+			title: "Resin Printed Circuit Board"
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["17E3E741378ACC30"]
+			id: "5AB618B1B92CA2BA"
+			tasks: [{
+				count: 4L
+				id: "56C02159AB5E4316"
+				item: { Count: 4, id: "gtceu:steel_plate" }
+				type: "item"
+			}]
+			title: "Steel Plates"
+			x: 7.5d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"19BE1E343EDEBCCE"
+				"057B5A5439C75F59"
+				"16F67FCD264FA2B3"
+				"620E85A2F076D052"
+				"5AB618B1B92CA2BA"
+			]
+			description: ["You've created your first real circuit! Now this pack really begins."]
+			id: "2B9939BD2536F934"
+			rewards: [{
+				count: 3
+				id: "1D224C5AC246306A"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				count: 4L
+				id: "096064CCA75E0CB3"
+				item: { Count: 4, id: "gtceu:basic_electronic_circuit" }
+				type: "item"
+			}]
+			title: "The first of many"
+			x: 8.25d
+			y: -0.75d
 		}
 	]
 	title: "{questbook.astrogreg.ulv_progression.title}"

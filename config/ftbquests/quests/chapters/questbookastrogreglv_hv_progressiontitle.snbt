@@ -20,15 +20,15 @@
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["09081A1D55D298CD"]
+			dependencies: ["2B9939BD2536F934"]
 			description: ["{questbook.astrogreg.lv.progression.stocking_circuits.description}"]
 			id: "581ED1B628C0B1A2"
-			shape: "hexagon"
+			shape: "octagon"
 			size: 1.5d
 			tasks: [{
-				count: 8L
+				count: 4L
 				id: "7BBA9B80C8608ADB"
-				item: { Count: 8, id: "gtceu:basic_electronic_circuit" }
+				item: "gtceu:basic_electronic_circuit"
 				type: "item"
 			}]
 			title: "{questbook.astrogreg.lv.progression.stocking_circuits}"

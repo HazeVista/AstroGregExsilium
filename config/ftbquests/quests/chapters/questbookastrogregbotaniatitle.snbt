@@ -9,7 +9,6 @@
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["768977D0EB6EBDA9"]
 			id: "0B5D9763389CAE2D"
 			shape: "hexagon"
 			size: 2.0d
