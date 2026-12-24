@@ -78,7 +78,7 @@
 		}
 		{
 			dependencies: ["18245763D6969D1B"]
-			description: ["By using a &lHammer&r, &lAsteroid Cobblestone&r can be crushed into &lAsteroid Gravel&r, and crushed again into &lAsteroid Sand&r."]
+			description: ["{questbook.astrogreg.ulv.progression.crushing_rocks.description.0}"]
 			icon: {
 				Count: 1
 				id: "gtceu:wrought_iron_hammer"
@@ -129,7 +129,7 @@
 		}
 		{
 			dependencies: ["375620C5E4626304"]
-			description: ["You'll need to mine many mountains of multiple materials. Get accustomed to the gravity, you'll be spending a lot of time in it."]
+			description: ["{questbook.astrogreg.ulv.progression.many_materials.description.0}"]
 			id: "0B2BB22DADD21508"
 			rewards: [{
 				id: "242F7F704FDB1E83"
@@ -156,13 +156,13 @@
 					type: "item"
 				}
 			]
-			title: "Many Materials"
+			title: "{questbook.astrogreg.ulv.progression.many_materials.title}"
 			x: -6.0d
 			y: -1.5d
 		}
 		{
 			dependencies: ["0B2BB22DADD21508"]
-			description: ["...our ores, obviously!"]
+			description: ["{questbook.astrogreg.ulv.progression.jesse_we_need_to_cook.description.0}"]
 			icon: "minecraft:furnace"
 			id: "0EE055552DF32FEA"
 			rewards: [{
@@ -184,16 +184,16 @@
 					type: "item"
 				}
 			]
-			title: "Jesse, We Need to Cook"
+			title: "{questbook.astrogreg.ulv.progression.jesse_we_need_to_cook.title}"
 			x: -4.5d
 			y: -1.5d
 		}
 		{
 			dependencies: ["0EE055552DF32FEA"]
 			description: [
-				"Roast your iron by the campfire. A good char goes a long way to the perfect... wrought iron ingot."
+				"{questbook.astrogreg.ulv.progression.campfire.description.0}"
 				""
-				"&lWrought Iron&r is used in several crafting recipes and is obtained by putting &lIron&r ingots on the &lCampfire&r."
+				"{questbook.astrogreg.ulv.progression.campfire.description.2}"
 			]
 			icon: "minecraft:campfire"
 			id: "3801795BDCBBC0C1"
@@ -222,9 +222,9 @@
 		{
 			dependencies: ["18245763D6969D1B"]
 			description: [
-				"&eCreate&r is a great path of progression to choose. For the 800th time."
+				"{questbook.astrogreg.ulv.progression.cogs__mechanisms.description.0}"
 				""
-				"In order to get &lAndesite&r for &lAndesite Alloy&r, you'll need to use the &lMortar&r to crush &lQuartz&r down into dust."
+				"{questbook.astrogreg.ulv.progression.cogs__mechanisms.description.2}"
 			]
 			icon: "astrogreg:andesite_alloy_dust"
 			id: "6B739B2214E0032E"
@@ -262,13 +262,13 @@
 					type: "item"
 				}
 			]
-			title: "Cogs \\& Mechanisms"
+			title: "{questbook.astrogreg.ulv.progression.cogs__mechanisms.title}"
 			x: -3.0d
 			y: -1.5d
 		}
 		{
 			dependencies: ["6B739B2214E0032E"]
-			description: ["Combining &lAndesite Dust&r with &lIron Dust&r creates &lAndesite Alloy Dust&r, which can be &lsmelted&r into &lAndesite Alloy&r, the principal &eCreate&r material."]
+			description: ["{questbook.astrogreg.ulv.progression.andesite_alloy.description.0}"]
 			icon: "create:andesite_alloy"
 			id: "291EDBF8507F9C2E"
 			rewards: [{
@@ -305,13 +305,13 @@
 					type: "item"
 				}
 			]
-			title: "Andesite Alloy"
+			title: "{questbook.astrogreg.ulv.progression.andesite_alloy.title}"
 			x: -1.5d
 			y: -1.5d
 		}
 		{
 			dependencies: ["3801795BDCBBC0C1"]
-			description: ["These tools are going to be used all throughout the &8ULV&r age for crafting. You will become very familiar with them."]
+			description: ["{questbook.astrogreg.ulv.progression.tools.description.0}"]
 			id: "18245763D6969D1B"
 			rewards: [{
 				count: 2
@@ -445,16 +445,16 @@
 					type: "item"
 				}
 			]
-			title: "Tools"
+			title: "{questbook.astrogreg.ulv.progression.tools.title}"
 			x: -3.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["18245763D6969D1B"]
 			description: [
-				"The &6Steam Age&r is an excellent path to travel down if you're exhausted from doing &eCreate&r for the 800th time."
+				"{questbook.astrogreg.ulv.progression.the_steam_age.description.0}"
 				""
-				"The main material for Gregtech's Steam Age is &lBronze&r, which is comprised of 1 part &lTin&r and 3 parts &lCopper&r. You'll have to use the &lMortar&r to crush them down to their respective dusts. Unfortunately, the crafting recipe only returns 3 dusts from crafting it like this."
+				"{questbook.astrogreg.ulv.progression.the_steam_age.description.2}"
 			]
 			icon: "gtceu:bronze_ingot"
 			id: "69CDC6F8C4CE918A"
@@ -493,13 +493,13 @@
 					type: "item"
 				}
 			]
-			title: "The Steam Age"
+			title: "{questbook.astrogreg.ulv.progression.the_steam_age.title}"
 			x: -1.5d
 			y: 0.0d
 		}
 		{
 			dependencies: ["680241A618D339E4"]
-			description: ["View the uses of the controller to see how the structure is formed. The hatch is optional, but recommended for automation. Additionally, making the &lCoke Oven&r longer will increase the number of items it can process at once."]
+			description: ["{questbook.astrogreg.ulv.progression.coke_oven.description.0}"]
 			hide_dependency_lines: false
 			icon: "gtceu:coke_oven"
 			id: "668AE3FA135E2B96"
@@ -541,7 +541,7 @@
 		}
 		{
 			dependencies: ["0E0295B44CCE5347"]
-			description: ["We need to form all that clay into bricks, of course!"]
+			description: ["{questbook.astrogreg.ulv.progression.brick_wooden_form.description.0}"]
 			id: "68D9362622B93CD3"
 			tasks: [{
 				id: "6AB2CDB7E422CA22"
@@ -553,7 +553,7 @@
 		}
 		{
 			dependencies: ["68D9362622B93CD3"]
-			description: ["You'll need 120 for your first &lCoke Oven&r."]
+			description: ["{questbook.astrogreg.ulv.progression.coke_oven_bricks.description.0}"]
 			icon: "gtceu:coke_oven_brick"
 			id: "680241A618D339E4"
 			tasks: [
@@ -571,7 +571,7 @@
 					type: "item"
 				}
 			]
-			title: "Coke Oven Bricks"
+			title: "{questbook.astrogreg.ulv.progression.coke_oven_bricks.title}"
 			x: -4.5d
 			y: 4.5d
 		}
@@ -581,7 +581,7 @@
 				"6A4650985CB237BB"
 			]
 			dependency_requirement: "one_completed"
-			description: ["There are currently 2 ways to get clay. The first is to smack &lSand&r with a &lShovel&r on a &lCutting Board&r. Alternatively, combine 8 &lSand&r with a bucket of &lWater&r. "]
+			description: ["{questbook.astrogreg.ulv.progression.clay_time.description.0}"]
 			hide_dependency_lines: false
 			icon: "minecraft:clay_ball"
 			id: "0E0295B44CCE5347"
@@ -604,7 +604,7 @@
 					type: "item"
 				}
 			]
-			title: "Clay Time!"
+			title: "{questbook.astrogreg.ulv.progression.clay_time.title}"
 			x: -4.5d
 			y: 3.0d
 		}
@@ -628,7 +628,7 @@
 		}
 		{
 			dependencies: ["668AE3FA135E2B96"]
-			description: ["This is produced by the &lCoke Oven&r and is required for &lTreated Wood&r."]
+			description: ["{questbook.astrogreg.ulv.progression.creosote_bucket.description.0}"]
 			hide_dependency_lines: true
 			id: "600032C36A154CC6"
 			rewards: [{
@@ -668,7 +668,7 @@
 					type: "item"
 				}
 			]
-			title: "Let's Make Bricks"
+			title: "{questbook.astrogreg.ulv.progression.lets_make_bricks.title}"
 			x: -3.0d
 			y: 1.5d
 		}
@@ -677,7 +677,7 @@
 				"69CDC6F8C4CE918A"
 				"02F3CF3302D45288"
 			]
-			description: ["The basis of all &6Steam Age&r machines."]
+			description: ["{questbook.astrogreg.ulv.progression.bricked_bronze_casing.description.0}"]
 			icon: "gtceu:bronze_brick_casing"
 			id: "5F9EE4125DBCCEC1"
 			shape: "rsquare"
@@ -702,13 +702,13 @@
 					type: "item"
 				}
 			]
-			title: "Bricked Bronze Casing"
+			title: "{questbook.astrogreg.ulv.progression.bricked_bronze_casing.title}"
 			x: -1.5d
 			y: 1.5d
 		}
 		{
 			dependencies: ["291EDBF8507F9C2E"]
-			description: ["Move stress around and around and around and around and around..."]
+			description: ["{questbook.astrogreg.ulv.progression.creates_cables.description.0}"]
 			icon: "create:shaft"
 			id: "6F8DF0A25B08D65A"
 			rewards: [{
@@ -737,7 +737,7 @@
 					type: "item"
 				}
 			]
-			title: "Create's \\\"Cables\\\""
+			title: "{questbook.astrogreg.ulv.progression.creates_cables.title}"
 			x: -3.0d
 			y: -3.0d
 		}
@@ -755,7 +755,7 @@
 				item: { Count: 8, id: "gtceu:treated_wood_planks" }
 				type: "item"
 			}]
-			title: "Treated Wood"
+			title: "{questbook.astrogreg.ulv.progression.treated_wood.title}"
 			x: -4.5d
 			y: -4.5d
 		}
@@ -764,7 +764,7 @@
 				"5E9AC8D50F0F2EE9"
 				"6F8DF0A25B08D65A"
 			]
-			description: ["To prevent water wheel spam, each additional water wheel on a given stress network is given a multiplicitive 5% stress penalty. You'll still need a few to get started."]
+			description: ["{questbook.astrogreg.ulv.progression.water_wheel.description.0}"]
 			icon: "create:water_wheel"
 			id: "1774A13ACA33C660"
 			rewards: [{
@@ -791,7 +791,7 @@
 		}
 		{
 			dependencies: ["291EDBF8507F9C2E"]
-			description: ["The basis of all &eCreate&r machines."]
+			description: ["{questbook.astrogreg.ulv.progression.andesite_casing.description.0}"]
 			id: "41F6EC83EAD84AFC"
 			rewards: [{
 				id: "2E4D809C02B27263"
@@ -809,7 +809,7 @@
 		}
 		{
 			dependencies: ["41F6EC83EAD84AFC"]
-			description: ["This machine can press some materials into plates more efficiently, at a 1:1 ratio instead of 2:1."]
+			description: ["{questbook.astrogreg.ulv.progression.better_plates.description.0}"]
 			hide_dependent_lines: true
 			id: "6FC9253D370980CA"
 			rewards: [{
@@ -822,13 +822,13 @@
 				item: "create:mechanical_press"
 				type: "item"
 			}]
-			title: "Better Plates!"
+			title: "{questbook.astrogreg.ulv.progression.better_plates.title}"
 			x: -1.5d
 			y: -3.0d
 		}
 		{
 			dependencies: ["41F6EC83EAD84AFC"]
-			description: ["The &lMechanical Mixer&r is &eCreate&r's method of making more alloys. The &lBasin&r goes below the mixer and the &lBasic Burner&r goes below that."]
+			description: ["{questbook.astrogreg.ulv.progression.mixing_more_materials.description.0}"]
 			icon: "create:mechanical_mixer"
 			id: "647E1FC1461E343D"
 			rewards: [{
@@ -864,18 +864,18 @@
 					type: "item"
 				}
 			]
-			title: "Mixing More Materials"
+			title: "{questbook.astrogreg.ulv.progression.mixing_more_materials.title}"
 			x: 0.0d
 			y: -4.5d
 		}
 		{
 			dependencies: ["647E1FC1461E343D"]
 			description: [
-				"&lBrass&r is &eCreate&r's tier 2 material. It is used in many more advanced mechanisms."
+				"{questbook.astrogreg.ulv.progression.beautiful_brass.description.0}"
 				""
-				"Combine 3 &lCopper Ingots&r and 1 &lZinc Ingot&r with the &lBasic Burner&r lit to mix up 4 &lBrass Ingots&r! This is more efficient than crafting it, and doesn't require crushing."
+				"{questbook.astrogreg.ulv.progression.beautiful_brass.description.2}"
 				""
-				"&lZinc&r is obtained through smelting &lRaw Sphalerite&r."
+				"{questbook.astrogreg.ulv.progression.beautiful_brass.description.4}"
 			]
 			icon: "gtceu:brass_ingot"
 			id: "47B914BACA163374"
@@ -907,13 +907,13 @@
 					type: "item"
 				}
 			]
-			title: "Beautiful Brass"
+			title: "{questbook.astrogreg.ulv.progression.beautiful_brass.title}"
 			x: 1.5d
 			y: -6.0d
 		}
 		{
 			dependencies: ["647E1FC1461E343D"]
-			description: ["Combine 3 &lCopper Ingots&r and 1 &lTin Ingot&r with the &lBasic Burner&r lit to mix up 4 &lBronze Ingots&r! This is more efficient than crafting it, and doesn't require crushing."]
+			description: ["{questbook.astrogreg.ulv.progression.better_bronze.description.0}"]
 			icon: "gtceu:bronze_ingot"
 			id: "53CB955B1F285B7C"
 			rewards: [{
@@ -944,13 +944,13 @@
 					type: "item"
 				}
 			]
-			title: "Better Bronze"
+			title: "{questbook.astrogreg.ulv.progression.better_bronze.title}"
 			x: 0.0d
 			y: -6.0d
 		}
 		{
 			dependencies: ["41F6EC83EAD84AFC"]
-			description: ["By placing &lLava&r, &lWater&r, a &lCampfire&r, a &lSoul Campfire&r, or any of their respective &lCatalysts&r in front of it, you get access to &eCreate&r's bulk processing."]
+			description: ["{questbook.astrogreg.ulv.progression.smelting_with_style.description.0}"]
 			icon: "create:encased_fan"
 			id: "3994812B066AEFA9"
 			rewards: [{
@@ -971,13 +971,13 @@
 					type: "item"
 				}
 			]
-			title: "Smelting With Style"
+			title: "{questbook.astrogreg.ulv.progression.smelting_with_style.title}"
 			x: 0.0d
 			y: -1.5d
 		}
 		{
 			dependencies: ["3994812B066AEFA9"]
-			description: ["Wash your &lSand&r with the &lEncased Fan&r for more clay than previously thought possible!"]
+			description: ["{questbook.astrogreg.ulv.progression.faster_clay.description.0}"]
 			icon: "create_connected:fan_splashing_catalyst"
 			id: "5A0EA04B1D4247AC"
 			rewards: [{
@@ -999,13 +999,13 @@
 					type: "item"
 				}
 			]
-			title: "Faster Clay"
+			title: "{questbook.astrogreg.ulv.progression.faster_clay.title}"
 			x: 1.5d
 			y: -1.5d
 		}
 		{
 			dependencies: ["41F6EC83EAD84AFC"]
-			description: ["Tired of using a file for making rods? The &lRolling Mill&r has your back! On top of not using tool durability, it makes rods twice as efficiently."]
+			description: ["{questbook.astrogreg.ulv.progression.raring_for_rods.description.0}"]
 			id: "6718CC322B30836B"
 			rewards: [{
 				id: "14212E94534BCAC2"
@@ -1017,7 +1017,7 @@
 				item: "createaddition:rolling_mill"
 				type: "item"
 			}]
-			title: "Raring for Rods"
+			title: "{questbook.astrogreg.ulv.progression.raring_for_rods.title}"
 			x: -1.5d
 			y: -4.5d
 		}
@@ -1028,9 +1028,9 @@
 			]
 			dependency_requirement: "one_completed"
 			description: [
-				"Making &lSteel&r requires the &lPrimitive Blast Furnace&r. It's gonna take a whole bunch of clay. Good luck."
+				"{questbook.astrogreg.ulv.progression.searching_for_steel.description.0}"
 				""
-				"You'll need 132 &lFirebricks&r in total."
+				"{questbook.astrogreg.ulv.progression.searching_for_steel.description.2}"
 			]
 			icon: "gtceu:fireclay_dust"
 			id: "2AD9D9CDE67938BC"
@@ -1075,16 +1075,16 @@
 					type: "item"
 				}
 			]
-			title: "Searching for Steel"
+			title: "{questbook.astrogreg.ulv.progression.searching_for_steel.title}"
 			x: -1.5d
 			y: 3.0d
 		}
 		{
 			dependencies: ["5F9EE4125DBCCEC1"]
 			description: [
-				"What if we had smellable water?"
+				"{questbook.astrogreg.ulv.progression.boiling_water.description.0}"
 				""
-				"Going down the &6Steam Age&r path requires, as the name implies, &lSteam&r. At this point there are 2 ways to get some. The &lSolid Boiler&r takes burnable fuel and water to make steam. The &lSolar Boiler&r uses the power of the sun to make steam. How does the solar boiler work over 30 AU from the sun? You're just that bright! :sunglasses:"
+				"{questbook.astrogreg.ulv.progression.boiling_water.description.2}"
 			]
 			icon: "gtceu:lp_steam_solid_boiler"
 			id: "2E9D558253E8F439"
@@ -1115,13 +1115,13 @@
 					type: "item"
 				}
 			]
-			title: "Boiling Water"
+			title: "{questbook.astrogreg.ulv.progression.boiling_water.title}"
 			x: 0.0d
 			y: 1.5d
 		}
 		{
 			dependencies: ["2E9D558253E8F439"]
-			description: ["The &lSteam Macerator&r serves two purposes. The first is to &lDouble&r your ore. By running any &lRaw Ore&r through the macerator, you'll get twice as much &lCrushed Ore&r. On top of this, it can crush &lClay&r and &lBricks&r into their respective dusts at &l4 times&r the yield."]
+			description: ["{questbook.astrogreg.ulv.progression.lp_steam_macerator.description.0}"]
 			hide_dependent_lines: true
 			id: "46C92D634F562CB3"
 			rewards: [{
@@ -1139,7 +1139,7 @@
 		}
 		{
 			dependencies: ["2AD9D9CDE67938BC"]
-			description: ["The &lPrimitive Blast Furnace&r (&lPBF&r) is the first method of making steel. It takes 2 &lCharcoal&r and 1 (&lWrought&r) &lIron Ingot&r to make 1 &lSteel Ingot&r. Using &lWrought Iron&r will speed up the process of casting steel."]
+			description: ["{questbook.astrogreg.ulv.progression.primitive_blast_furnace.description.0}"]
 			icon: "gtceu:primitive_blast_furnace"
 			id: "0D396E5CE5A509F1"
 			rewards: [{
@@ -1166,7 +1166,7 @@
 		}
 		{
 			dependencies: ["0D396E5CE5A509F1"]
-			description: ["Have fun waiting for this. Maybe you can make a few more &lPBF&rs while you wait."]
+			description: ["{questbook.astrogreg.ulv.progression.steel_at_last.description.0}"]
 			hide_dependent_lines: true
 			id: "17E3E741378ACC30"
 			rewards: [{
@@ -1182,13 +1182,13 @@
 				item: { Count: 16, id: "gtceu:steel_ingot" }
 				type: "item"
 			}]
-			title: "Steel at Last"
+			title: "{questbook.astrogreg.ulv.progression.steel_at_last.title}"
 			x: 0.0d
 			y: 4.5d
 		}
 		{
 			dependencies: ["0D396E5CE5A509F1"]
-			description: ["Of course, making more machines speeds up your processing speed, but it also unlocks &lWallsharing&r. This is when 2 (or more) multiblocks share the same blocks in their structure. In this case, mash the left wall of one PBF with the right wall of another PBF and suddenly you're 12 firebricks richer. Look at all that saved clay!"]
+			description: ["{questbook.astrogreg.ulv.progression.make_more_machines.description.0}"]
 			id: "020BF04A88CBFF61"
 			optional: true
 			rewards: [{
@@ -1202,16 +1202,16 @@
 				item: "gtceu:primitive_blast_furnace"
 				type: "item"
 			}]
-			title: "Make More Machines"
+			title: "{questbook.astrogreg.ulv.progression.make_more_machines.title}"
 			x: -1.5d
 			y: 6.0d
 		}
 		{
 			dependencies: ["2E9D558253E8F439"]
 			description: [
-				"Instead of making plates at a 2:1 ratio, the &lForge Hammer&r can make them at a 3:2 ratio, 50% more plate for your materials!"
+				"{questbook.astrogreg.ulv.progression.better_plates.description.0}"
 				""
-				"While this is worse than the &eCreate&r alternative, it is uniquely capable of processing &lSteel&r, so it is still worth pursuing."
+				"{questbook.astrogreg.ulv.progression.better_plates.description.2}"
 			]
 			id: "4E87639F2DF39DBB"
 			rewards: [{
@@ -1224,13 +1224,13 @@
 				item: "gtceu:lp_steam_forge_hammer"
 				type: "item"
 			}]
-			title: "Better Plates?"
+			title: "{questbook.astrogreg.ulv.progression.better_plates.title}"
 			x: 0.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["2E9D558253E8F439"]
-			description: ["The &lAlloy Smelter&r can be used to make &lBronze&r more efficiently. Instead of crafting 3 dusts at a time, this will make 4 ingots for the same inputs!"]
+			description: ["{questbook.astrogreg.ulv.progression.aggregating_amazing_alloys.description.0}"]
 			id: "14C32AA5688D7525"
 			rewards: [{
 				id: "2EF0C14BAA81307B"
@@ -1242,13 +1242,13 @@
 				item: "gtceu:lp_steam_alloy_smelter"
 				type: "item"
 			}]
-			title: "Aggregating Amazing Alloys"
+			title: "{questbook.astrogreg.ulv.progression.aggregating_amazing_alloys.title}"
 			x: 1.5d
 			y: 1.5d
 		}
 		{
 			dependencies: ["2E9D558253E8F439"]
-			description: ["The &lExtractor&r's most prominent purpose is to produce raw rubber pump, which will be used in large quantities soon enough."]
+			description: ["{questbook.astrogreg.ulv.progression.lp_steam_extractor.description.0}"]
 			id: "7577E5CBE6CC25FE"
 			rewards: [{
 				id: "1D1415F65A021ED9"
@@ -1265,7 +1265,7 @@
 		}
 		{
 			dependencies: ["2E9D558253E8F439"]
-			description: ["The &6Steam Age&r unlocks multiple multiblocks. They are a rather large investment, but are certainly worth the expense. Each one of them can run 8 &lParallels&r."]
+			description: ["{questbook.astrogreg.ulv.progression.steam_multiblock_madness.description.0}"]
 			id: "025D95F4B7B338DB"
 			rewards: [{
 				id: "75B6406604E18AAE"
@@ -1277,13 +1277,13 @@
 				item: "gtceu:steam_input_hatch"
 				type: "item"
 			}]
-			title: "Steam Multiblock Madness"
+			title: "{questbook.astrogreg.ulv.progression.steam_multiblock_madness.title}"
 			x: 1.5d
 			y: 4.5d
 		}
 		{
 			dependencies: ["2E9D558253E8F439"]
-			description: ["When &lLava&r and &lWater&r are placed on opposite sides of the &lRock Crusher&r, the machine will replicate most rocks placed inside of it."]
+			description: ["{questbook.astrogreg.ulv.progression.unlimited_cobblestone.description.0}"]
 			id: "24FCB49C03255189"
 			rewards: [{
 				id: "5238265119D969CF"
@@ -1295,7 +1295,7 @@
 				item: "gtceu:lp_steam_rock_crusher"
 				type: "item"
 			}]
-			title: "Unlimited Cobblestone"
+			title: "{questbook.astrogreg.ulv.progression.unlimited_cobblestone.title}"
 			x: 1.5d
 			y: 3.0d
 		}
@@ -1304,7 +1304,7 @@
 				"025D95F4B7B338DB"
 				"46C92D634F562CB3"
 			]
-			description: ["Supersize me, macerator!"]
+			description: ["{questbook.astrogreg.ulv.progression.large_steam_macerator.description.0}"]
 			icon: "gtceu:steam_grinder"
 			id: "7B614650B86DF35F"
 			rewards: [{
@@ -1352,7 +1352,7 @@
 		}
 		{
 			dependencies: ["025D95F4B7B338DB"]
-			description: ["More ores! And it's automatic!"]
+			description: ["{questbook.astrogreg.ulv.progression.large_steam_miner.description.0}"]
 			icon: "astrogreg:large_steam_miner"
 			id: "5D64F7CA68013819"
 			rewards: [{
@@ -1400,7 +1400,7 @@
 		}
 		{
 			dependencies: ["025D95F4B7B338DB"]
-			description: ["With this multiblock you can compress stuff... and things..."]
+			description: ["{questbook.astrogreg.ulv.progression.large_steam_compressor.description.0}"]
 			icon: "astrogreg:large_steam_compressor"
 			id: "5469A5006AD52333"
 			rewards: [{
@@ -1442,7 +1442,7 @@
 		}
 		{
 			dependencies: ["025D95F4B7B338DB"]
-			description: ["Big ol' centrifuge."]
+			description: ["{questbook.astrogreg.ulv.progression.large_steam_centrifuge.description.0}"]
 			icon: "astrogreg:large_steam_centrifuge"
 			id: "3CCC8DB7D567223E"
 			rewards: [{
@@ -1490,7 +1490,7 @@
 		}
 		{
 			dependencies: ["025D95F4B7B338DB"]
-			description: ["With the &lLarge Steam Washer&r you can wash your ores to get unique &lbyproducts&r previously thought unobtainable."]
+			description: ["{questbook.astrogreg.ulv.progression.large_steam_ore_washer.description.0}"]
 			icon: "astrogreg:large_steam_ore_washer"
 			id: "7B685C3B64BA0FDB"
 			rewards: [{
@@ -1543,7 +1543,7 @@
 		}
 		{
 			dependencies: ["2AD9D9CDE67938BC"]
-			description: ["If you have any excess &lFirebricks&r (somehow), you may want to put them towards the &lCharcoal Kiln&r, which provides a more efficient method of creating charcoal."]
+			description: ["{questbook.astrogreg.ulv.progression.charcoal_kiln.description.0}"]
 			icon: "astrogreg:charcoal_kiln"
 			id: "03C388C24AAED9D8"
 			rewards: [{
@@ -1570,7 +1570,7 @@
 		}
 		{
 			dependencies: ["35BDEEFB26C3C68B"]
-			description: ["&lResinwort&r, as the name implies, is a source of &lResin&r. "]
+			description: ["{questbook.astrogreg.ulv.progression.eww.description.0}"]
 			id: "2017EA862F2EF935"
 			rewards: [{
 				id: "77A17F23D51B471A"
@@ -1583,13 +1583,13 @@
 				item: "astrogreg:resinwort_pod"
 				type: "item"
 			}]
-			title: "Eww!"
+			title: "{questbook.astrogreg.ulv.progression.eww.title}"
 			x: 7.5d
 			y: 4.5d
 		}
 		{
 			dependencies: ["18245763D6969D1B"]
-			description: ["Craft &lDirt&r with &lGravel&r to make &lCoarse Dirt&r, which can then be &lTilled&r with a &lHoe&r to make more &lDirt&r."]
+			description: ["{questbook.astrogreg.ulv.progression.need_more_dirt.description.0}"]
 			hide_dependency_lines: true
 			icon: "minecraft:dirt"
 			id: "35BDEEFB26C3C68B"
@@ -1619,7 +1619,7 @@
 					type: "item"
 				}
 			]
-			title: "Need more dirt?"
+			title: "{questbook.astrogreg.ulv.progression.need_more_dirt.title}"
 			x: 6.0d
 			y: 4.5d
 		}
@@ -1636,7 +1636,7 @@
 				item: "astrogreg:kinetic_input_hatch"
 				type: "item"
 			}]
-			title: "Kinetic Multiblock Madness"
+			title: "{questbook.astrogreg.ulv.progression.kinetic_multiblock_madness.title}"
 			x: 1.5d
 			y: -3.0d
 		}
@@ -1646,7 +1646,7 @@
 				"46C92D634F562CB3"
 			]
 			dependency_requirement: "one_completed"
-			description: ["Creating &lGlass&r requires combining &lQuartz Sand&r"]
+			description: ["{questbook.astrogreg.ulv.progression.gunnin_for_glass.description.0}"]
 			hide_dependency_lines: true
 			icon: "gtceu:glass_dust"
 			id: "0A7E6315FF30BE78"
@@ -1677,13 +1677,13 @@
 					type: "item"
 				}
 			]
-			title: "Gunnin' for Glass"
+			title: "{questbook.astrogreg.ulv.progression.gunnin_for_glass.title}"
 			x: 4.5d
 			y: 3.0d
 		}
 		{
 			dependencies: ["0A7E6315FF30BE78"]
-			description: ["Cook your &lGlass Dust&r."]
+			description: ["{questbook.astrogreg.ulv.progression.glass.description.0}"]
 			id: "049E9A024F9622D2"
 			rewards: [{
 				count: 4
@@ -1697,7 +1697,7 @@
 				item: { Count: 16, id: "minecraft:glass" }
 				type: "item"
 			}]
-			title: "Glass"
+			title: "{questbook.astrogreg.ulv.progression.glass.title}"
 			x: 4.5d
 			y: 1.5d
 		}
@@ -1708,7 +1708,7 @@
 				"6FF7F43BA53D815F"
 				"19BE1E343EDEBCCE"
 			]
-			description: ["More ores! And it's automatic!"]
+			description: ["{questbook.astrogreg.ulv.progression.large_kinetic_miner.description.0}"]
 			icon: "astrogreg:large_kinetic_miner"
 			id: "710E8A2BD1DC9742"
 			rewards: [{
@@ -1760,7 +1760,7 @@
 				"07E6A4DFE7CF2741"
 				"19BE1E343EDEBCCE"
 			]
-			description: ["Tasty."]
+			description: ["{questbook.astrogreg.ulv.progression.kinetic_concrete_plant.description.0}"]
 			icon: "astrogreg:kinetic_concrete_plant"
 			id: "2AD213446E12D23A"
 			rewards: [{
@@ -1837,7 +1837,7 @@
 				"28DA90F2E77A8FFD"
 				"18FD045008DC5522"
 			]
-			description: ["Mix up stuff... and things..."]
+			description: ["{questbook.astrogreg.ulv.progression.large_kinetic_mixer.description.0}"]
 			icon: "astrogreg:large_kinetic_mixer"
 			id: "498AF71016A39A26"
 			rewards: [{
@@ -1911,7 +1911,7 @@
 		}
 		{
 			dependencies: ["2AD213446E12D23A"]
-			description: ["&lConcrete&r provides a 60\\% movement speed buff when stood on, making long treks across your factory that much more bearable!"]
+			description: ["{questbook.astrogreg.ulv.progression.speedy_solutions.description.0}"]
 			id: "06E9DF175E185001"
 			rewards: [{
 				count: 64
@@ -1925,13 +1925,13 @@
 				item: { Count: 64, id: "gtceu:light_concrete" }
 				type: "item"
 			}]
-			title: "Speedy Solutions"
+			title: "{questbook.astrogreg.ulv.progression.speedy_solutions.title}"
 			x: 4.5d
 			y: -1.5d
 		}
 		{
 			dependencies: ["47B914BACA163374"]
-			description: ["The &lPrecision Mechanism&r is used in many advanced &eCreate&r mechanisms."]
+			description: ["{questbook.astrogreg.ulv.progression.precision_mechanism.description.0}"]
 			id: "18FD045008DC5522"
 			tasks: [{
 				id: "6AC8B79A002473D5"
@@ -1948,7 +1948,7 @@
 				"6A4650985CB237BB"
 			]
 			dependency_requirement: "one_completed"
-			description: ["There are 2 ways to make these. The first is to use &lWire Cutters&r on &lGlass&r on a &lCutting Board&r. Alternatively, if you have progressed through the &6Steam Age&r, you can craft a &lBall Mold&r to make them in an &lAlloy Smelter&r with &lDouble&r the material efficiency."]
+			description: ["{questbook.astrogreg.ulv.progression.glass_tubes.description.0}"]
 			id: "0573C962F30447FA"
 			tasks: [{
 				count: 8L
@@ -1956,7 +1956,7 @@
 				item: "gtceu:glass_tube"
 				type: "item"
 			}]
-			title: "Glass Tubes"
+			title: "{questbook.astrogreg.ulv.progression.glass_tubes.title}"
 			x: 4.5d
 			y: 0.0d
 		}
@@ -1984,7 +1984,7 @@
 				"0573C962F30447FA"
 				"17E3E741378ACC30"
 			]
-			description: ["&lVacuum Tubes&r are &8ULV&r tier circuits. You'll want many of them."]
+			description: ["{questbook.astrogreg.ulv.progression.circuits_technically.description.0}"]
 			hide_dependent_lines: true
 			icon: "gtceu:vacuum_tube"
 			id: "19BE1E343EDEBCCE"
@@ -2023,7 +2023,7 @@
 					type: "item"
 				}
 			]
-			title: "Circuits, Technically"
+			title: "{questbook.astrogreg.ulv.progression.circuits_technically.title}"
 			x: 6.0d
 			y: 0.0d
 		}
@@ -2032,7 +2032,7 @@
 				"47B914BACA163374"
 				"07E6A4DFE7CF2741"
 			]
-			description: ["These can be used to craft recipes that require more than 9 inputs. "]
+			description: ["{questbook.astrogreg.ulv.progression.mechanical_crafter.description.0}"]
 			id: "6FF7F43BA53D815F"
 			rewards: [{
 				id: "24F8F49B0CCD68FA"
@@ -2049,7 +2049,7 @@
 		}
 		{
 			dependencies: ["6FF7F43BA53D815F"]
-			description: ["The &lCrushing Wheels&r are capable of crushing up to a &lStack&r of items at a time!"]
+			description: ["{questbook.astrogreg.ulv.progression.enormous_wheels.description.0}"]
 			id: "4A8ECF330BF2B0D6"
 			tasks: [{
 				count: 2L
@@ -2057,7 +2057,7 @@
 				item: "create:crushing_wheel"
 				type: "item"
 			}]
-			title: "Enormous Wheels"
+			title: "{questbook.astrogreg.ulv.progression.enormous_wheels.title}"
 			x: 4.5d
 			y: -3.0d
 		}
@@ -2069,7 +2069,7 @@
 				"6A4650985CB237BB"
 			]
 			dependency_requirement: "one_completed"
-			description: ["&lSticky Resin&r is an essential component of &lRubber&r. There are 3 ways to get it. The first is to craft a &lResinwort Pod&r with a &lKnife&r. Alternatively, you can do this on the &lCutting Board&r for a chance at additional drops. If all this manual labor has you scrunching your nose, you can use &eCreate&r's &lCrushing Wheels&r or &lMillstone&r. If you have chosen to go down the &6Steam Age&r route instead, you'll have to use the &lLarge Steam Separator&r. For this effort, though, you will be rewarded with 50\\% more sticky resin per pod."]
+			description: ["{questbook.astrogreg.ulv.progression.sticky_resin.description.0}"]
 			hide_dependency_lines: true
 			icon: "gtceu:sticky_resin"
 			id: "4756E6F177018A0A"
@@ -2093,7 +2093,7 @@
 					type: "item"
 				}
 			]
-			title: "Sticky Resin"
+			title: "{questbook.astrogreg.ulv.progression.sticky_resin.title}"
 			x: 9.0d
 			y: 4.5d
 		}
@@ -2105,7 +2105,7 @@
 				"3CCC8DB7D567223E"
 			]
 			dependency_requirement: "one_completed"
-			description: ["One step closer to &lRubber&r. There are 2 possible production paths. The first is to roast &lSticky Resin&r on a &lCampfire&r, this makes &lRaw Rubber Pulp&r at a 1:1 ratio. Alternatively, if you have progressed through the &6Steam Age&r, &lSticky Resin&r can be put into an &lExtractor&r to make 3 &lRaw Rubber Pulp&r for each &lSticky Resin&r."]
+			description: ["{questbook.astrogreg.ulv.progression.raw_rubber_pulp.description.0}"]
 			hide_dependency_lines: true
 			icon: "gtceu:raw_rubber_dust"
 			id: "0C480D8F6C125F7B"
@@ -2129,7 +2129,7 @@
 					type: "item"
 				}
 			]
-			title: "Raw Rubber Pulp"
+			title: "{questbook.astrogreg.ulv.progression.raw_rubber_pulp.title}"
 			x: 6.0d
 			y: 3.0d
 		}
@@ -2141,7 +2141,7 @@
 				"0C480D8F6C125F7B"
 			]
 			dependency_requirement: "one_completed"
-			description: ["Aside from &lFarmer's Delight&r, there are 2 ways to make &lRubber Ingots&r. If you've progressed through the &6Steam Age&r, the &lAlloy Smelter&r can be used. If you've progressed through &eCreate&r, the &lMechanical Mixer&r will be your machine of choice. Every method requires &lSulfur Dust&r. Get mining."]
+			description: ["{questbook.astrogreg.ulv.progression.rubber_ingots.description.0}"]
 			hide_dependency_lines: true
 			icon: "gtceu:rubber_ingot"
 			id: "46B28A84A33A3134"
@@ -2164,7 +2164,7 @@
 					type: "item"
 				}
 			]
-			title: "Rubber Ingots"
+			title: "{questbook.astrogreg.ulv.progression.rubber_ingots.title}"
 			x: 6.0d
 			y: 1.5d
 		}
@@ -2173,7 +2173,7 @@
 				"3801795BDCBBC0C1"
 				"0C480D8F6C125F7B"
 			]
-			description: ["If you've somehow avoided both the &6Steam Age&r and &eCreate&r, you can use &lFarmer's Delight&r to make &lRubber&r. By combining 1 &lSulfur Dust&r and 3 &lRaw Rubber Pulp&r in a &lCooking Pot&r with a &lWooden Form&r, you'll get &lFormed Rubber&r, which can be crafted into a &lRubber Bar&r."]
+			description: ["{questbook.astrogreg.ulv.progression.delightful_rubber.description.0}"]
 			hide_dependency_lines: true
 			icon: "gtceu:formed_rubber_ingot"
 			id: "698A310DFBB5FDD5"
@@ -2189,7 +2189,7 @@
 					type: "item"
 				}
 			]
-			title: "Delightful Rubber"
+			title: "{questbook.astrogreg.ulv.progression.delightful_rubber.title}"
 			x: 7.5d
 			y: 3.0d
 		}
@@ -2199,7 +2199,7 @@
 				"6FC9253D370980CA"
 			]
 			dependency_requirement: "one_completed"
-			description: ["Press your &lRubber&r into &lSheets&r. Either with a &lHammer&r or with a &lMechanical Press&r."]
+			description: ["{questbook.astrogreg.ulv.progression.rubber_sheets.description.0}"]
 			icon: "gtceu:rubber_plate"
 			id: "0FC6A36F44CD4CDF"
 			tasks: [
@@ -2217,7 +2217,7 @@
 					type: "item"
 				}
 			]
-			title: "Rubber Sheets"
+			title: "{questbook.astrogreg.ulv.progression.rubber_sheets.title}"
 			x: 7.5d
 			y: 1.5d
 		}
@@ -2228,7 +2228,7 @@
 				"0B2BB22DADD21508"
 			]
 			dependency_requirement: "one_completed"
-			description: ["3 methods, let's do this. The first is to simply craft it: 1 &lCopper Dust&r and 4 &lRedstone Dust&r. If you've done &eCreate&r, you can use the &lMechanical Mixer&r. If you're through the &6Steam Age&r, you can use the &lAlloy Smelter&r. Both of these methods eliminate the need to crush the copper into dust and return ingots instead of dust."]
+			description: ["{questbook.astrogreg.ulv.progression.red_alloy.description.0}"]
 			hide_dependency_lines: true
 			icon: "gtceu:red_alloy_ingot"
 			id: "1D755F00A35AE21A"
@@ -2266,7 +2266,7 @@
 					type: "item"
 				}
 			]
-			title: "Red Alloy"
+			title: "{questbook.astrogreg.ulv.progression.red_alloy.title}"
 			x: 9.0d
 			y: 3.0d
 		}
@@ -2275,7 +2275,7 @@
 				"0FC6A36F44CD4CDF"
 				"1D755F00A35AE21A"
 			]
-			description: ["A vital circuit component."]
+			description: ["{questbook.astrogreg.ulv.progression.red_alloy_cable.description.0}"]
 			id: "16F67FCD264FA2B3"
 			rewards: [{
 				id: "5F98B77A6ECF9EA4"
@@ -2288,13 +2288,13 @@
 				item: { Count: 8, id: "gtceu:red_alloy_single_cable" }
 				type: "item"
 			}]
-			title: "Red Alloy Cable"
+			title: "{questbook.astrogreg.ulv.progression.red_alloy_cable.title}"
 			x: 9.0d
 			y: 1.5d
 		}
 		{
 			dependencies: ["184D3EC140F6C994"]
-			description: ["Get it? Either cook your &lPulp&r on a &lCampfire&r, or press it via &eCreate&r &lMechanical Press&r."]
+			description: ["{questbook.astrogreg.ulv.progression.difficult_on_paper.description.0}"]
 			icon: "minecraft:paper"
 			id: "1768D364F6D7365D"
 			tasks: [
@@ -2312,13 +2312,13 @@
 					type: "item"
 				}
 			]
-			title: "Difficult on Paper"
+			title: "{questbook.astrogreg.ulv.progression.difficult_on_paper.title}"
 			x: 10.5d
 			y: 3.0d
 		}
 		{
 			dependencies: ["18245763D6969D1B"]
-			description: ["&lCrush&r any extra &lSaplings&r in a &lMortar&r, or a &lMacerator&r, if you've progressed through the &6Steam Age&r."]
+			description: ["{questbook.astrogreg.ulv.progression.astrogreg_players.description.0}"]
 			hide_dependency_lines: true
 			icon: "gtceu:paper_dust"
 			id: "1B04B9361494249A"
@@ -2342,13 +2342,13 @@
 					type: "item"
 				}
 			]
-			title: "AstroGreg Players"
+			title: "{questbook.astrogreg.ulv.progression.astrogreg_players.title}"
 			x: 10.5d
 			y: 6.0d
 		}
 		{
 			dependencies: ["1B04B9361494249A"]
-			description: ["Combine with &lWater&r in a &lCooking Pot&r, or &lMechanical Mixer&r, if you've done &eCreate&r."]
+			description: ["{questbook.astrogreg.ulv.progression.pulp_fiction.description.0}"]
 			icon: "create:pulp"
 			id: "184D3EC140F6C994"
 			rewards: [{
@@ -2371,7 +2371,7 @@
 					type: "item"
 				}
 			]
-			title: "Pulp Fiction"
+			title: "{questbook.astrogreg.ulv.progression.pulp_fiction.title}"
 			x: 10.5d
 			y: 4.5d
 		}
@@ -2380,7 +2380,7 @@
 				"1768D364F6D7365D"
 				"4756E6F177018A0A"
 			]
-			description: ["A vital circuit component."]
+			description: ["{questbook.astrogreg.ulv.progression.stop_resisting.description.0}"]
 			icon: "gtceu:resistor"
 			id: "057B5A5439C75F59"
 			rewards: [{
@@ -2424,7 +2424,7 @@
 					type: "item"
 				}
 			]
-			title: "Stop Resisting!"
+			title: "{questbook.astrogreg.ulv.progression.stop_resisting.title}"
 			x: 10.5d
 			y: 1.5d
 		}
@@ -2433,7 +2433,7 @@
 				"2E9D558253E8F439"
 				"28DA90F2E77A8FFD"
 			]
-			description: ["This beautiful fusion of &eKinetic&r and &6Steam&r converts &lSteam&r into &lStress Units&r. It can be made up to 16 blocks long, converting 400 mB/t of &lSteam&r into 400,000 &lSU&r"]
+			description: ["{questbook.astrogreg.ulv.progression.kinetic_steam_engine.description.0}"]
 			icon: "astrogreg:kinetic_steam_engine"
 			id: "666D20DE2C02B197"
 			rewards: [{
@@ -2468,9 +2468,9 @@
 			]
 			dependency_requirement: "one_completed"
 			description: [
-				"What kind of wood planks are these?"
+				"{questbook.astrogreg.ulv.progression.wood_planks.description.0}"
 				""
-				"These can be crafted by &lSawing&r regular wooden planks, or by &lPressing Wood Pulp&r in a &eCreate&r &lMechanical Press&r."
+				"{questbook.astrogreg.ulv.progression.wood_planks.description.2}"
 			]
 			hide_dependency_lines: true
 			id: "21C32D54F27DC1FB"
@@ -2480,7 +2480,7 @@
 				item: "gtceu:wood_plate"
 				type: "item"
 			}]
-			title: "\\\"Wood Planks\\\""
+			title: "{questbook.astrogreg.ulv.progression.wood_planks.title}"
 			x: 6.0d
 			y: -3.0d
 		}
@@ -2526,7 +2526,7 @@
 					type: "item"
 				}
 			]
-			title: "Resin Printed Circuit Board"
+			title: "{questbook.astrogreg.ulv.progression.resin_printed_circuit_board.title}"
 			x: 6.0d
 			y: -1.5d
 		}
@@ -2539,7 +2539,7 @@
 				item: { Count: 4, id: "gtceu:steel_plate" }
 				type: "item"
 			}]
-			title: "Steel Plates"
+			title: "{questbook.astrogreg.ulv.progression.steel_plates.title}"
 			x: 7.5d
 			y: -3.0d
 		}
@@ -2551,7 +2551,7 @@
 				"620E85A2F076D052"
 				"5AB618B1B92CA2BA"
 			]
-			description: ["You've created your first real circuit! Now this pack really begins."]
+			description: ["{questbook.astrogreg.ulv.progression.the_first_of_many.description.0}"]
 			id: "2B9939BD2536F934"
 			rewards: [{
 				count: 3
@@ -2567,7 +2567,7 @@
 				item: { Count: 4, id: "gtceu:basic_electronic_circuit" }
 				type: "item"
 			}]
-			title: "The first of many"
+			title: "{questbook.astrogreg.ulv.progression.the_first_of_many.title}"
 			x: 8.25d
 			y: -0.75d
 		}
