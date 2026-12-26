@@ -1,7 +1,7 @@
 {
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
-	filename: "questbookastrogreglv_hv_progressiontitle"
+	filename: "lv_hv_progression"
 	group: "5FF48795CF240136"
 	icon: {
 		Count: 1
@@ -21,7 +21,7 @@
 	quests: [
 		{
 			dependencies: ["2B9939BD2536F934"]
-			description: ["{questbook.astrogreg.lv.progression.stocking_circuits.description}"]
+			description: ["{questbook.lv_hv_progression.581ED1B628C0B1A2.description.0}"]
 			id: "581ED1B628C0B1A2"
 			shape: "octagon"
 			size: 1.5d
@@ -31,13 +31,13 @@
 				item: "gtceu:basic_electronic_circuit"
 				type: "item"
 			}]
-			title: "{questbook.astrogreg.lv.progression.stocking_circuits}"
+			title: "{questbook.lv_hv_progression.581ED1B628C0B1A2.title}"
 			x: 0.0d
 			y: 0.0d
 		}
 		{
 			dependencies: ["581ED1B628C0B1A2"]
-			description: ["{questbook.astrogreg.lv.progression.important_machines.description}"]
+			description: ["{questbook.lv_hv_progression.6A5D46AFAA56E0DB.description.0}"]
 			icon: "gtceu:lv_machine_hull"
 			id: "6A5D46AFAA56E0DB"
 			shape: "rsquare"
@@ -64,10 +64,10 @@
 					type: "item"
 				}
 			]
-			title: "{questbook.astrogreg.lv.progression.important_machines}"
+			title: "{questbook.lv_hv_progression.6A5D46AFAA56E0DB.title}"
 			x: 1.5d
 			y: 0.0d
 		}
 	]
-	title: "{questbook.astrogreg.lv_hv_progression.title}"
+	title: "{questbook.lv_hv_progression.title}"
 }

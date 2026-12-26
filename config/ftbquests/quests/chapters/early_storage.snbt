@@ -1,12 +1,12 @@
 {
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
-	filename: "questbookastrogregearly_storagetitle"
+	filename: "early_storage"
 	group: "33EBB95B388F1297"
 	icon: "minecraft:chest"
 	id: "168022EC249F0517"
 	order_index: 0
 	quest_links: [ ]
 	quests: [ ]
-	title: "{questbook.astrogreg.early_storage.title}"
+	title: "{questbook.early_storage.title}"
 }

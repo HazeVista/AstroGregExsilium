@@ -1,7 +1,7 @@
 {
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
-	filename: "questbookastrogregimportant_infotitle"
+	filename: "important_info"
 	group: "77B4AB6C745B139B"
 	icon: "astrogreg:data_disk"
 	id: "36CBCB0B789AEB5C"
@@ -18,7 +18,7 @@
 				title: "GregTech Tools"
 				type: "checkmark"
 			}]
-			title: "{questbook.astrogreg.gregtech_tools.title}"
+			title: "{questbook.important_info.1A82DF27A2E52D89.title}"
 			x: 1.5d
 			y: -2.5d
 		}
@@ -261,5 +261,5 @@
 			y: -1.0d
 		}
 	]
-	title: "{questbook.astrogreg.important_info.title}"
+	title: "{questbook.important_info.title}"
 }

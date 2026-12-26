@@ -1,7 +1,7 @@
 {
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
-	filename: "questbookastrogregbotaniatitle"
+	filename: "botania"
 	group: "1D54C2BDC68D63C3"
 	icon: "botania:gregorious_rune"
 	id: "27E37E80E69F65CC"
@@ -17,7 +17,7 @@
 				item: "botania:fertilizer"
 				type: "item"
 			}]
-			title: "{questbook.astrogreg.botania.flower_power}"
+			title: "{questbook.botania.0B5D9763389CAE2D.title}"
 			x: -1.5d
 			y: 0.0d
 		}
@@ -122,7 +122,7 @@
 					type: "item"
 				}
 			]
-			title: "{questbook.astrogreg.botania.easy_dyes}"
+			title: "{questbook.botania.1A2C9EA1194338DF.title}"
 			x: -1.5d
 			y: 1.5d
 		}
@@ -383,5 +383,5 @@
 			y: 9.5d
 		}
 	]
-	title: "{questbook.astrogreg.botania.title}"
+	title: "{questbook.botania.title}"
 }

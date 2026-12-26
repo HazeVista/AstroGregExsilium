@@ -1,7 +1,7 @@
 {
 	default_hide_dependency_lines: false
 	default_quest_shape: ""
-	filename: "questbookastrogregmilestonestitle"
+	filename: "milestones"
 	group: "1D54C2BDC68D63C3"
 	icon: "gtceu:basic_electronic_circuit"
 	id: "2E8B97CECBF2CDCB"
@@ -1118,5 +1118,5 @@
 			y: -2.0d
 		}
 	]
-	title: "{questbook.astrogreg.milestones.title}"
+	title: "{questbook.milestones.title}"
 }
