@@ -1,16 +1,24 @@
+#!/usr/bin/env python3
+
 # Requires ftb_snbt_lib
 # pip install ftb-snbt-lib
 
 import json
 import re
 import os
+import sys
 import ftb_snbt_lib as snbt
 from pathlib import Path
+
+if len(sys.argv) == 1:
+    language = input("Language:\n>> ")
+else:
+    language = sys.argv[1]
 
 DIR: Path = Path(__file__).resolve().parent.parent.parent
 QUESTS: Path = DIR / "config/ftbquests/quests/chapters"
 LANG_PATH: Path = DIR / "kubejs/assets/questbook/lang"
-language = input("Language: ")
+
 with open(LANG_PATH / f"{language}.json", "r", encoding="utf-8") as file:
     lang: dict[str, str] = json.loads(file.read())
 

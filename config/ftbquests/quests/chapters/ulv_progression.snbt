@@ -52,7 +52,10 @@
 				{
 					count: 16L
 					id: "231E73C6A7124A1E"
-					item: { Count: 16, id: "minecraft:oak_log" }
+					item: {
+						Count: 16
+						id: "minecraft:oak_log"
+					}
 					type: "item"
 				}
 				{
@@ -146,13 +149,19 @@
 				{
 					count: 8L
 					id: "5897B19966B35494"
-					item: { Count: 8, id: "minecraft:raw_copper" }
+					item: {
+						Count: 8
+						id: "minecraft:raw_copper"
+					}
 					type: "item"
 				}
 				{
 					count: 8L
 					id: "342446CEC4A57384"
-					item: { Count: 8, id: "gtceu:raw_cassiterite" }
+					item: {
+						Count: 8
+						id: "gtceu:raw_cassiterite"
+					}
 					type: "item"
 				}
 			]
@@ -174,7 +183,10 @@
 				{
 					count: 8L
 					id: "113840B6E987B154"
-					item: { Count: 8, id: "astrogreg:cobbled_asteroid_stone" }
+					item: {
+						Count: 8
+						id: "astrogreg:cobbled_asteroid_stone"
+					}
 					optional_task: true
 					type: "item"
 				}
@@ -212,7 +224,10 @@
 				{
 					count: 8L
 					id: "347D1997B2746291"
-					item: { Count: 8, id: "gtceu:wrought_iron_ingot" }
+					item: {
+						Count: 8
+						id: "gtceu:wrought_iron_ingot"
+					}
 					type: "item"
 				}
 			]
@@ -251,7 +266,10 @@
 				{
 					count: 8L
 					id: "43579CA02D2D4286"
-					item: { Count: 8, id: "astrogreg:asteroid_stone_dust" }
+					item: {
+						Count: 8
+						id: "astrogreg:asteroid_stone_dust"
+					}
 					optional_task: true
 					type: "item"
 				}
@@ -281,27 +299,39 @@
 				{
 					count: 16L
 					id: "4A5AEC746F5632FC"
-					item: { Count: 16, id: "gtceu:andesite_dust" }
+					item: {
+						Count: 16
+						id: "gtceu:andesite_dust"
+					}
 					optional_task: true
 					type: "item"
 				}
 				{
 					count: 16L
 					id: "28DED45B6818244B"
-					item: { Count: 16, id: "gtceu:iron_dust" }
+					item: {
+						Count: 16
+						id: "gtceu:iron_dust"
+					}
 					optional_task: true
 					type: "item"
 				}
 				{
 					count: 16L
 					id: "678F6FE99269898B"
-					item: { Count: 16, id: "astrogreg:andesite_alloy_dust" }
+					item: {
+						Count: 16
+						id: "astrogreg:andesite_alloy_dust"
+					}
 					type: "item"
 				}
 				{
 					count: 16L
 					id: "3A9B46BD9709FBC3"
-					item: { Count: 16, id: "create:andesite_alloy" }
+					item: {
+						Count: 16
+						id: "create:andesite_alloy"
+					}
 					type: "item"
 				}
 			]
@@ -468,28 +498,40 @@
 				{
 					count: 12L
 					id: "08E68BE6E2F86391"
-					item: { Count: 12, id: "gtceu:copper_dust" }
+					item: {
+						Count: 12
+						id: "gtceu:copper_dust"
+					}
 					optional_task: true
 					type: "item"
 				}
 				{
 					count: 4L
 					id: "7A73C10F1DFE9BD6"
-					item: { Count: 4, id: "gtceu:tin_dust" }
+					item: {
+						Count: 4
+						id: "gtceu:tin_dust"
+					}
 					optional_task: true
 					type: "item"
 				}
 				{
 					count: 12L
 					id: "02AF837E5FD7322C"
-					item: { Count: 12, id: "gtceu:bronze_dust" }
+					item: {
+						Count: 12
+						id: "gtceu:bronze_dust"
+					}
 					optional_task: true
 					type: "item"
 				}
 				{
 					count: 12L
 					id: "0D0F879AE0BD6202"
-					item: { Count: 12, id: "gtceu:bronze_ingot" }
+					item: {
+						Count: 12
+						id: "gtceu:bronze_ingot"
+					}
 					type: "item"
 				}
 			]
@@ -526,7 +568,10 @@
 				{
 					count: 25L
 					id: "5F6F1EE838CE6573"
-					item: { Count: 25, id: "gtceu:coke_oven_bricks" }
+					item: {
+						Count: 25
+						id: "gtceu:coke_oven_bricks"
+					}
 					type: "item"
 				}
 				{
@@ -560,14 +605,20 @@
 				{
 					count: 16L
 					id: "6B22757FEF5FEC85"
-					item: { Count: 120, id: "gtceu:compressed_coke_clay" }
+					item: {
+						Count: 120
+						id: "gtceu:compressed_coke_clay"
+					}
 					optional_task: true
 					type: "item"
 				}
 				{
 					count: 16L
 					id: "50D35F91127B1B23"
-					item: { Count: 116, id: "gtceu:coke_oven_brick" }
+					item: {
+						Count: 116
+						id: "gtceu:coke_oven_brick"
+					}
 					type: "item"
 				}
 			]
@@ -594,13 +645,19 @@
 				{
 					count: 16L
 					id: "208D7AB6900686B0"
-					item: { Count: 16, id: "minecraft:clay_ball" }
+					item: {
+						Count: 16
+						id: "minecraft:clay_ball"
+					}
 					type: "item"
 				}
 				{
 					count: 4L
 					id: "424BE71F73EF8C49"
-					item: { Count: 4, id: "minecraft:clay" }
+					item: {
+						Count: 4
+						id: "minecraft:clay"
+					}
 					type: "item"
 				}
 			]
@@ -664,7 +721,10 @@
 				{
 					count: 16L
 					id: "4548AFCCC92E4751"
-					item: { Count: 16, id: "minecraft:brick" }
+					item: {
+						Count: 16
+						id: "minecraft:brick"
+					}
 					type: "item"
 				}
 			]
@@ -685,14 +745,20 @@
 				{
 					count: 3L
 					id: "09DBEAEBF972483A"
-					item: { Count: 3, id: "minecraft:bricks" }
+					item: {
+						Count: 3
+						id: "minecraft:bricks"
+					}
 					optional_task: true
 					type: "item"
 				}
 				{
 					count: 5L
 					id: "70910332A64D4E69"
-					item: { Count: 5, id: "gtceu:bronze_plate" }
+					item: {
+						Count: 5
+						id: "gtceu:bronze_plate"
+					}
 					optional_task: true
 					type: "item"
 				}
@@ -727,13 +793,19 @@
 				{
 					count: 4L
 					id: "18403F1D78D92A39"
-					item: { Count: 4, id: "create:cogwheel" }
+					item: {
+						Count: 4
+						id: "create:cogwheel"
+					}
 					type: "item"
 				}
 				{
 					count: 4L
 					id: "180E0E82C6A30D7E"
-					item: { Count: 4, id: "create:large_cogwheel" }
+					item: {
+						Count: 4
+						id: "create:large_cogwheel"
+					}
 					type: "item"
 				}
 			]
@@ -752,7 +824,10 @@
 			tasks: [{
 				count: 8L
 				id: "68DEF9A93D879B58"
-				item: { Count: 8, id: "gtceu:treated_wood_planks" }
+				item: {
+					Count: 8
+					id: "gtceu:treated_wood_planks"
+				}
 				type: "item"
 			}]
 			title: "{questbook.ulv_progression.5E9AC8D50F0F2EE9.title}"
@@ -889,14 +964,20 @@
 				{
 					count: 12L
 					id: "70455F0AAA775967"
-					item: { Count: 12, id: "minecraft:copper_ingot" }
+					item: {
+						Count: 12
+						id: "minecraft:copper_ingot"
+					}
 					optional_task: true
 					type: "item"
 				}
 				{
 					count: 4L
 					id: "2C4E32F019CCAA70"
-					item: { Count: 4, id: "gtceu:zinc_ingot" }
+					item: {
+						Count: 4
+						id: "gtceu:zinc_ingot"
+					}
 					optional_task: true
 					type: "item"
 				}
@@ -933,7 +1014,10 @@
 				{
 					count: 4L
 					id: "32CA5EB1B514076C"
-					item: { Count: 4, id: "gtceu:tin_ingot" }
+					item: {
+						Count: 4
+						id: "gtceu:tin_ingot"
+					}
 					optional_task: true
 					type: "item"
 				}
@@ -989,13 +1073,19 @@
 				{
 					count: 32L
 					id: "583909FC60FA688B"
-					item: { Count: 32, id: "astrogreg:asteroid_sand" }
+					item: {
+						Count: 32
+						id: "astrogreg:asteroid_sand"
+					}
 					type: "item"
 				}
 				{
 					count: 32L
 					id: "183430A3C051A0D6"
-					item: { Count: 32, id: "minecraft:clay_ball" }
+					item: {
+						Count: 32
+						id: "minecraft:clay_ball"
+					}
 					type: "item"
 				}
 			]
@@ -1057,21 +1147,30 @@
 				{
 					count: 16L
 					id: "457CFE91FAA93034"
-					item: { Count: 132, id: "gtceu:fireclay_dust" }
+					item: {
+						Count: 132
+						id: "gtceu:fireclay_dust"
+					}
 					optional_task: true
 					type: "item"
 				}
 				{
 					count: 16L
 					id: "6F99C82ED1482755"
-					item: { Count: 132, id: "gtceu:compressed_fireclay" }
+					item: {
+						Count: 132
+						id: "gtceu:compressed_fireclay"
+					}
 					optional_task: true
 					type: "item"
 				}
 				{
 					count: 16L
 					id: "1B3717C91055870D"
-					item: { Count: 132, id: "gtceu:firebrick" }
+					item: {
+						Count: 132
+						id: "gtceu:firebrick"
+					}
 					type: "item"
 				}
 			]
@@ -1157,7 +1256,10 @@
 				{
 					count: 32L
 					id: "4BC559E426DFD9F0"
-					item: { Count: 32, id: "gtceu:firebricks" }
+					item: {
+						Count: 32
+						id: "gtceu:firebricks"
+					}
 					type: "item"
 				}
 			]
@@ -1179,7 +1281,10 @@
 			tasks: [{
 				count: 16L
 				id: "132D10049F4075FE"
-				item: { Count: 16, id: "gtceu:steel_ingot" }
+				item: {
+					Count: 16
+					id: "gtceu:steel_ingot"
+				}
 				type: "item"
 			}]
 			title: "{questbook.ulv_progression.17E3E741378ACC30.title}"
@@ -1322,13 +1427,19 @@
 				{
 					count: 53L
 					id: "06DC1982CDD9F606"
-					item: { Count: 53, id: "gtceu:steam_machine_casing" }
+					item: {
+						Count: 53
+						id: "gtceu:steam_machine_casing"
+					}
 					type: "item"
 				}
 				{
 					count: 9L
 					id: "71DDB68A40BCA5D6"
-					item: { Count: 9, id: "astrogreg:bronze_crushing_wheels" }
+					item: {
+						Count: 9
+						id: "astrogreg:bronze_crushing_wheels"
+					}
 					type: "item"
 				}
 				{
@@ -1370,13 +1481,19 @@
 				{
 					count: 15L
 					id: "3B3FD9333F686842"
-					item: { Count: 15, id: "gtceu:bronze_frame" }
+					item: {
+						Count: 15
+						id: "gtceu:bronze_frame"
+					}
 					type: "item"
 				}
 				{
 					count: 8L
 					id: "0FF380EEBE0D3328"
-					item: { Count: 8, id: "gtceu:steam_machine_casing" }
+					item: {
+						Count: 8
+						id: "gtceu:steam_machine_casing"
+					}
 					type: "item"
 				}
 				{
@@ -1418,7 +1535,10 @@
 				{
 					count: 42L
 					id: "718D9F816278BD51"
-					item: { Count: 42, id: "gtceu:steam_machine_casing" }
+					item: {
+						Count: 42
+						id: "gtceu:steam_machine_casing"
+					}
 					type: "item"
 				}
 				{
@@ -1460,13 +1580,19 @@
 				{
 					count: 54L
 					id: "3967DBB69BADA083"
-					item: { Count: 54, id: "gtceu:industrial_steam_casing" }
+					item: {
+						Count: 54
+						id: "gtceu:industrial_steam_casing"
+					}
 					type: "item"
 				}
 				{
 					count: 4L
 					id: "058347DA0E6C969F"
-					item: { Count: 4, id: "gtceu:bronze_gearbox" }
+					item: {
+						Count: 4
+						id: "gtceu:bronze_gearbox"
+					}
 					type: "item"
 				}
 				{
@@ -1508,13 +1634,19 @@
 				{
 					count: 70L
 					id: "079A2058199B4FD5"
-					item: { Count: 70, id: "gtceu:industrial_steam_casing" }
+					item: {
+						Count: 70
+						id: "gtceu:industrial_steam_casing"
+					}
 					type: "item"
 				}
 				{
 					count: 6L
 					id: "6B5E7899A5FC00DC"
-					item: { Count: 6, id: "gtceu:bronze_pipe_casing" }
+					item: {
+						Count: 6
+						id: "gtceu:bronze_pipe_casing"
+					}
 					type: "item"
 				}
 				{
@@ -1561,7 +1693,10 @@
 				{
 					count: 20L
 					id: "684645EA9B64B429"
-					item: { Count: 20, id: "gtceu:firebricks" }
+					item: {
+						Count: 20
+						id: "gtceu:firebricks"
+					}
 					type: "item"
 				}
 			]
@@ -1659,14 +1794,20 @@
 				{
 					count: 16L
 					id: "748DF85D1603AB44"
-					item: { Count: 16, id: "gtceu:quartz_sand_dust" }
+					item: {
+						Count: 16
+						id: "gtceu:quartz_sand_dust"
+					}
 					optional_task: true
 					type: "item"
 				}
 				{
 					count: 2L
 					id: "021DD9B8E20C3F30"
-					item: { Count: 2, id: "gtceu:flint_dust" }
+					item: {
+						Count: 2
+						id: "gtceu:flint_dust"
+					}
 					optional_task: true
 					type: "item"
 				}
@@ -1694,7 +1835,10 @@
 			tasks: [{
 				count: 16L
 				id: "5EF1E95205507A2D"
-				item: { Count: 16, id: "minecraft:glass" }
+				item: {
+					Count: 16
+					id: "minecraft:glass"
+				}
 				type: "item"
 			}]
 			title: "{questbook.ulv_progression.049E9A024F9622D2.title}"
@@ -1726,13 +1870,19 @@
 				{
 					count: 8L
 					id: "4C1D88CC999E7B02"
-					item: { Count: 8, id: "astrogreg:machine_casing_kinetic" }
+					item: {
+						Count: 8
+						id: "astrogreg:machine_casing_kinetic"
+					}
 					type: "item"
 				}
 				{
 					count: 15L
 					id: "4307989A09374F92"
-					item: { Count: 15, id: "gtceu:bronze_frame" }
+					item: {
+						Count: 15
+						id: "gtceu:bronze_frame"
+					}
 					type: "item"
 				}
 				{
@@ -1778,25 +1928,37 @@
 				{
 					count: 84L
 					id: "34734DFF2C9DD060"
-					item: { Count: 84, id: "astrogreg:machine_casing_kinetic" }
+					item: {
+						Count: 84
+						id: "astrogreg:machine_casing_kinetic"
+					}
 					type: "item"
 				}
 				{
 					count: 16L
 					id: "58632B3D655D18DE"
-					item: { Count: 16, id: "gtceu:bronze_frame" }
+					item: {
+						Count: 16
+						id: "gtceu:bronze_frame"
+					}
 					type: "item"
 				}
 				{
 					count: 4L
 					id: "199CF22D1B0F01E9"
-					item: { Count: 4, id: "gtceu:bronze_gearbox" }
+					item: {
+						Count: 4
+						id: "gtceu:bronze_gearbox"
+					}
 					type: "item"
 				}
 				{
 					count: 4L
 					id: "605CF2AB6EFA2FA7"
-					item: { Count: 4, id: "gtceu:bronze_pipe_casing" }
+					item: {
+						Count: 4
+						id: "gtceu:bronze_pipe_casing"
+					}
 					type: "item"
 				}
 				{
@@ -1855,25 +2017,37 @@
 				{
 					count: 63L
 					id: "1B564B12D9F3886A"
-					item: { Count: 63, id: "astrogreg:machine_casing_kinetic" }
+					item: {
+						Count: 63
+						id: "astrogreg:machine_casing_kinetic"
+					}
 					type: "item"
 				}
 				{
 					count: 8L
 					id: "2DE25C5588A7A92E"
-					item: { Count: 8, id: "gtceu:bronze_frame" }
+					item: {
+						Count: 8
+						id: "gtceu:bronze_frame"
+					}
 					type: "item"
 				}
 				{
 					count: 11L
 					id: "0B4AFB836ABCFC3C"
-					item: { Count: 11, id: "gtceu:bronze_pipe_casing" }
+					item: {
+						Count: 11
+						id: "gtceu:bronze_pipe_casing"
+					}
 					type: "item"
 				}
 				{
 					count: 2L
 					id: "5012BF8E88F82AA5"
-					item: { Count: 2, id: "gtceu:bronze_gearbox" }
+					item: {
+						Count: 2
+						id: "gtceu:bronze_gearbox"
+					}
 					type: "item"
 				}
 				{
@@ -1922,7 +2096,10 @@
 			tasks: [{
 				count: 64L
 				id: "691D6EE51A3DB84E"
-				item: { Count: 64, id: "gtceu:light_concrete" }
+				item: {
+					Count: 64
+					id: "gtceu:light_concrete"
+				}
 				type: "item"
 			}]
 			title: "{questbook.ulv_progression.06E9DF175E185001.title}"
@@ -1998,21 +2175,30 @@
 				{
 					count: 24L
 					id: "43CBC545E7595019"
-					item: { Count: 24, id: "gtceu:copper_single_wire" }
+					item: {
+						Count: 24
+						id: "gtceu:copper_single_wire"
+					}
 					optional_task: true
 					type: "item"
 				}
 				{
 					count: 16L
 					id: "682EE051176F19FF"
-					item: { Count: 16, id: "gtceu:steel_bolt" }
+					item: {
+						Count: 16
+						id: "gtceu:steel_bolt"
+					}
 					optional_task: true
 					type: "item"
 				}
 				{
 					count: 8L
 					id: "5D9904CFE683D433"
-					item: { Count: 8, id: "gtceu:glass_tube" }
+					item: {
+						Count: 8
+						id: "gtceu:glass_tube"
+					}
 					optional_task: true
 					type: "item"
 				}
@@ -2082,14 +2268,20 @@
 				{
 					count: 8L
 					id: "2DEF9BD9BAFD07D0"
-					item: { Count: 8, id: "astrogreg:resinwort_pod" }
+					item: {
+						Count: 8
+						id: "astrogreg:resinwort_pod"
+					}
 					optional_task: true
 					type: "item"
 				}
 				{
 					count: 8L
 					id: "5339EB90529F62E2"
-					item: { Count: 8, id: "gtceu:sticky_resin" }
+					item: {
+						Count: 8
+						id: "gtceu:sticky_resin"
+					}
 					type: "item"
 				}
 			]
@@ -2118,7 +2310,10 @@
 				{
 					count: 8L
 					id: "16C50B9A5AED5242"
-					item: { Count: 8, id: "gtceu:sticky_resin" }
+					item: {
+						Count: 8
+						id: "gtceu:sticky_resin"
+					}
 					optional_task: true
 					type: "item"
 				}
@@ -2154,7 +2349,10 @@
 				{
 					count: 8L
 					id: "62E3D86E906F8583"
-					item: { Count: 8, id: "gtceu:sulfur_dust" }
+					item: {
+						Count: 8
+						id: "gtceu:sulfur_dust"
+					}
 					type: "item"
 				}
 				{
@@ -2206,14 +2404,20 @@
 				{
 					count: 8L
 					id: "75C013DA66BF8605"
-					item: { Count: 8, id: "gtceu:rubber_ingot" }
+					item: {
+						Count: 8
+						id: "gtceu:rubber_ingot"
+					}
 					optional_task: true
 					type: "item"
 				}
 				{
 					count: 8L
 					id: "03DE5D33EB728DEC"
-					item: { Count: 8, id: "gtceu:rubber_plate" }
+					item: {
+						Count: 8
+						id: "gtceu:rubber_plate"
+					}
 					type: "item"
 				}
 			]
@@ -2241,28 +2445,40 @@
 				{
 					count: 32L
 					id: "61A521A07FE54507"
-					item: { Count: 32, id: "minecraft:redstone" }
+					item: {
+						Count: 32
+						id: "minecraft:redstone"
+					}
 					optional_task: true
 					type: "item"
 				}
 				{
 					count: 8L
 					id: "211CD4CC9B391BB9"
-					item: { Count: 8, id: "gtceu:red_alloy_ingot" }
+					item: {
+						Count: 8
+						id: "gtceu:red_alloy_ingot"
+					}
 					optional_task: true
 					type: "item"
 				}
 				{
 					count: 8L
 					id: "00E6A948729541E5"
-					item: { Count: 8, id: "gtceu:red_alloy_plate" }
+					item: {
+						Count: 8
+						id: "gtceu:red_alloy_plate"
+					}
 					optional_task: true
 					type: "item"
 				}
 				{
 					count: 8L
 					id: "1A545FE719602A0E"
-					item: { Count: 8, id: "gtceu:red_alloy_single_wire" }
+					item: {
+						Count: 8
+						id: "gtceu:red_alloy_single_wire"
+					}
 					type: "item"
 				}
 			]
@@ -2285,7 +2501,10 @@
 			tasks: [{
 				count: 8L
 				id: "273150D46459A3E7"
-				item: { Count: 8, id: "gtceu:red_alloy_single_cable" }
+				item: {
+					Count: 8
+					id: "gtceu:red_alloy_single_cable"
+				}
 				type: "item"
 			}]
 			title: "{questbook.ulv_progression.16F67FCD264FA2B3.title}"
@@ -2301,7 +2520,10 @@
 				{
 					count: 8L
 					id: "3ADB7CACFFEEC211"
-					item: { Count: 8, id: "create:pulp" }
+					item: {
+						Count: 8
+						id: "create:pulp"
+					}
 					optional_task: true
 					type: "item"
 				}
@@ -2331,7 +2553,10 @@
 				{
 					count: 8L
 					id: "012F5DBCE1599C8C"
-					item: { Count: 8, id: "minecraft:oak_sapling" }
+					item: {
+						Count: 8
+						id: "minecraft:oak_sapling"
+					}
 					type: "item"
 				}
 				{
@@ -2360,7 +2585,10 @@
 				{
 					count: 8L
 					id: "00412AC641EF2B8D"
-					item: { Count: 8, id: "gtceu:paper_dust" }
+					item: {
+						Count: 8
+						id: "gtceu:paper_dust"
+					}
 					optional_task: true
 					type: "item"
 				}
@@ -2392,28 +2620,40 @@
 				{
 					count: 4L
 					id: "1A28CF2CD793CB9C"
-					item: { Count: 4, id: "gtceu:charcoal_dust" }
+					item: {
+						Count: 4
+						id: "gtceu:charcoal_dust"
+					}
 					optional_task: true
 					type: "item"
 				}
 				{
 					count: 8L
 					id: "59FAF8F3056CBAFA"
-					item: { Count: 8, id: "gtceu:sticky_resin" }
+					item: {
+						Count: 8
+						id: "gtceu:sticky_resin"
+					}
 					optional_task: true
 					type: "item"
 				}
 				{
 					count: 8L
 					id: "107FFFDE2971F777"
-					item: { Count: 8, id: "gtceu:fine_copper_wire" }
+					item: {
+						Count: 8
+						id: "gtceu:fine_copper_wire"
+					}
 					optional_task: true
 					type: "item"
 				}
 				{
 					count: 8L
 					id: "6B0570DF00475234"
-					item: { Count: 8, id: "minecraft:paper" }
+					item: {
+						Count: 8
+						id: "minecraft:paper"
+					}
 					optional_task: true
 					type: "item"
 				}
@@ -2501,14 +2741,20 @@
 				{
 					count: 8L
 					id: "63418C015DED517C"
-					item: { Count: 8, id: "gtceu:sticky_resin" }
+					item: {
+						Count: 8
+						id: "gtceu:sticky_resin"
+					}
 					optional_task: true
 					type: "item"
 				}
 				{
 					count: 4L
 					id: "79876D4931AC6038"
-					item: { Count: 4, id: "gtceu:wood_plate" }
+					item: {
+						Count: 4
+						id: "gtceu:wood_plate"
+					}
 					optional_task: true
 					type: "item"
 				}
@@ -2522,7 +2768,10 @@
 				{
 					count: 4L
 					id: "3FC8BD9E12F2673A"
-					item: { Count: 4, id: "gtceu:resin_printed_circuit_board" }
+					item: {
+						Count: 4
+						id: "gtceu:resin_printed_circuit_board"
+					}
 					type: "item"
 				}
 			]
@@ -2536,7 +2785,10 @@
 			tasks: [{
 				count: 4L
 				id: "56C02159AB5E4316"
-				item: { Count: 4, id: "gtceu:steel_plate" }
+				item: {
+					Count: 4
+					id: "gtceu:steel_plate"
+				}
 				type: "item"
 			}]
 			title: "{questbook.ulv_progression.5AB618B1B92CA2BA.title}"
@@ -2564,7 +2816,10 @@
 			tasks: [{
 				count: 4L
 				id: "096064CCA75E0CB3"
-				item: { Count: 4, id: "gtceu:basic_electronic_circuit" }
+				item: {
+					Count: 4
+					id: "gtceu:basic_electronic_circuit"
+				}
 				type: "item"
 			}]
 			title: "{questbook.ulv_progression.2B9939BD2536F934.title}"
