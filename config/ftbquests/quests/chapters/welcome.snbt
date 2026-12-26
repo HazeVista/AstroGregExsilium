@@ -1,0 +1,39 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "welcome"
+	group: "77B4AB6C745B139B"
+	icon: "astrogreg:filter_cartridge"
+	id: "6C6E8D190DBC3D3B"
+	order_index: 0
+	quest_links: [ ]
+	quests: [{
+		description: [
+			"{questbook.welcome.3FDB9A591FF6EB62.description.0}"
+			""
+			"{questbook.welcome.3FDB9A591FF6EB62.description.2}"
+			""
+			"{questbook.welcome.3FDB9A591FF6EB62.description.4}"
+			""
+			"{questbook.welcome.3FDB9A591FF6EB62.description.6}"
+			"{questbook.welcome.3FDB9A591FF6EB62.description.7}"
+			"{questbook.welcome.3FDB9A591FF6EB62.description.8}"
+			"{questbook.welcome.3FDB9A591FF6EB62.description.9}"
+			"{questbook.welcome.3FDB9A591FF6EB62.description.10}"
+		]
+		icon: "astrogreg:age_logo"
+		id: "3FDB9A591FF6EB62"
+		shape: "octagon"
+		size: 3.0d
+		subtitle: "{questbook.welcome.3FDB9A591FF6EB62.subtitle}"
+		tasks: [{
+			id: "12BEE86E775FDE1F"
+			title: "{questbook.astrogreg.welcome.title}"
+			type: "checkmark"
+		}]
+		title: "{questbook.welcome.3FDB9A591FF6EB62.title}"
+		x: 4.0d
+		y: -1.0d
+	}]
+	title: "{questbook.welcome.title}"
+}

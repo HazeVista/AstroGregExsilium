@@ -1,0 +1,40 @@
+{
+	always_invisible: true
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "formatting"
+	group: "5FF48795CF240136"
+	id: "7C34EEDE5FE1720A"
+	order_index: 5
+	quest_links: [ ]
+	quests: [{
+		description: [
+			"{questbook.formatting.62CC6C4680EF3D9F.description.0}"
+			""
+			"{questbook.formatting.62CC6C4680EF3D9F.description.2}"
+			"{questbook.formatting.62CC6C4680EF3D9F.description.3}"
+			"{questbook.formatting.62CC6C4680EF3D9F.description.4}"
+			"{questbook.formatting.62CC6C4680EF3D9F.description.5}"
+			"{questbook.formatting.62CC6C4680EF3D9F.description.6}"
+			"{questbook.formatting.62CC6C4680EF3D9F.description.7}"
+			"{questbook.formatting.62CC6C4680EF3D9F.description.8}"
+			""
+			"{questbook.formatting.62CC6C4680EF3D9F.description.10}"
+			"{questbook.formatting.62CC6C4680EF3D9F.description.11}"
+			"{questbook.formatting.62CC6C4680EF3D9F.description.12}"
+			"{questbook.formatting.62CC6C4680EF3D9F.description.13}"
+			"{questbook.formatting.62CC6C4680EF3D9F.description.14}"
+			"{questbook.formatting.62CC6C4680EF3D9F.description.15}"
+		]
+		id: "62CC6C4680EF3D9F"
+		size: 8.0d
+		tasks: [{
+			id: "78CF3937993DFDA7"
+			type: "checkmark"
+		}]
+		title: "{questbook.formatting.62CC6C4680EF3D9F.title}"
+		x: 0.0d
+		y: 0.0d
+	}]
+	title: "{questbook.formatting.title}"
+}

@@ -1,0 +1,2831 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "ulv_progression"
+	group: "5FF48795CF240136"
+	icon: "astrogreg:asteroid_stone"
+	id: "41C7488505EA5C28"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"{questbook.ulv_progression.30F93D76EC0A9D53.description.0}"
+				""
+				"{questbook.ulv_progression.30F93D76EC0A9D53.description.2}"
+			]
+			icon: "astrogreg:asteroid_stone"
+			id: "30F93D76EC0A9D53"
+			shape: "octagon"
+			size: 2.0d
+			tasks: [{
+				id: "023D7E0476E7A2E4"
+				title: "{questbook.astrogreg.ulv.progression.introduction.title}"
+				type: "checkmark"
+			}]
+			title: "{questbook.ulv_progression.30F93D76EC0A9D53.title}"
+			x: -8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["30F93D76EC0A9D53"]
+			description: [
+				"{questbook.ulv_progression.375620C5E4626304.description.0}"
+				""
+				"{questbook.ulv_progression.375620C5E4626304.description.2}"
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:wooden_pickaxe"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "375620C5E4626304"
+			rewards: [{
+				id: "5CE39D6BB83FEF85"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [
+				{
+					count: 16L
+					id: "231E73C6A7124A1E"
+					item: {
+						Count: 16
+						id: "minecraft:oak_log"
+					}
+					type: "item"
+				}
+				{
+					id: "59D7EC3695697FF1"
+					item: "minecraft:crafting_table"
+					type: "item"
+				}
+				{
+					id: "6969FF6028482CD3"
+					item: {
+						Count: 1
+						id: "minecraft:wooden_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{questbook.ulv_progression.375620C5E4626304.title}"
+			x: -6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["18245763D6969D1B"]
+			description: ["{questbook.ulv_progression.5A045AE730CA21A0.description.0}"]
+			icon: {
+				Count: 1
+				id: "gtceu:wrought_iron_hammer"
+				tag: {
+					Damage: 0
+					DisallowContainerItem: 0b
+					GT.Behaviours: { }
+					GT.Tool: {
+						DefaultEnchantments: [ ]
+						HarvestLevel: 2
+						MaxDamage: 383
+						ToolSpeed: 6.0f
+					}
+					HideFlags: 2
+				}
+			}
+			id: "5A045AE730CA21A0"
+			rewards: [{
+				id: "18F45800EC7B5B51"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 16L
+					id: "49D999B86DF19227"
+					item: "astrogreg:cobbled_asteroid_stone"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "2F91D6B19AB158F1"
+					item: "astrogreg:asteroid_gravel"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "47D9885F837FA56F"
+					item: "astrogreg:asteroid_sand"
+					type: "item"
+				}
+			]
+			title: "{questbook.ulv_progression.5A045AE730CA21A0.title}"
+			x: -4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["375620C5E4626304"]
+			description: ["{questbook.ulv_progression.0B2BB22DADD21508.description.0}"]
+			id: "0B2BB22DADD21508"
+			rewards: [{
+				id: "242F7F704FDB1E83"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 8L
+					id: "21319FF573D62871"
+					item: "minecraft:raw_iron"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "5897B19966B35494"
+					item: {
+						Count: 8
+						id: "minecraft:raw_copper"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "342446CEC4A57384"
+					item: {
+						Count: 8
+						id: "gtceu:raw_cassiterite"
+					}
+					type: "item"
+				}
+			]
+			title: "{questbook.ulv_progression.0B2BB22DADD21508.title}"
+			x: -6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["0B2BB22DADD21508"]
+			description: ["{questbook.ulv_progression.0EE055552DF32FEA.description.0}"]
+			icon: "minecraft:furnace"
+			id: "0EE055552DF32FEA"
+			rewards: [{
+				id: "4749451461E57F99"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [
+				{
+					count: 8L
+					id: "113840B6E987B154"
+					item: {
+						Count: 8
+						id: "astrogreg:cobbled_asteroid_stone"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "5DF3AB012EA2941A"
+					item: "minecraft:furnace"
+					type: "item"
+				}
+			]
+			title: "{questbook.ulv_progression.0EE055552DF32FEA.title}"
+			x: -4.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["0EE055552DF32FEA"]
+			description: [
+				"{questbook.ulv_progression.3801795BDCBBC0C1.description.0}"
+				""
+				"{questbook.ulv_progression.3801795BDCBBC0C1.description.2}"
+			]
+			icon: "minecraft:campfire"
+			id: "3801795BDCBBC0C1"
+			rewards: [{
+				count: 4
+				id: "2FBAF969EC30B40F"
+				item: "gtceu:wrought_iron_ingot"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "33301204CEC1AEA5"
+					item: "minecraft:campfire"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "347D1997B2746291"
+					item: {
+						Count: 8
+						id: "gtceu:wrought_iron_ingot"
+					}
+					type: "item"
+				}
+			]
+			x: -4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["18245763D6969D1B"]
+			description: [
+				"{questbook.ulv_progression.6B739B2214E0032E.description.0}"
+				""
+				"{questbook.ulv_progression.6B739B2214E0032E.description.2}"
+			]
+			icon: "astrogreg:andesite_alloy_dust"
+			id: "6B739B2214E0032E"
+			rewards: [{
+				id: "3B5CF6706C362FF1"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [
+				{
+					count: 8L
+					id: "363BD4DB08176D01"
+					item: "minecraft:quartz"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "6555C7DAA0A0B9C7"
+					item: "gtceu:nether_quartz_dust"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "43579CA02D2D4286"
+					item: {
+						Count: 8
+						id: "astrogreg:asteroid_stone_dust"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "6638B0FAD345BE22"
+					item: "gtceu:andesite_dust"
+					type: "item"
+				}
+			]
+			title: "{questbook.ulv_progression.6B739B2214E0032E.title}"
+			x: -3.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["6B739B2214E0032E"]
+			description: ["{questbook.ulv_progression.291EDBF8507F9C2E.description.0}"]
+			icon: "create:andesite_alloy"
+			id: "291EDBF8507F9C2E"
+			rewards: [{
+				count: 4
+				id: "41B0A5609950CCBF"
+				item: "create:andesite_alloy"
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 16L
+					id: "4A5AEC746F5632FC"
+					item: {
+						Count: 16
+						id: "gtceu:andesite_dust"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "28DED45B6818244B"
+					item: {
+						Count: 16
+						id: "gtceu:iron_dust"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "678F6FE99269898B"
+					item: {
+						Count: 16
+						id: "astrogreg:andesite_alloy_dust"
+					}
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "3A9B46BD9709FBC3"
+					item: {
+						Count: 16
+						id: "create:andesite_alloy"
+					}
+					type: "item"
+				}
+			]
+			title: "{questbook.ulv_progression.291EDBF8507F9C2E.title}"
+			x: -1.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3801795BDCBBC0C1"]
+			description: ["{questbook.ulv_progression.18245763D6969D1B.description.0}"]
+			id: "18245763D6969D1B"
+			rewards: [{
+				count: 2
+				id: "4B4101639F697087"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [
+				{
+					id: "180107DFA8AE1713"
+					item: {
+						Count: 1
+						id: "gtceu:wrought_iron_hammer"
+						tag: {
+							Damage: 0
+							DisallowContainerItem: 0b
+							GT.Behaviours: { }
+							GT.Tool: {
+								DefaultEnchantments: [ ]
+								HarvestLevel: 2
+								MaxDamage: 383
+								ToolSpeed: 6.0f
+							}
+							HideFlags: 2
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "55A3E9B3054A2883"
+					item: {
+						Count: 1
+						id: "gtceu:wrought_iron_wrench"
+						tag: {
+							Damage: 0
+							DisallowContainerItem: 0b
+							GT.Behaviours: {
+								Mode: 2b
+							}
+							GT.Tool: {
+								DefaultEnchantments: [ ]
+								HarvestLevel: 2
+								MaxDamage: 383
+								ToolSpeed: 6.0f
+							}
+							HideFlags: 2
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "06C69337105466C7"
+					item: {
+						Count: 1
+						id: "gtceu:wrought_iron_file"
+						tag: {
+							Damage: 0
+							DisallowContainerItem: 0b
+							GT.Behaviours: { }
+							GT.Tool: {
+								DefaultEnchantments: [ ]
+								MaxDamage: 383
+							}
+							HideFlags: 2
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "41EA8251E4141D45"
+					item: {
+						Count: 1
+						id: "gtceu:wrought_iron_mortar"
+						tag: {
+							Damage: 0
+							DisallowContainerItem: 0b
+							GT.Behaviours: { }
+							GT.Tool: {
+								DefaultEnchantments: [ ]
+								MaxDamage: 383
+							}
+							HideFlags: 2
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5022ACCFF12AA86C"
+					item: {
+						Count: 1
+						id: "gtceu:wrought_iron_wire_cutter"
+						tag: {
+							Damage: 0
+							DisallowContainerItem: 0b
+							GT.Behaviours: { }
+							GT.Tool: {
+								DefaultEnchantments: [ ]
+								HarvestLevel: 2
+								MaxDamage: 383
+								ToolSpeed: 6.0f
+							}
+							HideFlags: 2
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "39943DFEC51EC595"
+					item: {
+						Count: 1
+						id: "gtceu:wrought_iron_saw"
+						tag: {
+							Damage: 0
+							DisallowContainerItem: 0b
+							GT.Behaviours: {
+								HarvestIce: 1b
+							}
+							GT.Tool: {
+								DefaultEnchantments: [ ]
+								MaxDamage: 383
+							}
+							HideFlags: 2
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "0B09A4B0ACFC6BC5"
+					item: "minecraft:bucket"
+					type: "item"
+				}
+			]
+			title: "{questbook.ulv_progression.18245763D6969D1B.title}"
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["18245763D6969D1B"]
+			description: [
+				"{questbook.ulv_progression.69CDC6F8C4CE918A.description.0}"
+				""
+				"{questbook.ulv_progression.69CDC6F8C4CE918A.description.2}"
+			]
+			icon: "gtceu:bronze_ingot"
+			id: "69CDC6F8C4CE918A"
+			rewards: [{
+				count: 4
+				id: "545ED170F0444569"
+				item: "gtceu:bronze_ingot"
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 12L
+					id: "08E68BE6E2F86391"
+					item: {
+						Count: 12
+						id: "gtceu:copper_dust"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "7A73C10F1DFE9BD6"
+					item: {
+						Count: 4
+						id: "gtceu:tin_dust"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 12L
+					id: "02AF837E5FD7322C"
+					item: {
+						Count: 12
+						id: "gtceu:bronze_dust"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 12L
+					id: "0D0F879AE0BD6202"
+					item: {
+						Count: 12
+						id: "gtceu:bronze_ingot"
+					}
+					type: "item"
+				}
+			]
+			title: "{questbook.ulv_progression.69CDC6F8C4CE918A.title}"
+			x: -1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["680241A618D339E4"]
+			description: ["{questbook.ulv_progression.668AE3FA135E2B96.description.0}"]
+			hide_dependency_lines: false
+			icon: "gtceu:coke_oven"
+			id: "668AE3FA135E2B96"
+			rewards: [
+				{
+					id: "66993748CAABC616"
+					item: "astrogreg:astrocredit"
+					type: "item"
+				}
+				{
+					count: 32
+					id: "4E5B63721B3E222B"
+					item: "minecraft:oak_log"
+					type: "item"
+				}
+			]
+			shape: "square"
+			tasks: [
+				{
+					id: "05A9720DAD0E2B46"
+					item: "astrogreg:coke_oven"
+					type: "item"
+				}
+				{
+					count: 25L
+					id: "5F6F1EE838CE6573"
+					item: {
+						Count: 25
+						id: "gtceu:coke_oven_bricks"
+					}
+					type: "item"
+				}
+				{
+					id: "0E0C7DB6B761CEE9"
+					item: "gtceu:coke_oven_hatch"
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: -4.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0E0295B44CCE5347"]
+			description: ["{questbook.ulv_progression.68D9362622B93CD3.description.0}"]
+			id: "68D9362622B93CD3"
+			tasks: [{
+				id: "6AB2CDB7E422CA22"
+				item: "gtceu:brick_wooden_form"
+				type: "item"
+			}]
+			x: -3.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["68D9362622B93CD3"]
+			description: ["{questbook.ulv_progression.680241A618D339E4.description.0}"]
+			icon: "gtceu:coke_oven_brick"
+			id: "680241A618D339E4"
+			tasks: [
+				{
+					count: 16L
+					id: "6B22757FEF5FEC85"
+					item: {
+						Count: 120
+						id: "gtceu:compressed_coke_clay"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "50D35F91127B1B23"
+					item: {
+						Count: 116
+						id: "gtceu:coke_oven_brick"
+					}
+					type: "item"
+				}
+			]
+			title: "{questbook.ulv_progression.680241A618D339E4.title}"
+			x: -4.5d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"5A045AE730CA21A0"
+				"6A4650985CB237BB"
+			]
+			dependency_requirement: "one_completed"
+			description: ["{questbook.ulv_progression.0E0295B44CCE5347.description.0}"]
+			hide_dependency_lines: false
+			icon: "minecraft:clay_ball"
+			id: "0E0295B44CCE5347"
+			rewards: [{
+				id: "5F25330CE6EF2C60"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 16L
+					id: "208D7AB6900686B0"
+					item: {
+						Count: 16
+						id: "minecraft:clay_ball"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "424BE71F73EF8C49"
+					item: {
+						Count: 4
+						id: "minecraft:clay"
+					}
+					type: "item"
+				}
+			]
+			title: "{questbook.ulv_progression.0E0295B44CCE5347.title}"
+			x: -4.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["375620C5E4626304"]
+			hide_dependent_lines: true
+			id: "6A4650985CB237BB"
+			optional: true
+			rewards: [{
+				id: "53B8B83FBCE637E7"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [{
+				id: "5D70ADB52AF877D1"
+				item: "farmersdelight:cutting_board"
+				type: "item"
+			}]
+			x: -6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["668AE3FA135E2B96"]
+			description: ["{questbook.ulv_progression.600032C36A154CC6.description.0}"]
+			hide_dependency_lines: true
+			id: "600032C36A154CC6"
+			rewards: [{
+				id: "7DDF4568D4E55E9D"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [{
+				id: "35336BA8282C2A6D"
+				item: "gtceu:creosote_bucket"
+				type: "item"
+			}]
+			x: -4.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["68D9362622B93CD3"]
+			icon: "minecraft:brick"
+			id: "02F3CF3302D45288"
+			rewards: [{
+				id: "3D236708E15BCE65"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 16L
+					id: "4199197A5519348A"
+					item: "gtceu:compressed_clay"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "4548AFCCC92E4751"
+					item: {
+						Count: 16
+						id: "minecraft:brick"
+					}
+					type: "item"
+				}
+			]
+			title: "{questbook.ulv_progression.02F3CF3302D45288.title}"
+			x: -3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"69CDC6F8C4CE918A"
+				"02F3CF3302D45288"
+			]
+			description: ["{questbook.ulv_progression.5F9EE4125DBCCEC1.description.0}"]
+			icon: "gtceu:bronze_brick_casing"
+			id: "5F9EE4125DBCCEC1"
+			shape: "rsquare"
+			tasks: [
+				{
+					count: 3L
+					id: "09DBEAEBF972483A"
+					item: {
+						Count: 3
+						id: "minecraft:bricks"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 5L
+					id: "70910332A64D4E69"
+					item: {
+						Count: 5
+						id: "gtceu:bronze_plate"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "4251F7D39ED36E44"
+					item: "gtceu:bronze_brick_casing"
+					type: "item"
+				}
+			]
+			title: "{questbook.ulv_progression.5F9EE4125DBCCEC1.title}"
+			x: -1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["291EDBF8507F9C2E"]
+			description: ["{questbook.ulv_progression.6F8DF0A25B08D65A.description.0}"]
+			icon: "create:shaft"
+			id: "6F8DF0A25B08D65A"
+			rewards: [{
+				count: 4
+				id: "02AAA7A835ABE984"
+				item: "create:andesite_alloy"
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 8L
+					id: "716E20FA5E2BBD00"
+					item: "create:shaft"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "18403F1D78D92A39"
+					item: {
+						Count: 4
+						id: "create:cogwheel"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "180E0E82C6A30D7E"
+					item: {
+						Count: 4
+						id: "create:large_cogwheel"
+					}
+					type: "item"
+				}
+			]
+			title: "{questbook.ulv_progression.6F8DF0A25B08D65A.title}"
+			x: -3.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["600032C36A154CC6"]
+			id: "5E9AC8D50F0F2EE9"
+			rewards: [{
+				id: "3F5AF048B49A60E8"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [{
+				count: 8L
+				id: "68DEF9A93D879B58"
+				item: {
+					Count: 8
+					id: "gtceu:treated_wood_planks"
+				}
+				type: "item"
+			}]
+			title: "{questbook.ulv_progression.5E9AC8D50F0F2EE9.title}"
+			x: -4.5d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"5E9AC8D50F0F2EE9"
+				"6F8DF0A25B08D65A"
+			]
+			description: ["{questbook.ulv_progression.1774A13ACA33C660.description.0}"]
+			icon: "create:water_wheel"
+			id: "1774A13ACA33C660"
+			rewards: [{
+				id: "12E782552C049EAC"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "0770D015AC4C2EF8"
+					item: "create:water_wheel"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "4C414534F76EC0EE"
+					item: "create:large_water_wheel"
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["291EDBF8507F9C2E"]
+			description: ["{questbook.ulv_progression.41F6EC83EAD84AFC.description.0}"]
+			id: "41F6EC83EAD84AFC"
+			rewards: [{
+				id: "2E4D809C02B27263"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				id: "2625667BACFDEF10"
+				item: "create:andesite_casing"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["41F6EC83EAD84AFC"]
+			description: ["{questbook.ulv_progression.6FC9253D370980CA.description.0}"]
+			hide_dependent_lines: true
+			id: "6FC9253D370980CA"
+			rewards: [{
+				id: "07D3DCD2AC87CAC1"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			tasks: [{
+				id: "72AE39019C2DEF05"
+				item: "create:mechanical_press"
+				type: "item"
+			}]
+			title: "{questbook.ulv_progression.6FC9253D370980CA.title}"
+			x: -1.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["41F6EC83EAD84AFC"]
+			description: ["{questbook.ulv_progression.647E1FC1461E343D.description.0}"]
+			icon: "create:mechanical_mixer"
+			id: "647E1FC1461E343D"
+			rewards: [{
+				id: "2344FB1F7EB994AC"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "6EC524CB0CD45B1F"
+					item: "create:mechanical_mixer"
+					type: "item"
+				}
+				{
+					id: "0B56B05948D297D7"
+					item: "create:basin"
+					type: "item"
+				}
+				{
+					id: "152149BC4F1A1845"
+					item: "createlowheated:basic_burner"
+					type: "item"
+				}
+				{
+					id: "016C3D3925394B22"
+					item: {
+						Count: 1
+						id: "minecraft:flint_and_steel"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{questbook.ulv_progression.647E1FC1461E343D.title}"
+			x: 0.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["647E1FC1461E343D"]
+			description: [
+				"{questbook.ulv_progression.47B914BACA163374.description.0}"
+				""
+				"{questbook.ulv_progression.47B914BACA163374.description.2}"
+				""
+				"{questbook.ulv_progression.47B914BACA163374.description.4}"
+			]
+			icon: "gtceu:brass_ingot"
+			id: "47B914BACA163374"
+			rewards: [{
+				count: 4
+				id: "468BD11F515F9D13"
+				item: "gtceu:brass_ingot"
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 12L
+					id: "70455F0AAA775967"
+					item: {
+						Count: 12
+						id: "minecraft:copper_ingot"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "2C4E32F019CCAA70"
+					item: {
+						Count: 4
+						id: "gtceu:zinc_ingot"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "76053E723F9A69EA"
+					item: "gtceu:brass_ingot"
+					type: "item"
+				}
+			]
+			title: "{questbook.ulv_progression.47B914BACA163374.title}"
+			x: 1.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["647E1FC1461E343D"]
+			description: ["{questbook.ulv_progression.53CB955B1F285B7C.description.0}"]
+			icon: "gtceu:bronze_ingot"
+			id: "53CB955B1F285B7C"
+			rewards: [{
+				count: 4
+				id: "15570983242D0DEB"
+				item: "gtceu:bismuth_bronze_ingot"
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 12L
+					id: "433896904A01E50E"
+					item: "minecraft:copper_ingot"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "32CA5EB1B514076C"
+					item: {
+						Count: 4
+						id: "gtceu:tin_ingot"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "7E7B9343E93D3A8A"
+					item: "gtceu:bronze_ingot"
+					type: "item"
+				}
+			]
+			title: "{questbook.ulv_progression.53CB955B1F285B7C.title}"
+			x: 0.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["41F6EC83EAD84AFC"]
+			description: ["{questbook.ulv_progression.3994812B066AEFA9.description.0}"]
+			icon: "create:encased_fan"
+			id: "3994812B066AEFA9"
+			rewards: [{
+				id: "5A2329AFB6A3C653"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "0119A101A777F254"
+					item: "gtceu:wrought_iron_rotor"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "584C7AEB0C24E8D2"
+					item: "create:encased_fan"
+					type: "item"
+				}
+			]
+			title: "{questbook.ulv_progression.3994812B066AEFA9.title}"
+			x: 0.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3994812B066AEFA9"]
+			description: ["{questbook.ulv_progression.5A0EA04B1D4247AC.description.0}"]
+			icon: "create_connected:fan_splashing_catalyst"
+			id: "5A0EA04B1D4247AC"
+			rewards: [{
+				id: "7893FA475003C9B3"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [
+				{
+					count: 32L
+					id: "583909FC60FA688B"
+					item: {
+						Count: 32
+						id: "astrogreg:asteroid_sand"
+					}
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "183430A3C051A0D6"
+					item: {
+						Count: 32
+						id: "minecraft:clay_ball"
+					}
+					type: "item"
+				}
+			]
+			title: "{questbook.ulv_progression.5A0EA04B1D4247AC.title}"
+			x: 1.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["41F6EC83EAD84AFC"]
+			description: ["{questbook.ulv_progression.6718CC322B30836B.description.0}"]
+			id: "6718CC322B30836B"
+			rewards: [{
+				id: "14212E94534BCAC2"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			tasks: [{
+				id: "56F545BA156A5D7E"
+				item: "createaddition:rolling_mill"
+				type: "item"
+			}]
+			title: "{questbook.ulv_progression.6718CC322B30836B.title}"
+			x: -1.5d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"02F3CF3302D45288"
+				"46C92D634F562CB3"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"{questbook.ulv_progression.2AD9D9CDE67938BC.description.0}"
+				""
+				"{questbook.ulv_progression.2AD9D9CDE67938BC.description.2}"
+			]
+			icon: "gtceu:fireclay_dust"
+			id: "2AD9D9CDE67938BC"
+			rewards: [{
+				id: "744090B75EA9BB9C"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 8L
+					id: "2655725BFEDB69A1"
+					item: "gtceu:clay_dust"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "6441498D283B4C7A"
+					item: "gtceu:brick_dust"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "457CFE91FAA93034"
+					item: {
+						Count: 132
+						id: "gtceu:fireclay_dust"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "6F99C82ED1482755"
+					item: {
+						Count: 132
+						id: "gtceu:compressed_fireclay"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "1B3717C91055870D"
+					item: {
+						Count: 132
+						id: "gtceu:firebrick"
+					}
+					type: "item"
+				}
+			]
+			title: "{questbook.ulv_progression.2AD9D9CDE67938BC.title}"
+			x: -1.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["5F9EE4125DBCCEC1"]
+			description: [
+				"{questbook.ulv_progression.2E9D558253E8F439.description.0}"
+				""
+				"{questbook.ulv_progression.2E9D558253E8F439.description.2}"
+			]
+			icon: "gtceu:lp_steam_solid_boiler"
+			id: "2E9D558253E8F439"
+			rewards: [
+				{
+					id: "386C47840703238C"
+					item: "astrogreg:astrocredit"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "2898A84AB8501BD3"
+					item: "gtceu:bronze_normal_fluid_pipe"
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "3CA99D7EFF6E202C"
+					item: "gtceu:lp_steam_solid_boiler"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "4241F115177746B9"
+					item: "gtceu:lp_steam_solar_boiler"
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "{questbook.ulv_progression.2E9D558253E8F439.title}"
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2E9D558253E8F439"]
+			description: ["{questbook.ulv_progression.46C92D634F562CB3.description.0}"]
+			hide_dependent_lines: true
+			id: "46C92D634F562CB3"
+			rewards: [{
+				id: "33DCE78275CF0676"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			tasks: [{
+				id: "4CEF0554C42D2D78"
+				item: "gtceu:lp_steam_macerator"
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["2AD9D9CDE67938BC"]
+			description: ["{questbook.ulv_progression.0D396E5CE5A509F1.description.0}"]
+			icon: "gtceu:primitive_blast_furnace"
+			id: "0D396E5CE5A509F1"
+			rewards: [{
+				id: "4F46387B70BE899C"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					id: "0E2D2CD841DB646D"
+					item: "gtceu:primitive_blast_furnace"
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "4BC559E426DFD9F0"
+					item: {
+						Count: 32
+						id: "gtceu:firebricks"
+					}
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["0D396E5CE5A509F1"]
+			description: ["{questbook.ulv_progression.17E3E741378ACC30.description.0}"]
+			hide_dependent_lines: true
+			id: "17E3E741378ACC30"
+			rewards: [{
+				count: 4
+				id: "2443050BC1B7DABC"
+				item: "gtceu:steel_ingot"
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [{
+				count: 16L
+				id: "132D10049F4075FE"
+				item: {
+					Count: 16
+					id: "gtceu:steel_ingot"
+				}
+				type: "item"
+			}]
+			title: "{questbook.ulv_progression.17E3E741378ACC30.title}"
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["0D396E5CE5A509F1"]
+			description: ["{questbook.ulv_progression.020BF04A88CBFF61.description.0}"]
+			id: "020BF04A88CBFF61"
+			optional: true
+			rewards: [{
+				id: "7DE5E07CFBA045A1"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			tasks: [{
+				count: 4L
+				id: "16BC616469961154"
+				item: "gtceu:primitive_blast_furnace"
+				type: "item"
+			}]
+			title: "{questbook.ulv_progression.020BF04A88CBFF61.title}"
+			x: -1.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["2E9D558253E8F439"]
+			description: [
+				"{questbook.ulv_progression.4E87639F2DF39DBB.description.0}"
+				""
+				"{questbook.ulv_progression.4E87639F2DF39DBB.description.2}"
+			]
+			id: "4E87639F2DF39DBB"
+			rewards: [{
+				id: "67FE6D152C033576"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			tasks: [{
+				id: "01A93926213DCC98"
+				item: "gtceu:lp_steam_forge_hammer"
+				type: "item"
+			}]
+			title: "{questbook.ulv_progression.4E87639F2DF39DBB.title}"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2E9D558253E8F439"]
+			description: ["{questbook.ulv_progression.14C32AA5688D7525.description.0}"]
+			id: "14C32AA5688D7525"
+			rewards: [{
+				id: "2EF0C14BAA81307B"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			tasks: [{
+				id: "5684A01DE4BB4130"
+				item: "gtceu:lp_steam_alloy_smelter"
+				type: "item"
+			}]
+			title: "{questbook.ulv_progression.14C32AA5688D7525.title}"
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2E9D558253E8F439"]
+			description: ["{questbook.ulv_progression.7577E5CBE6CC25FE.description.0}"]
+			id: "7577E5CBE6CC25FE"
+			rewards: [{
+				id: "1D1415F65A021ED9"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			tasks: [{
+				id: "450C6190AFD4B95A"
+				item: "gtceu:lp_steam_extractor"
+				type: "item"
+			}]
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2E9D558253E8F439"]
+			description: ["{questbook.ulv_progression.025D95F4B7B338DB.description.0}"]
+			id: "025D95F4B7B338DB"
+			rewards: [{
+				id: "75B6406604E18AAE"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "4777BB9AF5B1CBDF"
+				item: "gtceu:steam_input_hatch"
+				type: "item"
+			}]
+			title: "{questbook.ulv_progression.025D95F4B7B338DB.title}"
+			x: 1.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["2E9D558253E8F439"]
+			description: ["{questbook.ulv_progression.24FCB49C03255189.description.0}"]
+			id: "24FCB49C03255189"
+			rewards: [{
+				id: "5238265119D969CF"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			tasks: [{
+				id: "203A3FC241B02C25"
+				item: "gtceu:lp_steam_rock_crusher"
+				type: "item"
+			}]
+			title: "{questbook.ulv_progression.24FCB49C03255189.title}"
+			x: 1.5d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"025D95F4B7B338DB"
+				"46C92D634F562CB3"
+			]
+			description: ["{questbook.ulv_progression.7B614650B86DF35F.description.0}"]
+			icon: "gtceu:steam_grinder"
+			id: "7B614650B86DF35F"
+			rewards: [{
+				id: "0FA5F2E3EF3A39CB"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					id: "1A3D2D778F292AB5"
+					item: "astrogreg:large_steam_macerator"
+					type: "item"
+				}
+				{
+					count: 53L
+					id: "06DC1982CDD9F606"
+					item: {
+						Count: 53
+						id: "gtceu:steam_machine_casing"
+					}
+					type: "item"
+				}
+				{
+					count: 9L
+					id: "71DDB68A40BCA5D6"
+					item: {
+						Count: 9
+						id: "astrogreg:bronze_crushing_wheels"
+					}
+					type: "item"
+				}
+				{
+					id: "4EBB018A63E4BA5B"
+					item: "gtceu:steam_input_hatch"
+					type: "item"
+				}
+				{
+					id: "77094A228D43DF91"
+					item: "gtceu:steam_input_bus"
+					type: "item"
+				}
+				{
+					id: "4B5B0D175B40151F"
+					item: "gtceu:steam_output_bus"
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["025D95F4B7B338DB"]
+			description: ["{questbook.ulv_progression.5D64F7CA68013819.description.0}"]
+			icon: "astrogreg:large_steam_miner"
+			id: "5D64F7CA68013819"
+			rewards: [{
+				id: "6BA94821F8A45FC8"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					id: "63F25E3921CCDC7E"
+					item: "astrogreg:large_steam_miner"
+					type: "item"
+				}
+				{
+					count: 15L
+					id: "3B3FD9333F686842"
+					item: {
+						Count: 15
+						id: "gtceu:bronze_frame"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "0FF380EEBE0D3328"
+					item: {
+						Count: 8
+						id: "gtceu:steam_machine_casing"
+					}
+					type: "item"
+				}
+				{
+					id: "49E270AF5EE52301"
+					item: "astrogreg:water_input_hatch"
+					type: "item"
+				}
+				{
+					id: "00E42AD123AE8D6A"
+					item: "gtceu:steam_input_hatch"
+					type: "item"
+				}
+				{
+					id: "2C7DC8FE525BDEA4"
+					item: "gtceu:steam_output_bus"
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["025D95F4B7B338DB"]
+			description: ["{questbook.ulv_progression.5469A5006AD52333.description.0}"]
+			icon: "astrogreg:large_steam_compressor"
+			id: "5469A5006AD52333"
+			rewards: [{
+				id: "62E1EAAE634127E7"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					id: "770738826AD77EF0"
+					item: "astrogreg:large_steam_compressor"
+					type: "item"
+				}
+				{
+					count: 42L
+					id: "718D9F816278BD51"
+					item: {
+						Count: 42
+						id: "gtceu:steam_machine_casing"
+					}
+					type: "item"
+				}
+				{
+					id: "4E852D7E6B88AAF4"
+					item: "gtceu:steam_input_hatch"
+					type: "item"
+				}
+				{
+					id: "186869A32A78F783"
+					item: "gtceu:steam_input_bus"
+					type: "item"
+				}
+				{
+					id: "2689A049289DBCBB"
+					item: "gtceu:steam_output_bus"
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["025D95F4B7B338DB"]
+			description: ["{questbook.ulv_progression.3CCC8DB7D567223E.description.0}"]
+			icon: "astrogreg:large_steam_centrifuge"
+			id: "3CCC8DB7D567223E"
+			rewards: [{
+				id: "2D72DCD2CE3EADE9"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					id: "226459A18F66B300"
+					item: "astrogreg:large_steam_centrifuge"
+					type: "item"
+				}
+				{
+					count: 54L
+					id: "3967DBB69BADA083"
+					item: {
+						Count: 54
+						id: "gtceu:industrial_steam_casing"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "058347DA0E6C969F"
+					item: {
+						Count: 4
+						id: "gtceu:bronze_gearbox"
+					}
+					type: "item"
+				}
+				{
+					id: "01BA92225E39F565"
+					item: "gtceu:steam_input_hatch"
+					type: "item"
+				}
+				{
+					id: "42621752095DDDDD"
+					item: "gtceu:steam_input_bus"
+					type: "item"
+				}
+				{
+					id: "6D184F4F5090E96C"
+					item: "gtceu:steam_output_bus"
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["025D95F4B7B338DB"]
+			description: ["{questbook.ulv_progression.7B685C3B64BA0FDB.description.0}"]
+			icon: "astrogreg:large_steam_ore_washer"
+			id: "7B685C3B64BA0FDB"
+			rewards: [{
+				id: "03671BF504FC7458"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					id: "1AA23281F790AC7A"
+					item: "astrogreg:large_steam_ore_washer"
+					type: "item"
+				}
+				{
+					count: 70L
+					id: "079A2058199B4FD5"
+					item: {
+						Count: 70
+						id: "gtceu:industrial_steam_casing"
+					}
+					type: "item"
+				}
+				{
+					count: 6L
+					id: "6B5E7899A5FC00DC"
+					item: {
+						Count: 6
+						id: "gtceu:bronze_pipe_casing"
+					}
+					type: "item"
+				}
+				{
+					id: "5727A352926389EF"
+					item: "gtceu:steam_input_hatch"
+					type: "item"
+				}
+				{
+					id: "0C5FA82DDD4D4F7D"
+					item: "astrogreg:water_input_hatch"
+					type: "item"
+				}
+				{
+					id: "2244669455B0B649"
+					item: "gtceu:steam_input_bus"
+					type: "item"
+				}
+				{
+					id: "0C6D8E7161D7315C"
+					item: "gtceu:steam_output_bus"
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["2AD9D9CDE67938BC"]
+			description: ["{questbook.ulv_progression.03C388C24AAED9D8.description.0}"]
+			icon: "astrogreg:charcoal_kiln"
+			id: "03C388C24AAED9D8"
+			rewards: [{
+				id: "3F05E8D808410168"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					id: "23223440A0F73CF6"
+					item: "astrogreg:charcoal_kiln"
+					type: "item"
+				}
+				{
+					count: 20L
+					id: "684645EA9B64B429"
+					item: {
+						Count: 20
+						id: "gtceu:firebricks"
+					}
+					type: "item"
+				}
+			]
+			x: -3.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["35BDEEFB26C3C68B"]
+			description: ["{questbook.ulv_progression.2017EA862F2EF935.description.0}"]
+			id: "2017EA862F2EF935"
+			rewards: [{
+				id: "77A17F23D51B471A"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				count: 8L
+				id: "6A1508BDB5F0060E"
+				item: "astrogreg:resinwort_pod"
+				type: "item"
+			}]
+			title: "{questbook.ulv_progression.2017EA862F2EF935.title}"
+			x: 7.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["18245763D6969D1B"]
+			description: ["{questbook.ulv_progression.35BDEEFB26C3C68B.description.0}"]
+			hide_dependency_lines: true
+			icon: "minecraft:dirt"
+			id: "35BDEEFB26C3C68B"
+			rewards: [{
+				count: 4
+				id: "5BE84053CAEA1A11"
+				item: "minecraft:dirt"
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 16L
+					id: "133DFC2FF56DD0B6"
+					item: "minecraft:coarse_dirt"
+					type: "item"
+				}
+				{
+					id: "292F3D42BF173702"
+					item: {
+						Count: 1
+						id: "minecraft:iron_hoe"
+						tag: {
+							Damage: 0
+						}
+					}
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "{questbook.ulv_progression.35BDEEFB26C3C68B.title}"
+			x: 6.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["41F6EC83EAD84AFC"]
+			id: "28DA90F2E77A8FFD"
+			rewards: [{
+				id: "02B8CF5B11AB3EEE"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "4F25E10B610D8812"
+				item: "astrogreg:kinetic_input_hatch"
+				type: "item"
+			}]
+			title: "{questbook.ulv_progression.28DA90F2E77A8FFD.title}"
+			x: 1.5d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"5A045AE730CA21A0"
+				"46C92D634F562CB3"
+			]
+			dependency_requirement: "one_completed"
+			description: ["{questbook.ulv_progression.0A7E6315FF30BE78.description.0}"]
+			hide_dependency_lines: true
+			icon: "gtceu:glass_dust"
+			id: "0A7E6315FF30BE78"
+			rewards: [{
+				id: "792A031C36433AC0"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [
+				{
+					count: 16L
+					id: "748DF85D1603AB44"
+					item: {
+						Count: 16
+						id: "gtceu:quartz_sand_dust"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "021DD9B8E20C3F30"
+					item: {
+						Count: 2
+						id: "gtceu:flint_dust"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "3EA324770C6AE709"
+					item: "gtceu:glass_dust"
+					type: "item"
+				}
+			]
+			title: "{questbook.ulv_progression.0A7E6315FF30BE78.title}"
+			x: 4.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["0A7E6315FF30BE78"]
+			description: ["{questbook.ulv_progression.049E9A024F9622D2.description.0}"]
+			id: "049E9A024F9622D2"
+			rewards: [{
+				count: 4
+				id: "21AE4CC5C4AACD21"
+				item: "minecraft:glass"
+				type: "item"
+			}]
+			tasks: [{
+				count: 16L
+				id: "5EF1E95205507A2D"
+				item: {
+					Count: 16
+					id: "minecraft:glass"
+				}
+				type: "item"
+			}]
+			title: "{questbook.ulv_progression.049E9A024F9622D2.title}"
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"28DA90F2E77A8FFD"
+				"07E6A4DFE7CF2741"
+				"6FF7F43BA53D815F"
+				"19BE1E343EDEBCCE"
+			]
+			description: ["{questbook.ulv_progression.710E8A2BD1DC9742.description.0}"]
+			icon: "astrogreg:large_kinetic_miner"
+			id: "710E8A2BD1DC9742"
+			rewards: [{
+				id: "0B57159AF5DA21AF"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					id: "0A8008606EFADC4A"
+					item: "astrogreg:large_kinetic_miner"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "4C1D88CC999E7B02"
+					item: {
+						Count: 8
+						id: "astrogreg:machine_casing_kinetic"
+					}
+					type: "item"
+				}
+				{
+					count: 15L
+					id: "4307989A09374F92"
+					item: {
+						Count: 15
+						id: "gtceu:bronze_frame"
+					}
+					type: "item"
+				}
+				{
+					id: "5E2D4D4B6EA5792C"
+					item: "astrogreg:kinetic_input_hatch"
+					type: "item"
+				}
+				{
+					id: "6D629E0E22FAFCCD"
+					item: "gtceu:lv_input_hatch"
+					type: "item"
+				}
+				{
+					id: "79C928542CC49550"
+					item: "gtceu:lv_output_bus"
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"28DA90F2E77A8FFD"
+				"07E6A4DFE7CF2741"
+				"19BE1E343EDEBCCE"
+			]
+			description: ["{questbook.ulv_progression.2AD213446E12D23A.description.0}"]
+			icon: "astrogreg:kinetic_concrete_plant"
+			id: "2AD213446E12D23A"
+			rewards: [{
+				id: "1041AB7069668910"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					id: "3F6A9029C5C3C0D9"
+					item: "astrogreg:kinetic_concrete_plant"
+					type: "item"
+				}
+				{
+					count: 84L
+					id: "34734DFF2C9DD060"
+					item: {
+						Count: 84
+						id: "astrogreg:machine_casing_kinetic"
+					}
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "58632B3D655D18DE"
+					item: {
+						Count: 16
+						id: "gtceu:bronze_frame"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "199CF22D1B0F01E9"
+					item: {
+						Count: 4
+						id: "gtceu:bronze_gearbox"
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "605CF2AB6EFA2FA7"
+					item: {
+						Count: 4
+						id: "gtceu:bronze_pipe_casing"
+					}
+					type: "item"
+				}
+				{
+					id: "2FFFEF8BAE9AE446"
+					item: "astrogreg:kinetic_input_hatch"
+					type: "item"
+				}
+				{
+					id: "56912BD64D56781D"
+					item: "gtceu:lv_input_bus"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "530B48B88EDC093A"
+					item: "gtceu:lv_input_hatch"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "0590051A10FB3E7D"
+					item: "gtceu:lv_output_bus"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "5228DD47992302DB"
+					item: "gtceu:lv_output_hatch"
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"28DA90F2E77A8FFD"
+				"18FD045008DC5522"
+			]
+			description: ["{questbook.ulv_progression.498AF71016A39A26.description.0}"]
+			icon: "astrogreg:large_kinetic_mixer"
+			id: "498AF71016A39A26"
+			rewards: [{
+				id: "2864003B53C86B80"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [
+				{
+					id: "210CCFF39B115CFC"
+					item: "astrogreg:large_kinetic_mixer"
+					type: "item"
+				}
+				{
+					count: 63L
+					id: "1B564B12D9F3886A"
+					item: {
+						Count: 63
+						id: "astrogreg:machine_casing_kinetic"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "2DE25C5588A7A92E"
+					item: {
+						Count: 8
+						id: "gtceu:bronze_frame"
+					}
+					type: "item"
+				}
+				{
+					count: 11L
+					id: "0B4AFB836ABCFC3C"
+					item: {
+						Count: 11
+						id: "gtceu:bronze_pipe_casing"
+					}
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "5012BF8E88F82AA5"
+					item: {
+						Count: 2
+						id: "gtceu:bronze_gearbox"
+					}
+					type: "item"
+				}
+				{
+					id: "375DCE2137E7A439"
+					item: "astrogreg:kinetic_input_hatch"
+					type: "item"
+				}
+				{
+					id: "0BB170101A24AF83"
+					item: "gtceu:lv_input_bus"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "66A8CDAD2D2473B8"
+					item: "gtceu:lv_input_hatch"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "7425924063974D4D"
+					item: "gtceu:lv_output_bus"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "38AAAD8BF460785F"
+					item: "gtceu:lv_output_hatch"
+					optional_task: true
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["2AD213446E12D23A"]
+			description: ["{questbook.ulv_progression.06E9DF175E185001.description.0}"]
+			id: "06E9DF175E185001"
+			rewards: [{
+				count: 64
+				id: "47E24EB360A4F85E"
+				item: "gtceu:light_concrete"
+				type: "item"
+			}]
+			tasks: [{
+				count: 64L
+				id: "691D6EE51A3DB84E"
+				item: {
+					Count: 64
+					id: "gtceu:light_concrete"
+				}
+				type: "item"
+			}]
+			title: "{questbook.ulv_progression.06E9DF175E185001.title}"
+			x: 4.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["47B914BACA163374"]
+			description: ["{questbook.ulv_progression.18FD045008DC5522.description.0}"]
+			id: "18FD045008DC5522"
+			tasks: [{
+				id: "6AC8B79A002473D5"
+				item: "create:precision_mechanism"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"45B779972670AD4D"
+				"049E9A024F9622D2"
+				"6A4650985CB237BB"
+			]
+			dependency_requirement: "one_completed"
+			description: ["{questbook.ulv_progression.0573C962F30447FA.description.0}"]
+			id: "0573C962F30447FA"
+			tasks: [{
+				count: 8L
+				id: "167FEF38F3A18D06"
+				item: "gtceu:glass_tube"
+				type: "item"
+			}]
+			title: "{questbook.ulv_progression.0573C962F30447FA.title}"
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"14C32AA5688D7525"
+				"17E3E741378ACC30"
+			]
+			id: "45B779972670AD4D"
+			rewards: [{
+				id: "27444A43FF4031CC"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [{
+				id: "3A3DA6F8DAEAC95D"
+				item: "gtceu:ball_casting_mold"
+				type: "item"
+			}]
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"0573C962F30447FA"
+				"17E3E741378ACC30"
+			]
+			description: ["{questbook.ulv_progression.19BE1E343EDEBCCE.description.0}"]
+			hide_dependent_lines: true
+			icon: "gtceu:vacuum_tube"
+			id: "19BE1E343EDEBCCE"
+			rewards: [{
+				id: "32956415A2D62029"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			shape: "rsquare"
+			tasks: [
+				{
+					count: 24L
+					id: "43CBC545E7595019"
+					item: {
+						Count: 24
+						id: "gtceu:copper_single_wire"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "682EE051176F19FF"
+					item: {
+						Count: 16
+						id: "gtceu:steel_bolt"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "5D9904CFE683D433"
+					item: {
+						Count: 8
+						id: "gtceu:glass_tube"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "7C125D84622A7086"
+					item: "gtceu:vacuum_tube"
+					type: "item"
+				}
+			]
+			title: "{questbook.ulv_progression.19BE1E343EDEBCCE.title}"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"47B914BACA163374"
+				"07E6A4DFE7CF2741"
+			]
+			description: ["{questbook.ulv_progression.6FF7F43BA53D815F.description.0}"]
+			id: "6FF7F43BA53D815F"
+			rewards: [{
+				id: "24F8F49B0CCD68FA"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			tasks: [{
+				id: "000964E3AE51C2A1"
+				item: "create:mechanical_crafter"
+				type: "item"
+			}]
+			x: 4.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["6FF7F43BA53D815F"]
+			description: ["{questbook.ulv_progression.4A8ECF330BF2B0D6.description.0}"]
+			id: "4A8ECF330BF2B0D6"
+			tasks: [{
+				count: 2L
+				id: "7B79C3727EE3612B"
+				item: "create:crushing_wheel"
+				type: "item"
+			}]
+			title: "{questbook.ulv_progression.4A8ECF330BF2B0D6.title}"
+			x: 4.5d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"2017EA862F2EF935"
+				"4A8ECF330BF2B0D6"
+				"3CCC8DB7D567223E"
+				"6A4650985CB237BB"
+			]
+			dependency_requirement: "one_completed"
+			description: ["{questbook.ulv_progression.4756E6F177018A0A.description.0}"]
+			hide_dependency_lines: true
+			icon: "gtceu:sticky_resin"
+			id: "4756E6F177018A0A"
+			rewards: [{
+				id: "11C895CAE2CA70C0"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 8L
+					id: "2DEF9BD9BAFD07D0"
+					item: {
+						Count: 8
+						id: "astrogreg:resinwort_pod"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "5339EB90529F62E2"
+					item: {
+						Count: 8
+						id: "gtceu:sticky_resin"
+					}
+					type: "item"
+				}
+			]
+			title: "{questbook.ulv_progression.4756E6F177018A0A.title}"
+			x: 9.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"4756E6F177018A0A"
+				"7577E5CBE6CC25FE"
+				"3801795BDCBBC0C1"
+				"3CCC8DB7D567223E"
+			]
+			dependency_requirement: "one_completed"
+			description: ["{questbook.ulv_progression.0C480D8F6C125F7B.description.0}"]
+			hide_dependency_lines: true
+			icon: "gtceu:raw_rubber_dust"
+			id: "0C480D8F6C125F7B"
+			rewards: [{
+				id: "56EE2EBAF8FEF8CD"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [
+				{
+					count: 8L
+					id: "16C50B9A5AED5242"
+					item: {
+						Count: 8
+						id: "gtceu:sticky_resin"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 24L
+					id: "5FE86CEA40A7AC7C"
+					item: "gtceu:raw_rubber_dust"
+					type: "item"
+				}
+			]
+			title: "{questbook.ulv_progression.0C480D8F6C125F7B.title}"
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"698A310DFBB5FDD5"
+				"14C32AA5688D7525"
+				"647E1FC1461E343D"
+				"0C480D8F6C125F7B"
+			]
+			dependency_requirement: "one_completed"
+			description: ["{questbook.ulv_progression.46B28A84A33A3134.description.0}"]
+			hide_dependency_lines: true
+			icon: "gtceu:rubber_ingot"
+			id: "46B28A84A33A3134"
+			rewards: [{
+				id: "773CF80B3D05EA53"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 8L
+					id: "62E3D86E906F8583"
+					item: {
+						Count: 8
+						id: "gtceu:sulfur_dust"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "109C2254D45F0DCF"
+					item: "gtceu:rubber_ingot"
+					type: "item"
+				}
+			]
+			title: "{questbook.ulv_progression.46B28A84A33A3134.title}"
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"3801795BDCBBC0C1"
+				"0C480D8F6C125F7B"
+			]
+			description: ["{questbook.ulv_progression.698A310DFBB5FDD5.description.0}"]
+			hide_dependency_lines: true
+			icon: "gtceu:formed_rubber_ingot"
+			id: "698A310DFBB5FDD5"
+			tasks: [
+				{
+					id: "1C2A328C60E7ED1B"
+					item: "farmersdelight:cooking_pot"
+					type: "item"
+				}
+				{
+					id: "4095F9FEE485E311"
+					item: "gtceu:formed_rubber_ingot"
+					type: "item"
+				}
+			]
+			title: "{questbook.ulv_progression.698A310DFBB5FDD5.title}"
+			x: 7.5d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"46B28A84A33A3134"
+				"6FC9253D370980CA"
+			]
+			dependency_requirement: "one_completed"
+			description: ["{questbook.ulv_progression.0FC6A36F44CD4CDF.description.0}"]
+			icon: "gtceu:rubber_plate"
+			id: "0FC6A36F44CD4CDF"
+			tasks: [
+				{
+					count: 8L
+					id: "75C013DA66BF8605"
+					item: {
+						Count: 8
+						id: "gtceu:rubber_ingot"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "03DE5D33EB728DEC"
+					item: {
+						Count: 8
+						id: "gtceu:rubber_plate"
+					}
+					type: "item"
+				}
+			]
+			title: "{questbook.ulv_progression.0FC6A36F44CD4CDF.title}"
+			x: 7.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"647E1FC1461E343D"
+				"14C32AA5688D7525"
+				"0B2BB22DADD21508"
+			]
+			dependency_requirement: "one_completed"
+			description: ["{questbook.ulv_progression.1D755F00A35AE21A.description.0}"]
+			hide_dependency_lines: true
+			icon: "gtceu:red_alloy_ingot"
+			id: "1D755F00A35AE21A"
+			rewards: [{
+				id: "357F1E7FB3BCA5BC"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [
+				{
+					count: 32L
+					id: "61A521A07FE54507"
+					item: {
+						Count: 32
+						id: "minecraft:redstone"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "211CD4CC9B391BB9"
+					item: {
+						Count: 8
+						id: "gtceu:red_alloy_ingot"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "00E6A948729541E5"
+					item: {
+						Count: 8
+						id: "gtceu:red_alloy_plate"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "1A545FE719602A0E"
+					item: {
+						Count: 8
+						id: "gtceu:red_alloy_single_wire"
+					}
+					type: "item"
+				}
+			]
+			title: "{questbook.ulv_progression.1D755F00A35AE21A.title}"
+			x: 9.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"0FC6A36F44CD4CDF"
+				"1D755F00A35AE21A"
+			]
+			description: ["{questbook.ulv_progression.16F67FCD264FA2B3.description.0}"]
+			id: "16F67FCD264FA2B3"
+			rewards: [{
+				id: "5F98B77A6ECF9EA4"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			tasks: [{
+				count: 8L
+				id: "273150D46459A3E7"
+				item: {
+					Count: 8
+					id: "gtceu:red_alloy_single_cable"
+				}
+				type: "item"
+			}]
+			title: "{questbook.ulv_progression.16F67FCD264FA2B3.title}"
+			x: 9.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["184D3EC140F6C994"]
+			description: ["{questbook.ulv_progression.1768D364F6D7365D.description.0}"]
+			icon: "minecraft:paper"
+			id: "1768D364F6D7365D"
+			tasks: [
+				{
+					count: 8L
+					id: "3ADB7CACFFEEC211"
+					item: {
+						Count: 8
+						id: "create:pulp"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "70002A6BCF3E819F"
+					item: "minecraft:paper"
+					type: "item"
+				}
+			]
+			title: "{questbook.ulv_progression.1768D364F6D7365D.title}"
+			x: 10.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["18245763D6969D1B"]
+			description: ["{questbook.ulv_progression.1B04B9361494249A.description.0}"]
+			hide_dependency_lines: true
+			icon: "gtceu:paper_dust"
+			id: "1B04B9361494249A"
+			rewards: [{
+				id: "42029EDD9AB0F673"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [
+				{
+					count: 8L
+					id: "012F5DBCE1599C8C"
+					item: {
+						Count: 8
+						id: "minecraft:oak_sapling"
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					icon: "gtceu:paper_dust"
+					id: "1F52737A18B2B6FE"
+					item: "gtceu:paper_dust"
+					type: "item"
+				}
+			]
+			title: "{questbook.ulv_progression.1B04B9361494249A.title}"
+			x: 10.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["1B04B9361494249A"]
+			description: ["{questbook.ulv_progression.184D3EC140F6C994.description.0}"]
+			icon: "create:pulp"
+			id: "184D3EC140F6C994"
+			rewards: [{
+				id: "6374DFA6FDAFF220"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [
+				{
+					count: 8L
+					id: "00412AC641EF2B8D"
+					item: {
+						Count: 8
+						id: "gtceu:paper_dust"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "20098DEB01ECD8C3"
+					item: "create:pulp"
+					type: "item"
+				}
+			]
+			title: "{questbook.ulv_progression.184D3EC140F6C994.title}"
+			x: 10.5d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"1768D364F6D7365D"
+				"4756E6F177018A0A"
+			]
+			description: ["{questbook.ulv_progression.057B5A5439C75F59.description.0}"]
+			icon: "gtceu:resistor"
+			id: "057B5A5439C75F59"
+			rewards: [{
+				id: "401D91F216D44E36"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 4L
+					id: "1A28CF2CD793CB9C"
+					item: {
+						Count: 4
+						id: "gtceu:charcoal_dust"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "59FAF8F3056CBAFA"
+					item: {
+						Count: 8
+						id: "gtceu:sticky_resin"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "107FFFDE2971F777"
+					item: {
+						Count: 8
+						id: "gtceu:fine_copper_wire"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "6B0570DF00475234"
+					item: {
+						Count: 8
+						id: "minecraft:paper"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "6EC1B12777EB81C9"
+					item: "gtceu:resistor"
+					type: "item"
+				}
+			]
+			title: "{questbook.ulv_progression.057B5A5439C75F59.title}"
+			x: 10.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"2E9D558253E8F439"
+				"28DA90F2E77A8FFD"
+			]
+			description: ["{questbook.ulv_progression.666D20DE2C02B197.description.0}"]
+			icon: "astrogreg:kinetic_steam_engine"
+			id: "666D20DE2C02B197"
+			rewards: [{
+				id: "649E1E243FED81EF"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			tasks: [
+				{
+					id: "35E5254CF9EB74F5"
+					item: "astrogreg:kinetic_steam_engine"
+					type: "item"
+				}
+				{
+					id: "7648200DC82A00CB"
+					item: "gtceu:steam_input_hatch"
+					type: "item"
+				}
+				{
+					id: "2BBEE357D9942DDF"
+					item: "astrogreg:kinetic_output_hatch"
+					type: "item"
+				}
+			]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"18245763D6969D1B"
+				"6FC9253D370980CA"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				"{questbook.ulv_progression.21C32D54F27DC1FB.description.0}"
+				""
+				"{questbook.ulv_progression.21C32D54F27DC1FB.description.2}"
+			]
+			hide_dependency_lines: true
+			id: "21C32D54F27DC1FB"
+			tasks: [{
+				count: 4L
+				id: "57D35F6AEC2FE0D2"
+				item: "gtceu:wood_plate"
+				type: "item"
+			}]
+			title: "{questbook.ulv_progression.21C32D54F27DC1FB.title}"
+			x: 6.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"4756E6F177018A0A"
+				"21C32D54F27DC1FB"
+			]
+			hide_dependency_lines: true
+			icon: "gtceu:resin_printed_circuit_board"
+			id: "620E85A2F076D052"
+			rewards: [{
+				id: "7D930A6064064EEF"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			tasks: [
+				{
+					count: 8L
+					id: "63418C015DED517C"
+					item: {
+						Count: 8
+						id: "gtceu:sticky_resin"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "79876D4931AC6038"
+					item: {
+						Count: 4
+						id: "gtceu:wood_plate"
+					}
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "7D3D0FA2665F1663"
+					item: "gtceu:resin_circuit_board"
+					optional_task: true
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "3FC8BD9E12F2673A"
+					item: {
+						Count: 4
+						id: "gtceu:resin_printed_circuit_board"
+					}
+					type: "item"
+				}
+			]
+			title: "{questbook.ulv_progression.620E85A2F076D052.title}"
+			x: 6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["17E3E741378ACC30"]
+			id: "5AB618B1B92CA2BA"
+			tasks: [{
+				count: 4L
+				id: "56C02159AB5E4316"
+				item: {
+					Count: 4
+					id: "gtceu:steel_plate"
+				}
+				type: "item"
+			}]
+			title: "{questbook.ulv_progression.5AB618B1B92CA2BA.title}"
+			x: 7.5d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"19BE1E343EDEBCCE"
+				"057B5A5439C75F59"
+				"16F67FCD264FA2B3"
+				"620E85A2F076D052"
+				"5AB618B1B92CA2BA"
+			]
+			description: ["{questbook.ulv_progression.2B9939BD2536F934.description.0}"]
+			id: "2B9939BD2536F934"
+			rewards: [{
+				count: 3
+				id: "1D224C5AC246306A"
+				item: "astrogreg:astrocredit"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			tasks: [{
+				count: 4L
+				id: "096064CCA75E0CB3"
+				item: {
+					Count: 4
+					id: "gtceu:basic_electronic_circuit"
+				}
+				type: "item"
+			}]
+			title: "{questbook.ulv_progression.2B9939BD2536F934.title}"
+			x: 8.25d
+			y: -0.75d
+		}
+	]
+	title: "{questbook.ulv_progression.title}"
+}
